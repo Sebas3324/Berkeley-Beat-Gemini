@@ -2190,7 +2190,8 @@
       "group": "Cal",
       "outlet": "California OC",
       "pfp": "public/images/ASSET-MERCER-REF-001_Adrian_Mercer_Likeness.jpeg",
-      "lore": "Sacramento-born offensive coordinator (34). Sacramento State alum. Installing the Multiple Pro-Spread V2.0 at Cal."
+      "lore": "Sacramento-born offensive coordinator (34). Sacramento State alum. Installing the Multiple Pro-Spread V2.0 at Cal.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@CalFootball": {
       "name": "Cal Football",
@@ -2203,7 +2204,8 @@
       "group": "Cal",
       "outlet": "Official Athletics",
       "pfp": "public/images/19A0131F-F1E0-48C2-8E55-30FC8FEE28EE.jpeg",
-      "lore": "Official California Golden Bears Football account. Final scores, game notes, awards, and highlights."
+      "lore": "Official California Golden Bears Football account. Final scores, game notes, awards, and highlights.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@NinaTorresCFB": {
       "name": "Nina Torres",
@@ -2215,7 +2217,8 @@
       "group": "Media",
       "outlet": "The Berkeley Beat",
       "pfp": "public/images/IMG_4413.webp",
-      "lore": "Lead Cal beat writer since 2022. Crisp, fair, slightly guarded—holds Mercer to his postgame quotes."
+      "lore": "Lead Cal beat writer since 2022. Crisp, fair, slightly guarded—holds Mercer to his postgame quotes.",
+      "style": "Beat/reporting — clean sentences, cites stats and quotes."
     },
     "@CalFilmRoom": {
       "name": "Evan Cross",
@@ -2226,8 +2229,9 @@
       "badge": "blue",
       "group": "Media",
       "outlet": "Balance Sheet / Film",
-      "pfp": "https://randomuser.me/api/portraits/men/32.jpg",
-      "lore": "Former Pac-12 GA obsessed with All-22 spacing, condensed stacks, and EPA/play. Skeptical of FCS box scores."
+      "pfp": "public/images/IMG_4432.png",
+      "lore": "Former Pac-12 GA obsessed with All-22 spacing, condensed stacks, and EPA/play. Skeptical of FCS box scores. Dry, film-first, cites down/distance and YPC splits.",
+      "style": "Beat/reporting — clean sentences, cites stats and quotes."
     },
     "@MarcusBellCFB": {
       "name": "Marcus Bell",
@@ -2239,7 +2243,8 @@
       "group": "Media",
       "outlet": "Fourth & Field",
       "pfp": "public/images/IMG_4412.webp",
-      "lore": "West Coast insider tracking Mercer's coaching trajectory and the JKS QB lineage."
+      "lore": "West Coast insider tracking Mercer's coaching trajectory and the JKS QB lineage.",
+      "style": "Beat/reporting — clean sentences, cites stats and quotes."
     },
     "@ElenaParkRecruits": {
       "name": "Elena Park",
@@ -2251,7 +2256,8 @@
       "group": "Media",
       "outlet": "Inside the Headset",
       "pfp": "public/images/IMG_4392.webp",
-      "lore": "Host of Inside the Headset and co-covers Cal recruiting pipelines."
+      "lore": "Host of Inside the Headset and co-covers Cal recruiting pipelines.",
+      "style": "Beat/reporting — clean sentences, cites stats and quotes."
     },
     "@LeahBennettCFB": {
       "name": "Leah Bennett",
@@ -2262,8 +2268,9 @@
       "badge": "blue",
       "group": "Media",
       "outlet": "Recruiting Wire",
-      "pfp": "https://randomuser.me/api/portraits/women/28.jpg",
-      "lore": "Tracks 2027 commitments (Titus Davis), Manu Raines's top 5, TE battles, and weekend official visits."
+      "pfp": "public/images/IMG_4434.png",
+      "lore": "Covers 2027 commitments (Titus Davis), Manu Raines's Top 5, TE battles, and weekend official visits. Crisp recruiting reporter; breaks visits and RPM shifts without fanboy hype.",
+      "style": "Beat/reporting — clean sentences, cites stats and quotes."
     },
     "@BayAreaSportsGuy": {
       "name": "Ray Callahan",
@@ -2273,8 +2280,9 @@
       "verified": false,
       "group": "Media",
       "outlet": "Local Radio",
-      "pfp": "https://randomuser.me/api/portraits/men/76.jpg",
-      "lore": "62-year-old old-school Bay Area sports radio host. Overreacts in ALL CAPS."
+      "pfp": "public/images/IMG_4435.png",
+      "lore": "62-year-old old-school Bay Area sports radio host. Overreacts in ALL CAPS, demands 35 rushes a game, calls every close loss a disaster.",
+      "style": "Beat/reporting — clean sentences, cites stats and quotes."
     },
     "@BerkeleyBlues": {
       "name": "Berkeley Blues",
@@ -2284,7 +2292,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4414.webp",
-      "lore": "44-year-old 2000s alumnus. Refuses to celebrate anything until Cal beats a ranked FBS front."
+      "lore": "44-year-old 2000s alumnus. Refuses to celebrate anything until Cal beats a ranked FBS front.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@OskiAfterDark": {
       "name": "Oski After Dark",
@@ -2295,7 +2304,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4402.webp",
-      "lore": "20-year-old student section burner. Memes, late-night sarcasm, and reckless optimism."
+      "lore": "20-year-old student section burner. Memes, late-night sarcasm, and reckless optimism.",
+      "style": "Meme/troll — short, punchy, sarcastic, ratio-baiting."
     },
     "@StrawberryCynic": {
       "name": "Strawberry Cynic",
@@ -2305,7 +2315,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4419.webp",
-      "lore": "25-year-old grad student who immediately finds the one negative stat in a 41-point win."
+      "lore": "25-year-old grad student who immediately finds the one negative stat in a 41-point win.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@TightwadHill1897": {
       "name": "Tightwad Hill 1897",
@@ -2315,7 +2326,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4407.webp",
-      "lore": "58-year-old veteran watching from the hill above Memorial Stadium."
+      "lore": "58-year-old veteran watching from the hill above Memorial Stadium.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@BlueAndGold88": {
       "name": "Blue & Gold 88",
@@ -2326,7 +2338,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4411.webp",
-      "lore": "60-year-old Class of '88 alum. Relentlessly positive, loves the band."
+      "lore": "60-year-old Class of '88 alum. Relentlessly positive, loves the band.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@BancroftBear": {
       "name": "Bancroft Bear",
@@ -2336,7 +2349,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4425.webp",
-      "lore": "22-year-old senior and recruiting junkie."
+      "lore": "22-year-old senior and recruiting junkie.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@ShattuckSpirits": {
       "name": "Shattuck Spirits",
@@ -2346,7 +2360,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4426.webp",
-      "lore": "27-year-old young alumna posting tailgate vibes, Memorial Stadium sunsets, and postgame pours."
+      "lore": "27-year-old young alumna posting tailgate vibes, Memorial Stadium sunsets, and postgame pours.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@CalBandDad": {
       "name": "Cal Band Dad",
@@ -2356,7 +2371,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4398.webp",
-      "lore": "54-year-old proud dad. Focused on halftime shows, student GPA, and safe drives home."
+      "lore": "54-year-old proud dad. Focused on halftime shows, student GPA, and safe drives home.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@Pac12Saturday": {
       "name": "Pac-12 Saturday",
@@ -2369,7 +2385,8 @@
       "group": "Pac-12",
       "outlet": "Conference Studio",
       "pfp": "public/images/IMG_4331.jpeg",
-      "lore": "Scores, standings, and weekly honors across the realigned 12-team Pac-12."
+      "lore": "Scores, standings, and weekly honors across the realigned 12-team Pac-12.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@WestCoastCFB": {
       "name": "West Coast CFB",
@@ -2381,7 +2398,8 @@
       "group": "Pac-12",
       "outlet": "Regional Observer",
       "pfp": "https://randomuser.me/api/portraits/men/41.jpg",
-      "lore": "Neutral regional analyst tracking power rankings, BYU vs Oregon, and Manu Raines."
+      "lore": "Neutral regional analyst tracking power rankings, BYU vs Oregon, and Manu Raines.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@Pac12FilmJunkie": {
       "name": "Pac-12 Film Junkie",
@@ -2391,7 +2409,8 @@
       "verified": false,
       "group": "Pac-12",
       "pfp": "https://randomuser.me/api/portraits/men/29.jpg",
-      "lore": "29-year-old All-22 playbook sicko covering Fifita at Arizona, Utah's front seven, and Mercer's TE sets."
+      "lore": "29-year-old All-22 playbook sicko covering Fifita at Arizona, Utah's front seven, and Mercer's TE sets.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@FarmFaithful": {
       "name": "Farm Faithful",
@@ -2401,7 +2420,8 @@
       "verified": false,
       "group": "Rivals",
       "pfp": "https://randomuser.me/api/portraits/men/35.jpg",
-      "lore": "Stanford rival. Snobby academic jokes and constant Big Game Axe reminders."
+      "lore": "Stanford rival. Snobby academic jokes and constant Big Game Axe reminders.",
+      "style": "Trash talk — smug, brings up receipts and head-to-head scores."
     },
     "@WestwoodHoopsAndFB": {
       "name": "Westwood Bruins",
@@ -2412,7 +2432,8 @@
       "verified": false,
       "group": "Rivals",
       "pfp": "https://randomuser.me/api/portraits/men/19.jpg",
-      "lore": "21-year-old UCLA undergrad still gloating over Week 1."
+      "lore": "21-year-old UCLA undergrad still gloating over Week 1.",
+      "style": "Trash talk — smug, brings up receipts and head-to-head scores."
     },
     "@TrojanConquest": {
       "name": "Trojan Conquest",
@@ -2423,7 +2444,8 @@
       "verified": false,
       "group": "Rivals",
       "pfp": "https://randomuser.me/api/portraits/men/36.jpg",
-      "lore": "USC blue-blood energy dismissing Cal until Week 10 at the Coliseum."
+      "lore": "USC blue-blood energy dismissing Cal until Week 10 at the Coliseum.",
+      "style": "Trash talk — smug, brings up receipts and head-to-head scores."
     },
     "@ZonaZooRed": {
       "name": "Zona Zoo Red",
@@ -2433,7 +2455,8 @@
       "verified": false,
       "group": "Rivals",
       "pfp": "https://randomuser.me/api/portraits/men/18.jpg",
-      "lore": "Arizona student hyped for Week 3 in Berkeley."
+      "lore": "Arizona student hyped for Week 3 in Berkeley.",
+      "style": "Trash talk — smug, brings up receipts and head-to-head scores."
     },
     "@ProvoBlueNation": {
       "name": "Provo Blue Nation",
@@ -2443,7 +2466,8 @@
       "verified": false,
       "group": "Rivals",
       "pfp": "https://picsum.photos/id/1003/200/200",
-      "lore": "BYU supporter riding high at #5 and 3–0."
+      "lore": "BYU supporter riding high at #5 and 3–0.",
+      "style": "Trash talk — smug, brings up receipts and head-to-head scores."
     },
     "@DuckTrackPanic": {
       "name": "Duck Track Panic",
@@ -2454,7 +2478,8 @@
       "verified": false,
       "group": "Rivals",
       "pfp": "https://randomuser.me/api/portraits/men/25.jpg",
-      "lore": "Oregon fan in full 0–3 meltdown mode."
+      "lore": "Oregon fan in full 0–3 meltdown mode.",
+      "style": "Trash talk — smug, brings up receipts and head-to-head scores."
     },
     "@UteDefenseFirst": {
       "name": "Ute Defense First",
@@ -2464,7 +2489,8 @@
       "verified": false,
       "group": "Rivals",
       "pfp": "https://randomuser.me/api/portraits/men/55.jpg",
-      "lore": "49-year-old physicality purist warning Cal to bring a helmet for Week 7."
+      "lore": "49-year-old physicality purist warning Cal to bring a helmet for Week 7.",
+      "style": "Trash talk — smug, brings up receipts and head-to-head scores."
     },
     "@CFB_Matrix": {
       "name": "CFB Matrix",
@@ -2475,7 +2501,8 @@
       "badge": "blue",
       "group": "National",
       "pfp": "https://picsum.photos/id/1/200/200",
-      "lore": "Cold analytics account dropping EPA/play and YPA percentiles."
+      "lore": "Cold analytics account dropping EPA/play and YPA percentiles.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@SEC_Skeptic": {
       "name": "SEC Skeptic",
@@ -2485,7 +2512,8 @@
       "verified": false,
       "group": "National",
       "pfp": "https://randomuser.me/api/portraits/men/79.jpg",
-      "lore": "Older Southern troll dismissing every West Coast stat."
+      "lore": "Older Southern troll dismissing every West Coast stat.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@Hayesfawcett3": {
       "name": "Hayes Fawcett",
@@ -2498,7 +2526,8 @@
       "group": "Media",
       "outlet": "On3 Recruits",
       "pfp": "",
-      "lore": "Commitment graphics and breaking recruiting news across college football. 'BREAKING: ...'"
+      "lore": "Commitment graphics and breaking recruiting news across college football. 'BREAKING: ...'",
+      "style": "Beat/reporting — clean sentences, cites stats and quotes."
     },
     "@BruceFeldmanCFB": {
       "name": "Bruce Feldman",
@@ -2511,7 +2540,8 @@
       "group": "National",
       "outlet": "The Athletic / FOX",
       "pfp": "",
-      "lore": "Senior CFB insider. Freaks List, coaching buzz, and West Coast sources."
+      "lore": "Senior CFB insider. Freaks List, coaching buzz, and West Coast sources.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@PeteThamel": {
       "name": "Pete Thamel",
@@ -2524,7 +2554,8 @@
       "group": "National",
       "outlet": "ESPN",
       "pfp": "",
-      "lore": "ESPN senior college football writer. Injury reports, coaching moves, and league intel."
+      "lore": "ESPN senior college football writer. Injury reports, coaching moves, and league intel.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@BrettMcMurphy": {
       "name": "Brett McMurphy",
@@ -2537,7 +2568,8 @@
       "group": "National",
       "outlet": "Action Network / On3",
       "pfp": "",
-      "lore": "College football insider tracking bowl projections, rankings, and realignment."
+      "lore": "College football insider tracking bowl projections, rankings, and realignment.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@AriWasserman": {
       "name": "Ari Wasserman",
@@ -2550,7 +2582,8 @@
       "group": "National",
       "outlet": "On3",
       "pfp": "",
-      "lore": "Recruiting-focused national analyst obsessed with star counts and blue-chip ratios."
+      "lore": "Recruiting-focused national analyst obsessed with star counts and blue-chip ratios.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@SteveWiltfong": {
       "name": "Steve Wiltfong",
@@ -2563,7 +2596,8 @@
       "group": "Media",
       "outlet": "On3 Recruits",
       "pfp": "",
-      "lore": "VP of Recruiting at On3. Prediction Machine (RPM) picks and Top 5 intel."
+      "lore": "VP of Recruiting at On3. Prediction Machine (RPM) picks and Top 5 intel.",
+      "style": "Beat/reporting — clean sentences, cites stats and quotes."
     },
     "@GregBiggins": {
       "name": "Greg Biggins",
@@ -2576,7 +2610,8 @@
       "group": "Pac-12",
       "outlet": "247Sports West",
       "pfp": "",
-      "lore": "Longtime West Coast recruiting analyst covering California, Arizona, and the Pac-12."
+      "lore": "Longtime West Coast recruiting analyst covering California, Arizona, and the Pac-12.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@BrandonHuffman": {
       "name": "Brandon Huffman",
@@ -2589,7 +2624,8 @@
       "group": "Pac-12",
       "outlet": "247Sports West",
       "pfp": "",
-      "lore": "National recruiting editor focused on West Coast trenches and QB pipelines."
+      "lore": "National recruiting editor focused on West Coast trenches and QB pipelines.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@JoshPateCFB": {
       "name": "Josh Pate",
@@ -2602,7 +2638,8 @@
       "group": "National",
       "outlet": "Josh Pate's CFB Show",
       "pfp": "",
-      "lore": "Late-night CFB truth-teller. 'We don't deal in box scores around here, we deal in reality.'"
+      "lore": "Late-night CFB truth-teller. 'We don't deal in box scores around here, we deal in reality.'",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@JoelKlatt": {
       "name": "Joel Klatt",
@@ -2615,7 +2652,8 @@
       "group": "National",
       "outlet": "FOX Sports",
       "pfp": "",
-      "lore": "FOX lead CFB analyst and host of The Joel Klatt Show. Big on QB development and scheme."
+      "lore": "FOX lead CFB analyst and host of The Joel Klatt Show. Big on QB development and scheme.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@On3Recruits": {
       "name": "On3 Recruits",
@@ -2628,7 +2666,8 @@
       "group": "Media",
       "outlet": "On3 Network",
       "pfp": "",
-      "lore": "Official recruiting news, Top 5 cuts, RPM predictions, and official visit buzz."
+      "lore": "Official recruiting news, Top 5 cuts, RPM predictions, and official visit buzz.",
+      "style": "Beat/reporting — clean sentences, cites stats and quotes."
     },
     "@PFF_College": {
       "name": "PFF College",
@@ -2641,7 +2680,8 @@
       "group": "National",
       "outlet": "Pro Football Focus",
       "pfp": "",
-      "lore": "Player grades, big-time throws, pressure rates, and EPA/play graphics."
+      "lore": "Player grades, big-time throws, pressure rates, and EPA/play graphics.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@MemorialManiac": {
       "name": "Memorial Maniac",
@@ -2652,7 +2692,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4423.webp",
-      "lore": "Season ticket holder in Section OO. Demands loud third downs and zero false starts."
+      "lore": "Season ticket holder in Section OO. Demands loud third downs and zero false starts.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@EastBayBear": {
       "name": "East Bay Bear",
@@ -2663,7 +2704,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4409.webp",
-      "lore": "Oakland native who grew up on Marshawn Lynch and DeSean Jackson highlights."
+      "lore": "Oakland native who grew up on Marshawn Lynch and DeSean Jackson highlights.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@TelegraphAveTailgate": {
       "name": "Telegraph Tailgate",
@@ -2674,7 +2716,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4420.webp",
-      "lore": "Senior week planner posting gameday fits, Telegraph food spots, and Memorial vibes."
+      "lore": "Senior week planner posting gameday fits, Telegraph food spots, and Memorial vibes.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@CalTrenchWatch": {
       "name": "Cal Trench Watch",
@@ -2685,7 +2728,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4408.webp",
-      "lore": "Former D-III guard obsessed with OL recruiting, pancakes, and Daniel McMorris's footwork."
+      "lore": "Former D-III guard obsessed with OL recruiting, pancakes, and Daniel McMorris's footwork.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@SatherGateCinema": {
       "name": "Sather Gate Cinema",
@@ -2696,7 +2740,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4418.webp",
-      "lore": "Posts slow-mo edits and hyping up JKS's 66-yard dime to Ian Strong."
+      "lore": "Posts slow-mo edits and hyping up JKS's 66-yard dime to Ian Strong.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@BerkeleyDad2012": {
       "name": "Berkeley Dad '12",
@@ -2707,7 +2752,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4396.webp",
-      "lore": "Still wears his faded 2012 Cal sweatshirt. Loves Adam Mohammed's hard running."
+      "lore": "Still wears his faded 2012 Cal sweatshirt. Loves Adam Mohammed's hard running.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@TucsonHeatCFB": {
       "name": "Tucson Heat",
@@ -2718,7 +2764,8 @@
       "verified": false,
       "group": "Rivals",
       "pfp": "https://randomuser.me/api/portraits/men/21.jpg",
-      "lore": "Arizona fan confident Noah Fifita and Tre Spivey are going to light up Berkeley."
+      "lore": "Arizona fan confident Noah Fifita and Tre Spivey are going to light up Berkeley.",
+      "style": "Trash talk — smug, brings up receipts and head-to-head scores."
     },
     "@PaloAltoSnob": {
       "name": "Palo Alto Snob",
@@ -2729,7 +2776,8 @@
       "verified": false,
       "group": "Rivals",
       "pfp": "https://randomuser.me/api/portraits/men/49.jpg",
-      "lore": "Stanford alum flexing US News rankings whenever football is going poorly."
+      "lore": "Stanford alum flexing US News rankings whenever football is going poorly.",
+      "style": "Trash talk — smug, brings up receipts and head-to-head scores."
     },
     "@PalousePopcorn": {
       "name": "Palouse Popcorn",
@@ -2740,7 +2788,8 @@
       "verified": false,
       "group": "Pac-12",
       "pfp": "https://randomuser.me/api/portraits/men/33.jpg",
-      "lore": "Wazzu sicko watching the new Pac-12 chaos from Pullman with a cold drink."
+      "lore": "Wazzu sicko watching the new Pac-12 chaos from Pullman with a cold drink.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@BeavsInTheRain": {
       "name": "Beavs In The Rain",
@@ -2751,7 +2800,8 @@
       "verified": false,
       "group": "Pac-12",
       "pfp": "https://randomuser.me/api/portraits/men/45.jpg",
-      "lore": "Oregon State loyalist enjoying Oregon's 0–3 meltdown more than his own team."
+      "lore": "Oregon State loyalist enjoying Oregon's 0–3 meltdown more than his own team.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@GoldenBearFaithful": {
       "name": "Golden Bear Faithful",
@@ -2762,7 +2812,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4406.webp",
-      "lore": "Diehard Memorial Stadium regular in a #10 jersey. Optimistic, loud on third downs, never leaves early."
+      "lore": "Diehard Memorial Stadium regular in a #10 jersey. Optimistic, loud on third downs, never leaves early.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@GoCA_StudentSec": {
       "name": "GO CA Section",
@@ -2773,7 +2824,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4410.webp",
-      "lore": "Student section body-paint crew tracking crowd energy, late-night kickoffs, and Big Game week."
+      "lore": "Student section body-paint crew tracking crowd energy, late-night kickoffs, and Big Game week.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@NorthsideBear26": {
       "name": "Northside Bear",
@@ -2784,7 +2836,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4421.webp",
-      "lore": "Junior living off Hearst Ave. Posts late-night postgame reactions and Memorial Stadium night shots."
+      "lore": "Junior living off Hearst Ave. Posts late-night postgame reactions and Memorial Stadium night shots.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@HearstAveRowdy": {
       "name": "Hearst Ave Rowdy",
@@ -2795,7 +2848,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4422.webp",
-      "lore": "Senior section hype account posting stadium clips and celebrating every explosive play."
+      "lore": "Senior section hype account posting stadium clips and celebrating every explosive play.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@OskiGoldPup": {
       "name": "Oski the Golden",
@@ -2806,7 +2860,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4400.webp",
-      "lore": "Cal bandana golden retriever account. Pure good vibes on gameday mornings."
+      "lore": "Cal bandana golden retriever account. Pure good vibes on gameday mornings.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@BearsHelmetDog": {
       "name": "Koda Bear",
@@ -2817,7 +2872,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4401.webp",
-      "lore": "Golden retriever posing next to the Cal helmet. Only tweets when the Bears win."
+      "lore": "Golden retriever posing next to the Cal helmet. Only tweets when the Bears win.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@CalAlumni94": {
       "name": "Karen Takahashi",
@@ -2828,7 +2884,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4394.webp",
-      "lore": "Class of '94 alumna and longtime season-ticket holder. Balanced, thoughtful, loves good fundamentals."
+      "lore": "Class of '94 alumna and longtime season-ticket holder. Balanced, thoughtful, loves good fundamentals.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@ScarfAndStadium": {
       "name": "Linda Morales",
@@ -2839,7 +2896,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4395.webp",
-      "lore": "Bay Area alumna who never misses a home opener. Tracks team discipline and red-zone execution."
+      "lore": "Bay Area alumna who never misses a home opener. Tracks team discipline and red-zone execution.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@BlueGoldMom": {
       "name": "Nancy & Ray",
@@ -2850,7 +2908,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4397.webp",
-      "lore": "Retired Cal alumni couple tailgating since the '80s. Big fans of physical offensive lines."
+      "lore": "Retired Cal alumni couple tailgating since the '80s. Big fans of physical offensive lines.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@EastBayAlumna": {
       "name": "Diane Foster",
@@ -2861,7 +2920,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4399.webp",
-      "lore": "Longtime supporter from Oakland. Cautiously optimistic about Adrian Mercer's offense."
+      "lore": "Longtime supporter from Oakland. Cautiously optimistic about Adrian Mercer's offense.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@StrawberrySection": {
       "name": "Strawberry Section",
@@ -2872,7 +2932,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4393.webp",
-      "lore": "Gameday atmosphere account focused on home-field advantage, Memorial Stadium energy, and conference wins."
+      "lore": "Gameday atmosphere account focused on home-field advantage, Memorial Stadium energy, and conference wins.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@MarinCountyBear": {
       "name": "Marin County Bear",
@@ -2883,7 +2944,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4416.webp",
-      "lore": "Bay Area coastal alum who watches every game with a coffee and breaks down third-down efficiency."
+      "lore": "Bay Area coastal alum who watches every game with a coffee and breaks down third-down efficiency.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@PacCoastBear": {
       "name": "Pac Coast Bear",
@@ -2894,7 +2956,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4417.webp",
-      "lore": "NorCal outdoorsy alum following recruiting pipelines and Pac-12 realignment storylines."
+      "lore": "NorCal outdoorsy alum following recruiting pipelines and Pac-12 realignment storylines.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@BerkeleyBeatDesk": {
       "name": "The Berkeley Beat",
@@ -2907,7 +2970,8 @@
       "group": "Media",
       "outlet": "Flagship Publication",
       "pfp": "public/images/IMG_4415.webp",
-      "lore": "Official account of The Berkeley Beat. Independent coverage, film breakdowns, recruiting wire, and game-day editions."
+      "lore": "Official account of The Berkeley Beat. Independent coverage, film breakdowns, recruiting wire, and game-day editions.",
+      "style": "Beat/reporting — clean sentences, cites stats and quotes."
     },
     "@CalScriptLogo": {
       "name": "Cal Football Archive",
@@ -2918,7 +2982,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4405.webp",
-      "lore": "Classic Cal script graphics, throwback uniforms, and school-record watch alerts."
+      "lore": "Classic Cal script graphics, throwback uniforms, and school-record watch alerts.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@GoldenBearHistory": {
       "name": "Golden Bear History",
@@ -2929,7 +2994,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4404.webp",
-      "lore": "Tracks Goff, Rodgers, Best, Lynch, McArthur, and current 2026 record-chase percentages."
+      "lore": "Tracks Goff, Rodgers, Best, Lynch, McArthur, and current 2026 record-chase percentages.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@GoldHelmetCal": {
       "name": "Gold Helmet Daily",
@@ -2940,7 +3006,8 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4403.webp",
-      "lore": "Uniform combos, helmet shots, and gameday aesthetics from Berkeley."
+      "lore": "Uniform combos, helmet shots, and gameday aesthetics from Berkeley.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
     "@BearTerritoryAlt": {
       "name": "Cal Student Crew",
@@ -2951,7 +3018,162 @@
       "verified": false,
       "group": "Cal",
       "pfp": "public/images/IMG_4424.webp",
-      "lore": "Student-run reaction account tracking JKS highlights, memes, and campus buzz."
+      "lore": "Student-run reaction account tracking JKS highlights, memes, and campus buzz.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
+    },
+    "@BerkeleyFootRpt": {
+      "name": "Berkeley Football Report",
+      "handle": "@BerkeleyFootRpt",
+      "initials": "BR",
+      "color": "#003262",
+      "textColor": "#FDB515",
+      "verified": true,
+      "badge": "gold",
+      "group": "Media",
+      "outlet": "Independent Beat",
+      "pfp": "public/images/IMG_4442.png",
+      "lore": "No-nonsense local beat outlet focused on practice notes, injury reports, depth-chart battles, and postgame press-conference quotes.",
+      "style": "Beat/reporting — clean sentences, cites stats and quotes."
+    },
+    "@GoldenBearWire": {
+      "name": "Golden Bear Wire",
+      "handle": "@GoldenBearWire",
+      "initials": "GW",
+      "color": "#002347",
+      "textColor": "#FDB515",
+      "verified": true,
+      "badge": "blue",
+      "group": "Media",
+      "outlet": "USA Today / Wire",
+      "pfp": "public/images/IMG_4448.png",
+      "lore": "Aggregator and quick-hit beat wire: stat graphics, award announcements, player-of-the-week recaps, and Monday morning takeaways.",
+      "style": "Beat/reporting — clean sentences, cites stats and quotes."
+    },
+    "@PacificGridiron": {
+      "name": "Pacific Gridiron",
+      "handle": "@PacificGridiron",
+      "initials": "PG",
+      "color": "#0F172A",
+      "textColor": "#FDB515",
+      "verified": true,
+      "badge": "blue",
+      "group": "Pac-12",
+      "outlet": "Regional Network",
+      "pfp": "public/images/IMG_4443.png",
+      "lore": "West Coast football desk covering the 12-team Pac-12, power rankings, coaching heat checks, and Friday night previews.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
+    },
+    "@TheCFBLedger": {
+      "name": "The CFB Ledger",
+      "handle": "@TheCFBLedger",
+      "initials": "CL",
+      "color": "#FFFFFF",
+      "textColor": "#991B1B",
+      "verified": true,
+      "badge": "blue",
+      "group": "National",
+      "outlet": "Analytics & History",
+      "pfp": "public/images/IMG_4444.png",
+      "lore": "Clean editorial numbers account: red-zone splits, turnover margins, third-down efficiency, and historical program comparisons.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
+    },
+    "@CFBHistoryDesk": {
+      "name": "College Football History",
+      "handle": "@CFBHistoryDesk",
+      "initials": "CH",
+      "color": "#111827",
+      "textColor": "#F9FAFB",
+      "verified": true,
+      "badge": "blue",
+      "group": "National",
+      "outlet": "Archive",
+      "pfp": "public/images/IMG_4447.png",
+      "lore": "Throwback account dropping classic clips, Goff/Rodgers/Best record comparisons, and historic rivalry stats.",
+      "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
+    },
+    "@ZeroAndThreeDucks": {
+      "name": "0–3 Quack Attack",
+      "handle": "@ZeroAndThreeDucks",
+      "initials": "03",
+      "color": "#154733",
+      "textColor": "#FEE123",
+      "verified": false,
+      "group": "Rivals",
+      "pfp": "public/images/IMG_4445.png",
+      "lore": "Meme/troll account dedicated to clowning Oregon's 0–3 start and replying to every Pac-12 thread with Nike-uniform jokes.",
+      "style": "Meme/troll — short, punchy, sarcastic, ratio-baiting."
+    },
+    "@DubsUpMeme": {
+      "name": "Montlake Menace",
+      "handle": "@MontlakeMenace",
+      "initials": "UW",
+      "color": "#4B2E83",
+      "textColor": "#B7A57A",
+      "verified": false,
+      "group": "Rivals",
+      "pfp": "public/images/IMG_4446.png",
+      "lore": "Chaotic Washington troll who drops 'Mid-12' takes, brags about Seattle rain, and stirs up Cal vs. Oregon beef.",
+      "style": "Meme/troll — short, punchy, sarcastic, ratio-baiting."
+    },
+    "@CalMemeLab": {
+      "name": "Oski's Burner",
+      "handle": "@CalMemeLab",
+      "initials": "OB",
+      "color": "#003262",
+      "textColor": "#FDB515",
+      "verified": false,
+      "group": "Cal",
+      "pfp": "public/images/IMG_4441.png",
+      "lore": "Pure shitposting and meme energy. Posts 'we are so back / it's so over' swings by the quarter and roasts opposing QBs.",
+      "style": "Meme/troll — short, punchy, sarcastic, ratio-baiting."
+    },
+    "@SickoCommittee": {
+      "name": "Pac-12 After Dark Sicko",
+      "handle": "@SickoCommittee",
+      "initials": "SK",
+      "color": "#18181B",
+      "textColor": "#FACC15",
+      "verified": false,
+      "group": "Pac-12",
+      "pfp": "public/images/IMG_4440.png",
+      "lore": "Loves 4-hour games, missed field goals, questionable 4th-down calls, and 1.6 YPC grindfests. Quotes every bizarre stat line.",
+      "style": "Meme/troll — short, punchy, sarcastic, ratio-baiting."
+    },
+    "@TrollSportsWest": {
+      "name": "No Context CFB West",
+      "handle": "@TrollSportsWest",
+      "initials": "NC",
+      "color": "#991B1B",
+      "textColor": "#FFFFFF",
+      "verified": false,
+      "group": "National",
+      "pfp": "public/images/IMG_4439.png",
+      "lore": "Aggregates wild quotes, terrible interceptions, blowing 14–0 leads, and rival fan meltdowns in single-sentence captions.",
+      "style": "Meme/troll — short, punchy, sarcastic, ratio-baiting."
+    },
+    "@HotSeatMeter": {
+      "name": "Coach Hot Seat",
+      "handle": "@HotSeatMeter",
+      "initials": "HS",
+      "color": "#B91C1C",
+      "textColor": "#FEF08A",
+      "verified": false,
+      "group": "National",
+      "pfp": "public/images/IMG_4438.png",
+      "lore": "Troll/satire account tracking buyouts, 'Safe for Now' vs. 'Hot Seat' tags, and overreacting to every coordinator call after Week 1.",
+      "style": "Meme/troll — short, punchy, sarcastic, ratio-baiting."
+    },
+    "@RecruitBaiter": {
+      "name": "Crystal Ball Troll",
+      "handle": "@RecruitBaiter",
+      "initials": "CB",
+      "color": "#0284C7",
+      "textColor": "#FFFFFF",
+      "verified": false,
+      "group": "Media",
+      "pfp": "public/images/IMG_4437.png",
+      "lore": "Parody recruiting account posting fake '99% confidence' predictions, 'sources say he liked a Cal tweet,' and visit-weekend hype.",
+      "style": "Meme/troll — short, punchy, sarcastic, ratio-baiting."
     }
   },
   "issues": [
@@ -3029,6 +3251,54 @@
         }
       ],
       "socialPosts": [
+        {
+          "id": "w03-meme-oregon",
+          "group": "Rivals",
+          "handle": "@ZeroAndThreeDucks",
+          "time": "1h",
+          "fullDate": "Sep 15 · 2:05 PM",
+          "postedFrom": "X for iPhone",
+          "text": "Preseason #2 Oregon is 0–3.\n1–2 Cal is actively in a Top 5 battle for a 5-star OT.\n\nWe used to pray for times like this.",
+          "likes": 1840,
+          "reposts": 412,
+          "views": "64.1K",
+          "replies": [
+            {
+              "handle": "@DuckTrackPanic",
+              "time": "45m",
+              "text": "Delete this."
+            },
+            {
+              "handle": "@CalMemeLab",
+              "time": "32m",
+              "text": "Drop the 0-3 uniform combo reveal, cowards."
+            }
+          ]
+        },
+        {
+          "id": "w03-meme-hotseat",
+          "group": "National",
+          "handle": "@HotSeatMeter",
+          "time": "3h",
+          "fullDate": "Sep 15 · 12:15 PM",
+          "postedFrom": "Hot Seat Desk",
+          "text": "Adrian Mercer seat temperature tracker:\n\n• Week 0 @ UVA: 🔥🔥🔥🔥🔥\n• Week 1 @ UCLA: 🔥🔥🔥🔥\n• Week 2 vs FCS West: 🧊 (one blowout bought him 6 days)\n• Week 3 vs Arizona: TBD",
+          "likes": 942,
+          "reposts": 168,
+          "views": "37.8K",
+          "replies": [
+            {
+              "handle": "@BerkeleyBlues",
+              "time": "2h",
+              "text": "Honestly the most accurate chart on this app."
+            },
+            {
+              "handle": "@SickoCommittee",
+              "time": "1h",
+              "text": "Praying for a 13–10 rock fight with 4 missed kicks."
+            }
+          ]
+        },
         {
           "id": "w03-hayes-davis",
           "group": "Media",
