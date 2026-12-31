@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Berkeley Beat" />
@@ -10,128 +10,248 @@
   <style>
     :root {
       --primary: #003262;
+      --primary-dark: #002347;
       --secondary: #FDB515;
-      --bg: #f6f7f9;
-      --card: #ffffff;
+      --bg: #F7F5F0;
+      --card: #FFFFFF;
       --text: #111827;
-      --muted: #6b7280;
-      --border: #e5e7eb;
+      --muted: #6B7280;
+      --border: #E5E0D5;
+      --pill-bg: #EEF2F7;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      padding-bottom: 84px;
+      padding-bottom: calc(78px + env(safe-area-inset-bottom));
       line-height: 1.5;
     }
     header {
       background: var(--primary);
       color: #fff;
-      padding: 14px 16px;
+      padding: calc(12px + env(safe-area-inset-top)) 16px 12px;
       position: sticky;
       top: 0;
-      z-index: 20;
+      z-index: 40;
       border-bottom: 3px solid var(--secondary);
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 10px;
     }
-    .brand { display: flex; flex-direction: column; }
-    .brand-title { font-family: Georgia, serif; font-size: 1.15rem; font-weight: 700; letter-spacing: 0.02em; }
-    .brand-sub { font-size: 0.68rem; color: var(--secondary); text-transform: uppercase; letter-spacing: 0.08em; }
+    .brand { display: flex; flex-direction: column; min-width: 0; }
+    .brand-title { font-family: Georgia, "Times New Roman", serif; font-size: 1.2rem; font-weight: 700; letter-spacing: 0.01em; line-height: 1.1; }
+    .brand-sub { font-size: 0.65rem; color: var(--secondary); text-transform: uppercase; letter-spacing: 0.09em; margin-top: 2px; font-weight: 600; }
     select.issue-select {
-      background: rgba(255,255,255,0.14);
-      color: #fff;
-      border: 1px solid rgba(255,255,255,0.28);
+      background: #fff;
+      color: var(--primary);
+      border: none;
       border-radius: 6px;
-      padding: 5px 8px;
-      font-size: 0.8rem;
-      font-weight: 600;
+      padding: 6px 10px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      max-width: 170px;
     }
-    select.issue-select option { color: #111; }
     main { max-width: 640px; margin: 0 auto; padding: 14px; }
     .tab-panel { display: none; }
     .tab-panel.active { display: block; }
+
     .card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
       overflow: hidden;
       margin-bottom: 14px;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+      box-shadow: 0 1px 2px rgba(0,0,0,0.03);
     }
     .card-pad { padding: 16px; }
-    .score-banner {
-      background: linear-gradient(135deg, #002344, var(--primary));
-      color: #fff;
-      padding: 16px;
-    }
-    .score-meta { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--secondary); margin-bottom: 6px; font-weight: 700; }
-    .score-row { display: flex; justify-content: space-between; align-items: center; font-size: 1.35rem; font-weight: 800; }
-    .score-loc { font-size: 0.78rem; color: #d1d5db; margin-top: 6px; }
-    .cover-wrap { position: relative; background: #0f172a; min-height: 220px; display: flex; align-items: center; justify-content: center; }
-    .cover-wrap img { width: 100%; height: auto; display: block; object-fit: cover; }
-    .cover-fallback { color: #cbd5e1; text-align: center; padding: 36px 20px; font-size: 0.85rem; }
-    .kicker { font-size: 0.72rem; font-weight: 700; color: var(--primary); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px; }
-    h1.headline { font-family: Georgia, serif; font-size: 1.65rem; line-height: 1.18; margin-bottom: 8px; }
-    .subheadline { color: var(--muted); font-size: 0.95rem; margin-bottom: 12px; }
-    .byline { font-size: 0.8rem; color: var(--muted); border-top: 1px solid var(--border); padding-top: 10px; margin-bottom: 14px; }
+    .kicker { font-size: 0.68rem; font-weight: 800; color: var(--primary); text-transform: uppercase; letter-spacing: 0.09em; margin-bottom: 6px; }
+    h1.headline { font-family: Georgia, serif; font-size: 1.65rem; line-height: 1.16; color: var(--primary); margin-bottom: 8px; }
+    h2.section-title { font-family: Georgia, serif; font-size: 1.3rem; color: var(--primary); margin-bottom: 4px; }
+    .subheadline { color: #4B5563; font-size: 0.94rem; margin-bottom: 12px; }
+    .byline { font-size: 0.78rem; color: var(--muted); border-top: 1px solid var(--border); padding-top: 10px; margin-bottom: 14px; }
     .byline strong { color: var(--text); }
-    .article p { font-family: Georgia, serif; font-size: 1rem; margin-bottom: 14px; color: #1f2937; }
-    blockquote.pull-quote {
-      border-left: 4px solid var(--secondary);
-      padding: 10px 14px;
-      margin: 16px 0;
-      background: #f9fafb;
-      font-family: Georgia, serif;
-      font-style: italic;
-      font-size: 1.05rem;
+
+    /* Scoreboard Card */
+    .scoreboard {
+      background: var(--primary);
+      color: #fff;
+      padding: 18px 16px;
+      border-radius: 12px;
+      margin-bottom: 14px;
+      box-shadow: 0 4px 10px rgba(0,50,98,0.12);
     }
-    blockquote.pull-quote cite { display: block; font-style: normal; font-family: -apple-system, sans-serif; font-size: 0.78rem; color: var(--muted); margin-top: 6px; }
-    .stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 10px; }
-    .stat-box { background: #f9fafb; border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
-    .stat-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 700; }
-    .stat-val { font-size: 1.35rem; font-weight: 800; color: var(--primary); margin: 2px 0; }
-    .stat-note { font-size: 0.76rem; color: var(--muted); }
-    .tweet { padding: 14px 16px; border-bottom: 1px solid var(--border); }
-    .tweet:last-child { border-bottom: none; }
-    .tweet-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
-    .tweet-name { font-weight: 700; font-size: 0.9rem; }
-    .tweet-handle { color: var(--muted); font-size: 0.8rem; margin-left: 4px; }
-    .pill { font-size: 0.68rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: #eff6ff; color: var(--primary); }
-    .tweet-text { font-size: 0.92rem; color: #1f2937; }
+    .sb-grid { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; text-align: center; gap: 8px; }
+    .sb-team { font-size: 0.85rem; font-weight: 600; opacity: 0.92; }
+    .sb-score { font-size: 2.1rem; font-weight: 800; line-height: 1.1; margin-top: 2px; }
+    .sb-final { font-size: 0.68rem; font-weight: 800; color: var(--secondary); text-transform: uppercase; letter-spacing: 0.1em; }
+    .sb-loc { text-align: center; font-size: 0.74rem; color: #CBD5E1; margin-top: 10px; }
+
+    /* Buttons */
     .btn {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
       background: var(--primary);
       color: #fff;
       border: none;
       border-radius: 8px;
       padding: 10px 14px;
-      font-weight: 600;
-      font-size: 0.88rem;
+      font-weight: 700;
+      font-size: 0.86rem;
       cursor: pointer;
     }
+    .btn-ghost { background: var(--pill-bg); color: var(--primary); }
+
+    /* Cover & Article */
+    .cover-wrap { background: #0f172a; min-height: 240px; display: flex; align-items: center; justify-content: center; }
+    .cover-wrap img { width: 100%; height: auto; display: block; object-fit: cover; }
+    .cover-fallback { color: #cbd5e1; text-align: center; padding: 36px 20px; font-size: 0.82rem; }
+    .article p { font-family: Georgia, serif; font-size: 1rem; margin-bottom: 14px; color: #1F2937; }
+    blockquote.pull-quote {
+      border-left: 4px solid var(--secondary);
+      padding: 10px 14px;
+      margin: 16px 0;
+      background: #FAF8F3;
+      font-family: Georgia, serif;
+      font-style: italic;
+      font-size: 1.03rem;
+      color: var(--primary);
+    }
+    blockquote.pull-quote cite { display: block; font-style: normal; font-family: -apple-system, sans-serif; font-size: 0.75rem; color: var(--muted); margin-top: 6px; }
+
+    /* Stats */
+    .stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 10px; }
+    .stat-box { background: #FAF8F3; border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
+    .stat-label { font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); font-weight: 700; }
+    .stat-val { font-size: 1.4rem; font-weight: 800; color: var(--primary); margin: 2px 0; }
+    .stat-note { font-size: 0.74rem; color: var(--muted); }
+
+    /* Filter Chips */
+    .chip-row { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 10px; margin-bottom: 6px; scrollbar-width: none; }
+    .chip-row::-webkit-scrollbar { display: none; }
+    .chip {
+      flex: 0 0 auto;
+      background: #fff;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+    /* Desks / Writers */
+    .writer-card { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-bottom: 1px solid var(--border); }
+    .writer-card:last-child { border-bottom: none; }
+    .avatar {
+      width: 42px; height: 42px; border-radius: 50%;
+      background: var(--primary); color: var(--secondary);
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 0.9rem; flex-shrink: 0;
+    }
+    .avatar.team { background: var(--primary-dark); border: 2px solid var(--secondary); font-family: Georgia, serif; }
+    .writer-meta { flex: 1; min-width: 0; }
+    .writer-name { font-weight: 700; font-size: 0.94rem; }
+    .writer-outlet { font-size: 0.74rem; color: var(--primary); font-weight: 700; }
+    .writer-bio { font-size: 0.82rem; color: #4B5563; margin-top: 4px; }
+    .pill { font-size: 0.68rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--pill-bg); color: var(--primary); display: inline-block; }
+
+    /* Twitter / Social Clone */
+    .post-card { padding: 14px 16px; border-bottom: 1px solid var(--border); }
+    .post-card:last-child { border-bottom: none; }
+    .post-head { display: flex; gap: 10px; align-items: flex-start; }
+    .post-author-row { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+    .post-name { font-weight: 800; font-size: 0.9rem; }
+    .verified {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 15px; height: 15px; border-radius: 50%;
+      background: #1D9BF0; color: #fff; font-size: 0.62rem; font-weight: 900;
+    }
+    .post-handle { color: var(--muted); font-size: 0.8rem; }
+    .post-text { font-size: 0.93rem; color: #111827; margin: 6px 0 8px; }
+    .post-graphic {
+      background: linear-gradient(135deg, #002347, #003262);
+      color: #fff;
+      border-radius: 10px;
+      padding: 16px;
+      margin: 8px 0 10px;
+      border: 1px solid #1E3A5F;
+      text-align: center;
+    }
+    .post-graphic-tag { font-size: 0.65rem; letter-spacing: 0.14em; color: var(--secondary); font-weight: 800; text-transform: uppercase; }
+    .post-graphic-score { font-size: 1.5rem; font-weight: 900; margin: 6px 0 2px; }
+    .post-graphic-sub { font-size: 0.78rem; color: #CBD5E1; }
+    .post-actions { display: flex; gap: 18px; align-items: center; margin-top: 6px; }
+    .action-btn {
+      background: none; border: none; color: var(--muted);
+      font-size: 0.8rem; font-weight: 600; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 5px; padding: 2px 0;
+    }
+    .action-btn.liked { color: #E11D48; }
+    .replies-thread { margin-left: 24px; padding-left: 12px; border-left: 2px solid var(--border); margin-top: 10px; }
+    .reply-item { padding: 8px 0; border-bottom: 1px dashed #ECE7DC; }
+    .reply-item:last-child { border-bottom: none; }
+    .reply-composer { display: flex; gap: 8px; margin-top: 10px; }
+    .reply-composer input {
+      flex: 1;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 8px 12px;
+      font-size: 0.84rem;
+      background: #FAF8F3;
+    }
+    .reply-composer button {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* Bottom Nav */
     nav.bottom-nav {
       position: fixed;
       bottom: 0; left: 0; right: 0;
-      background: #fff;
+      background: #FFFFFF;
       border-top: 1px solid var(--border);
-      display: flex;
-      justify-content: space-around;
-      padding: 8px 0 max(8px, env(safe-area-inset-bottom));
-      z-index: 30;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      padding: 6px 0 calc(6px + env(safe-area-inset-bottom));
+      z-index: 40;
     }
     nav.bottom-nav button {
       background: none;
       border: none;
-      font-size: 0.72rem;
-      font-weight: 600;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      font-size: 0.65rem;
+      font-weight: 700;
       color: var(--muted);
-      padding: 6px 12px;
+      padding: 4px 0;
       cursor: pointer;
+      position: relative;
     }
-    nav.bottom-nav button.active { color: var(--primary); border-top: 2px solid var(--secondary); margin-top: -9px; padding-top: 13px; }
+    nav.bottom-nav button svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 1.9; }
+    nav.bottom-nav button.active { color: var(--primary); }
+    nav.bottom-nav button.active::before {
+      content: "";
+      position: absolute;
+      top: -6px;
+      width: 36px;
+      height: 3px;
+      background: var(--secondary);
+      border-radius: 0 0 3px 3px;
+    }
+    .footer-note { text-align: center; font-size: 0.72rem; color: var(--muted); padding: 12px 8px 4px; }
   </style>
 </head>
 <body>
@@ -146,20 +266,41 @@
   <main>
     <section id="tab-home" class="tab-panel active"></section>
     <section id="tab-feature" class="tab-panel"></section>
+    <section id="tab-desks" class="tab-panel"></section>
     <section id="tab-stats" class="tab-panel"></section>
-    <section id="tab-feed" class="tab-panel"></section>
+    <section id="tab-social" class="tab-panel"></section>
   </main>
 
   <nav class="bottom-nav" role="tablist">
-    <button class="active" data-tab="home">Home</button>
-    <button data-tab="feature">Feature</button>
-    <button data-tab="stats">Stats</button>
-    <button data-tab="feed">Feed</button>
+    <button class="active" data-tab="home">
+      <svg viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1v-9.5z"/></svg>
+      <span>Home</span>
+    </button>
+    <button data-tab="feature">
+      <svg viewBox="0 0 24 24"><path d="M5 4h14a1 1 0 011 1v14a1 1 0 01-1 1H5a1 1 0 01-1-1V5a1 1 0 011-1z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+      <span>Feature</span>
+    </button>
+    <button data-tab="desks">
+      <svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 100-8 4 4 0 000 8z"/><path d="M4 20c0-3.5 3.6-6 8-6s8 2.5 8 6"/></svg>
+      <span>Desks</span>
+    </button>
+    <button data-tab="stats">
+      <svg viewBox="0 0 24 24"><path d="M6 20V10M12 20V4M18 20v-7"/></svg>
+      <span>Stats</span>
+    </button>
+    <button data-tab="social">
+      <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+      <span>Social</span>
+    </button>
   </nav>
 
   <script>
     let appData = null;
     let currentIssue = null;
+    let activeDesk = 'All';
+    let socialFilter = 'All';
+    let likedPosts = JSON.parse(localStorage.getItem('bb_likes') || '{}');
+    let customReplies = JSON.parse(localStorage.getItem('bb_replies') || '{}');
 
     function switchTab(tab) {
       document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
@@ -170,30 +311,60 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    function renderIssue(issue) {
-      currentIssue = issue;
+    function toggleLike(postId) {
+      likedPosts[postId] = !likedPosts[postId];
+      localStorage.setItem('bb_likes', JSON.stringify(likedPosts));
+      renderSocial(currentIssue);
+    }
+
+    function addReply(postId) {
+      const input = document.getElementById('reply-input-' + postId);
+      const text = (input.value || '').trim();
+      if (!text) return;
+      if (!customReplies[postId]) customReplies[postId] = [];
+      customReplies[postId].push({
+        name: 'You (Fan)',
+        handle: '@CalFaithful',
+        tag: 'Reader',
+        text
+      });
+      localStorage.setItem('bb_replies', JSON.stringify(customReplies));
+      renderSocial(currentIssue);
+    }
+
+    function setDeskFilter(desk) {
+      activeDesk = desk;
+      renderDesks();
+    }
+
+    function setSocialFilter(f) {
+      socialFilter = f;
+      renderSocial(currentIssue);
+    }
+
+    function renderHome(issue) {
       document.getElementById('tab-home').innerHTML = `
-        <div class="card">
-          <div class="score-banner">
-            <div class="score-meta">${issue.week} • Final • ${issue.date}</div>
-            <div class="score-row">
-              <span>${issue.game.homeTeam}</span><span>${issue.game.homeScore}</span>
-            </div>
-            <div class="score-row">
-              <span>${issue.game.opponent}</span><span>${issue.game.awayScore}</span>
-            </div>
-            <div class="score-loc">${issue.game.location}</div>
+        <div class="scoreboard">
+          <div class="sb-grid">
+            <div><div class="sb-team">${issue.game.homeTeam}</div><div class="sb-score">${issue.game.homeScore}</div></div>
+            <div class="sb-final">Final</div>
+            <div><div class="sb-team">${issue.game.opponent}</div><div class="sb-score">${issue.game.awayScore}</div></div>
           </div>
-          <div class="card-pad">
-            <div class="kicker">${issue.outlet} Special Feature</div>
-            <h1 class="headline">${issue.headline}</h1>
-            <p class="subheadline">${issue.subheadline}</p>
-            <button class="btn" onclick="switchTab('feature')">Read Full Feature</button>
+          <div class="sb-loc">${issue.game.location} • ${issue.game.result === 'W' ? 'Win' : 'Loss'}</div>
+        </div>
+        <div class="card card-pad">
+          <div class="kicker">${issue.week} / ${issue.date} / Football</div>
+          <h1 class="headline">${issue.headline}</h1>
+          <p class="subheadline">${issue.subheadline}</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn" onclick="switchTab('feature')">Read Full Feature →</button>
+            <button class="btn btn-ghost" onclick="switchTab('social')">@CalFootball Feed</button>
           </div>
         </div>
         <div class="card card-pad">
           <div class="kicker">Player of the Game</div>
-          <div style="font-weight:800;font-size:1.1rem;">#${issue.featuredPlayer.number} ${issue.featuredPlayer.name} (${issue.featuredPlayer.position})</div>
+          <div style="font-family:Georgia,serif;font-weight:700;font-size:1.25rem;color:var(--primary);">#${issue.featuredPlayer.number} ${issue.featuredPlayer.name}</div>
+          <div style="font-size:0.78rem;color:var(--muted);margin-bottom:4px;">${issue.featuredPlayer.position} • ${issue.week}</div>
           <div class="stat-grid">
             ${issue.featuredPlayer.stats.map(s => `
               <div class="stat-box">
@@ -204,22 +375,25 @@
             `).join('')}
           </div>
         </div>
+        <div class="footer-note">The Berkeley Beat • ${appData.publication.season} Season • ${appData.publication.coach}</div>
       `;
+    }
 
+    function renderFeature(issue) {
       document.getElementById('tab-feature').innerHTML = `
         <div class="card">
           <div class="cover-wrap">
             <img src="${issue.coverImage}" alt="${issue.headline} cover"
                  onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
             <div class="cover-fallback" style="display:none;">
-              Drop your approved cover image at:<br /><strong>${issue.coverImage}</strong>
+              Upload cover PNG at:<br /><strong>${issue.coverImage}</strong>
             </div>
           </div>
           <div class="card-pad article">
-            <div class="kicker">${issue.outlet} • ${issue.week}</div>
+            <div class="kicker">${issue.week} / ${issue.date} / ${issue.section || 'Cover Story'}</div>
             <h1 class="headline">${issue.headline}</h1>
             <p class="subheadline">${issue.subheadline}</p>
-            <div class="byline">By <strong>${issue.byline}</strong> • ${issue.date}</div>
+            <div class="byline">By <strong>${issue.byline}</strong> • ${issue.outlet}</div>
             ${issue.articleParagraphs.map((p, idx) =>
               idx === 1
                 ? `<p>${p}</p><blockquote class="pull-quote">“${issue.pullQuote}”<cite>— ${issue.pullQuoteAttribution}</cite></blockquote>`
@@ -228,11 +402,56 @@
           </div>
         </div>
       `;
+    }
 
+    function renderDesks() {
+      const desks = ['All', ...new Set(appData.writers.map(w => w.desk))];
+      const filteredWriters = activeDesk === 'All'
+        ? appData.writers
+        : appData.writers.filter(w => w.desk === activeDesk);
+      const allPieces = appData.desksContent || [];
+      const filteredPieces = activeDesk === 'All'
+        ? allPieces
+        : allPieces.filter(c => c.desk === activeDesk);
+
+      document.getElementById('tab-desks').innerHTML = `
+        <div style="margin-bottom:8px;">
+          <div class="kicker">Media Ecosystem</div>
+          <h2 class="section-title">Desks & Beat Writers</h2>
+          <p class="subheadline" style="margin-bottom:10px;">Tap a desk to filter coverage and writer lore across the dynasty.</p>
+        </div>
+        <div class="chip-row">
+          ${desks.map(d => `<button class="chip ${activeDesk === d ? 'active' : ''}" onclick="setDeskFilter('${d}')">${d}</button>`).join('')}
+        </div>
+        <div class="card">
+          ${filteredWriters.map(w => `
+            <div class="writer-card">
+              <div class="avatar">${w.initials}</div>
+              <div class="writer-meta">
+                <div class="writer-name">${w.name} <span class="pill">${w.desk}</span></div>
+                <div class="writer-outlet">${w.outlet} • ${w.handle}</div>
+                <div class="writer-bio">${w.lore}</div>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+        <div class="kicker" style="margin:12px 0 6px;">Latest Desk Dispatches</div>
+        ${filteredPieces.map(piece => `
+          <div class="card card-pad">
+            <div class="kicker">${piece.desk} • ${piece.week}</div>
+            <div style="font-family:Georgia,serif;font-weight:700;font-size:1.1rem;color:var(--primary);margin-bottom:4px;">${piece.title}</div>
+            <div style="font-size:0.78rem;color:var(--muted);margin-bottom:6px;">By ${piece.author} (${piece.outlet})</div>
+            <p style="font-size:0.9rem;color:#374151;">${piece.excerpt}</p>
+          </div>
+        `).join('')}
+      `;
+    }
+
+    function renderStats(issue) {
       document.getElementById('tab-stats').innerHTML = `
         <div class="card card-pad">
           <div class="kicker">${issue.week} Box Score Snapshot</div>
-          <h2 style="font-family:Georgia,serif;margin-bottom:4px;">${issue.featuredPlayer.name}</h2>
+          <h2 class="section-title">${issue.featuredPlayer.name}</h2>
           <p class="subheadline" style="margin-bottom:10px;">${issue.game.homeTeam} ${issue.game.homeScore}, ${issue.game.opponent} ${issue.game.awayScore}</p>
           <div class="stat-grid">
             ${issue.featuredPlayer.stats.map(s => `
@@ -245,23 +464,88 @@
           </div>
         </div>
       `;
+    }
 
-      document.getElementById('tab-feed').innerHTML = `
+    function renderSocial(issue) {
+      const posts = issue.socialPosts || [];
+      const filtered = socialFilter === 'All'
+        ? posts
+        : posts.filter(p => p.category === socialFilter);
+
+      document.getElementById('tab-social').innerHTML = `
+        <div style="margin-bottom:8px;">
+          <div class="kicker">${issue.week} / Live Timeline</div>
+          <h2 class="section-title">The Conversation</h2>
+          <p class="subheadline" style="margin-bottom:10px;">Official team posts, fan reactions, and replies. Tap Reply to chime in.</p>
+        </div>
+        <div class="chip-row">
+          ${['All', 'Team', 'Fans', 'Media'].map(f => `<button class="chip ${socialFilter === f ? 'active' : ''}" onclick="setSocialFilter('${f}')">${f}</button>`).join('')}
+        </div>
         <div class="card">
-          <div class="card-pad" style="border-bottom:1px solid var(--border);">
-            <div class="kicker" style="margin-bottom:0;">Social & Beat Reactions • ${issue.week}</div>
-          </div>
-          ${issue.feed.map(post => `
-            <div class="tweet">
-              <div class="tweet-head">
-                <div><span class="tweet-name">${post.name}</span><span class="tweet-handle">${post.handle}</span></div>
-                <span class="pill">${post.tag}</span>
+          ${filtered.map(post => {
+            const isLiked = !!likedPosts[post.id];
+            const likeCount = (post.likes || 0) + (isLiked ? 1 : 0);
+            const allReplies = [...(post.replies || []), ...(customReplies[post.id] || [])];
+            return `
+              <div class="post-card">
+                <div class="post-head">
+                  <div class="avatar ${post.isTeam ? 'team' : ''}">${post.initials}</div>
+                  <div style="flex:1;min-width:0;">
+                    <div class="post-author-row">
+                      <span class="post-name">${post.name}</span>
+                      ${post.verified ? '<span class="verified">✓</span>' : ''}
+                      <span class="post-handle">${post.handle}</span>
+                      <span class="pill">${post.tag}</span>
+                    </div>
+                    <div class="post-text">${post.text}</div>
+                    ${post.graphic ? `
+                      <div class="post-graphic">
+                        <div class="post-graphic-tag">${post.graphic.kicker}</div>
+                        <div class="post-graphic-score">${post.graphic.headline}</div>
+                        <div class="post-graphic-sub">${post.graphic.sub}</div>
+                      </div>
+                    ` : ''}
+                    <div class="post-actions">
+                      <button class="action-btn ${isLiked ? 'liked' : ''}" onclick="toggleLike('${post.id}')">
+                        ${isLiked ? '♥' : '♡'} ${likeCount}
+                      </button>
+                      <span class="action-btn">💬 ${allReplies.length}</span>
+                      <span class="action-btn">↻ ${post.reposts || 0}</span>
+                    </div>
+                    ${allReplies.length ? `
+                      <div class="replies-thread">
+                        ${allReplies.map(r => `
+                          <div class="reply-item">
+                            <div class="post-author-row">
+                              <span class="post-name" style="font-size:0.82rem;">${r.name}</span>
+                              <span class="post-handle" style="font-size:0.75rem;">${r.handle}</span>
+                              ${r.tag ? `<span class="pill" style="font-size:0.62rem;">${r.tag}</span>` : ''}
+                            </div>
+                            <div class="post-text" style="font-size:0.86rem;margin:3px 0 0;">${r.text}</div>
+                          </div>
+                        `).join('')}
+                      </div>
+                    ` : ''}
+                    <div class="reply-composer">
+                      <input id="reply-input-${post.id}" type="text" placeholder="Reply as @CalFaithful..." />
+                      <button onclick="addReply('${post.id}')">Reply</button>
+                    </div>
+                  </div>
+                </div>
               </div>
-              <div class="tweet-text">${post.text}</div>
-            </div>
-          `).join('')}
+            `;
+          }).join('')}
         </div>
       `;
+    }
+
+    function renderIssue(issue) {
+      currentIssue = issue;
+      renderHome(issue);
+      renderFeature(issue);
+      renderDesks();
+      renderStats(issue);
+      renderSocial(issue);
     }
 
     async function init() {
