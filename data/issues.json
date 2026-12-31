@@ -2623,7 +2623,7 @@
       "badge": "blue",
       "group": "Pac-12",
       "outlet": "247Sports West",
-      "pfp": "public/images/1A4B46AD-64BB-4727-9538-FA1E26D2D213.jpeg",
+      "pfp": "public/images/IMG_4427.webp",
       "lore": "National recruiting editor focused on West Coast trenches and QB pipelines.",
       "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
@@ -2665,7 +2665,7 @@
       "badge": "gold",
       "group": "Media",
       "outlet": "On3 Network",
-      "pfp": "public/images/B975EDF3-2FFE-430A-BE75-10E484B2A5CE.jpeg",
+      "pfp": "public/images/1A4B46AD-64BB-4727-9538-FA1E26D2D213.jpeg",
       "lore": "Official recruiting news, Top 5 cuts, RPM predictions, and official visit buzz.",
       "style": "Beat/reporting — clean sentences, cites stats and quotes."
     },
@@ -2679,7 +2679,7 @@
       "badge": "gold",
       "group": "National",
       "outlet": "Pro Football Focus",
-      "pfp": "",
+      "pfp": "public/images/B975EDF3-2FFE-430A-BE75-10E484B2A5CE.jpeg",
       "lore": "Player grades, big-time throws, pressure rates, and EPA/play graphics.",
       "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
