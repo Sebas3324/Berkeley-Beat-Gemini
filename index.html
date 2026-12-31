@@ -450,27 +450,37 @@
           <div style="font-size:0.78rem;opacity:0.9;margin-top:2px;">${p.role || ''}</div>
         </div>
       `;
+      const logRows = (p.gameLog || []).map(g => `
+        <div style="display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid var(--border);font-size:0.8rem;">
+          <div style="font-weight:800;color:var(--primary);min-width:86px;">${g.wk} ${g.opp}</div>
+          <div style="flex:1;color:var(--text);text-align:right;">${g.line}</div>
+        </div>
+      `).join('');
       document.getElementById('modal-body').innerHTML = `
-        <div class="stat-grid" style="margin-top:0;margin-bottom:12px;">
+        <div class="stat-grid" style="margin-top:0;margin-bottom:10px;">
           <div class="stat-box">
-            <div class="stat-label">Overall Rating</div>
+            <div class="stat-label">OVR / Archetype</div>
             <div class="stat-val">${p.ovr || '—'}</div>
-            <div class="stat-note">Preseason baseline</div>
+            <div class="stat-note">${p.archetype || p.role || ''}</div>
           </div>
           <div class="stat-box">
-            <div class="stat-label">Position / Class</div>
-            <div class="stat-val" style="font-size:1.1rem;">${p.pos} • ${p.cls || '—'}</div>
-            <div class="stat-note">${p.num && p.num !== '—' ? 'Jersey #' + p.num : 'No jersey listed'}</div>
+            <div class="stat-label">Physicals & Origin</div>
+            <div class="stat-val" style="font-size:1.0rem;">${p.height || '—'} / ${p.weight || '—'}</div>
+            <div class="stat-note">${p.hometown || 'Hometown not logged'}</div>
           </div>
         </div>
+        ${p.stars ? `<div class="modal-box"><div class="modal-label">Status / Accolades</div><div style="font-size:0.86rem;font-weight:700;color:var(--primary);">${p.stars}</div></div>` : ''}
+        ${p.bio ? `<div class="modal-box"><div class="modal-label">Player Bio</div><div style="font-size:0.84rem;color:var(--text);">${p.bio}</div></div>` : ''}
         <div class="modal-box">
-          <div class="modal-label">Key Attributes & Scouting Profile</div>
-          <div style="font-size:0.88rem;font-weight:700;color:var(--primary);">${p.key || '—'}</div>
+          <div class="modal-label">Key Ratings</div>
+          <div style="font-size:0.84rem;font-weight:700;color:var(--primary);">${p.key || '—'}</div>
         </div>
         <div class="modal-box">
-          <div class="modal-label">Cumulative 2026 Stats</div>
-          <div style="font-size:0.9rem;color:var(--text);">${p.stats && p.stats !== '—' ? p.stats : 'No recorded stats yet.'}</div>
+          <div class="modal-label">2026 Season Totals</div>
+          <div style="font-size:0.88rem;font-weight:700;color:var(--text);">${p.seasonTotals || p.stats || 'No recorded stats yet.'}</div>
+          ${p.advanced && p.advanced !== '—' ? `<div style="font-size:0.78rem;color:var(--muted);margin-top:4px;"><strong>Advanced:</strong> ${p.advanced}</div>` : ''}
         </div>
+        ${logRows ? `<div class="modal-box"><div class="modal-label">Game-by-Game Log</div>${logRows}</div>` : ''}
       `;
       document.getElementById('player-modal').classList.add('open');
     }
@@ -646,7 +656,7 @@
                 <div class="row-main">
                   <div class="row-title">${p.name} <span class="pill">${p.pos}</span> ${p.num && p.num !== '—' ? `<span style="font-size:0.74rem;color:var(--muted);">#${p.num}</span>` : ''}</div>
                   <div class="row-sub">${p.cls || ''} • ${p.role || ''}</div>
-                  ${p.stats && p.stats !== '—' ? `<div style="font-size:0.74rem;color:var(--primary);font-weight:700;margin-top:2px;">${p.stats}</div>` : ''}
+                  ${(p.seasonTotals || p.stats) && (p.seasonTotals || p.stats) !== '—' ? `<div style="font-size:0.74rem;color:var(--primary);font-weight:700;margin-top:2px;">${p.seasonTotals || p.stats}</div>` : ''}
                 </div>
                 <div class="row-right">
                   <div class="ovr-badge">${p.ovr || '—'}</div>
@@ -708,9 +718,26 @@
           </div>
         `;
       } else {
+        const tp = appData.teamProfile;
         content = `
+          ${tp ? `
+            <div class="card">
+              <div style="background:linear-gradient(135deg,#002347,#003262);color:#fff;padding:16px;border-bottom:3px solid var(--secondary);">
+                <div style="font-size:0.65rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--secondary);font-weight:800;">${tp.conference} • ${tp.rank} • ${tp.prestige}</div>
+                <div style="font-family:Georgia,serif;font-size:1.35rem;font-weight:700;margin:2px 0;">${tp.school}</div>
+                <div style="font-size:0.84rem;opacity:0.92;">${tp.record} • ${tp.headCoach}</div>
+                <div style="font-size:0.76rem;color:#CBD5E1;margin-top:4px;">${tp.scheme} • OVR ${tp.ratings.OVR} / OFF ${tp.ratings.OFF} / DEF ${tp.ratings.DEF}</div>
+              </div>
+              <div class="card-pad">
+                <div class="kicker">2026 Team Season Stats</div>
+                <div class="stat-grid">
+                  ${tp.seasonStats.map(s => `<div class="stat-box"><div class="stat-label">${s.label}</div><div class="stat-val">${s.value}</div><div class="stat-note">${s.note}</div></div>`).join('')}
+                </div>
+              </div>
+            </div>
+          ` : ''}
           <div class="card card-pad">
-            <div class="kicker">${issue.week} Snapshot</div>
+            <div class="kicker">${issue.week} Spotlight</div>
             <h2 class="section-title">${issue.featuredPlayer.name}</h2>
             <div class="stat-grid">
               ${issue.featuredPlayer.stats.map(s => `<div class="stat-box"><div class="stat-label">${s.label}</div><div class="stat-val">${s.value}</div><div class="stat-note">${s.note}</div></div>`).join('')}
