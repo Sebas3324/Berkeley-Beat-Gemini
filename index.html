@@ -14,23 +14,41 @@
       --secondary: #FDB515;
       --bg: #F7F5F0;
       --card: #FFFFFF;
-      --text: #111827;
-      --muted: #6B7280;
+      --text: #0F1419;
+      --muted: #536471;
       --border: #E5E0D5;
       --pill-bg: #EEF2F7;
+      --x-blue: #1D9BF0;
+      --x-bg: #FFFFFF;
+      --x-card: #FFFFFF;
+      --x-border: #EFF3F4;
+      --x-text: #0F1419;
+      --x-muted: #536471;
+      --x-hover: #F7F9F9;
+    }
+    body.x-dark {
+      --x-bg: #000000;
+      --x-card: #000000;
+      --x-border: #2F3336;
+      --x-text: #E7E9EA;
+      --x-muted: #71767B;
+      --x-hover: #16181C;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      padding-bottom: calc(78px + env(safe-area-inset-bottom));
-      line-height: 1.5;
+      padding-bottom: calc(74px + env(safe-area-inset-bottom));
+      line-height: 1.45;
     }
-    header {
+    body.social-mode.x-dark { background: #000000; color: #E7E9EA; }
+    body.social-mode:not(.x-dark) { background: #FFFFFF; }
+
+    header.app-header {
       background: var(--primary);
       color: #fff;
-      padding: calc(12px + env(safe-area-inset-top)) 16px 12px;
+      padding: calc(10px + env(safe-area-inset-top)) 14px 10px;
       position: sticky;
       top: 0;
       z-index: 40;
@@ -38,22 +56,24 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 8px;
     }
     .brand { display: flex; flex-direction: column; min-width: 0; }
-    .brand-title { font-family: Georgia, "Times New Roman", serif; font-size: 1.2rem; font-weight: 700; letter-spacing: 0.01em; line-height: 1.1; }
-    .brand-sub { font-size: 0.65rem; color: var(--secondary); text-transform: uppercase; letter-spacing: 0.09em; margin-top: 2px; font-weight: 600; }
+    .brand-title { font-family: Georgia, "Times New Roman", serif; font-size: 1.15rem; font-weight: 700; line-height: 1.1; }
+    .brand-sub { font-size: 0.62rem; color: var(--secondary); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 2px; font-weight: 700; }
     select.issue-select {
       background: #fff;
       color: var(--primary);
       border: none;
       border-radius: 6px;
-      padding: 6px 10px;
-      font-size: 0.78rem;
+      padding: 5px 8px;
+      font-size: 0.76rem;
       font-weight: 700;
-      max-width: 170px;
+      max-width: 155px;
     }
-    main { max-width: 640px; margin: 0 auto; padding: 14px; }
+
+    main { max-width: 620px; margin: 0 auto; padding: 14px; }
+    body.social-mode main { padding: 0; max-width: 600px; }
     .tab-panel { display: none; }
     .tab-panel.active { display: block; }
 
@@ -63,24 +83,21 @@
       border-radius: 12px;
       overflow: hidden;
       margin-bottom: 14px;
-      box-shadow: 0 1px 2px rgba(0,0,0,0.03);
     }
     .card-pad { padding: 16px; }
-    .kicker { font-size: 0.68rem; font-weight: 800; color: var(--primary); text-transform: uppercase; letter-spacing: 0.09em; margin-bottom: 6px; }
-    h1.headline { font-family: Georgia, serif; font-size: 1.65rem; line-height: 1.16; color: var(--primary); margin-bottom: 8px; }
-    h2.section-title { font-family: Georgia, serif; font-size: 1.3rem; color: var(--primary); margin-bottom: 4px; }
-    .subheadline { color: #4B5563; font-size: 0.94rem; margin-bottom: 12px; }
+    .kicker { font-size: 0.67rem; font-weight: 800; color: var(--primary); text-transform: uppercase; letter-spacing: 0.09em; margin-bottom: 5px; }
+    h1.headline { font-family: Georgia, serif; font-size: 1.6rem; line-height: 1.16; color: var(--primary); margin-bottom: 8px; }
+    h2.section-title { font-family: Georgia, serif; font-size: 1.25rem; color: var(--primary); margin-bottom: 4px; }
+    .subheadline { color: #4B5563; font-size: 0.92rem; margin-bottom: 12px; }
     .byline { font-size: 0.78rem; color: var(--muted); border-top: 1px solid var(--border); padding-top: 10px; margin-bottom: 14px; }
-    .byline strong { color: var(--text); }
 
-    /* Scoreboard Card */
+    /* Scoreboard */
     .scoreboard {
       background: var(--primary);
       color: #fff;
       padding: 18px 16px;
       border-radius: 12px;
       margin-bottom: 14px;
-      box-shadow: 0 4px 10px rgba(0,50,98,0.12);
     }
     .sb-grid { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; text-align: center; gap: 8px; }
     .sb-team { font-size: 0.85rem; font-weight: 600; opacity: 0.92; }
@@ -88,174 +105,223 @@
     .sb-final { font-size: 0.68rem; font-weight: 800; color: var(--secondary); text-transform: uppercase; letter-spacing: 0.1em; }
     .sb-loc { text-align: center; font-size: 0.74rem; color: #CBD5E1; margin-top: 10px; }
 
-    /* Buttons */
     .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--primary);
-      color: #fff;
-      border: none;
-      border-radius: 8px;
-      padding: 10px 14px;
-      font-weight: 700;
-      font-size: 0.86rem;
-      cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--primary); color: #fff; border: none;
+      border-radius: 8px; padding: 9px 14px; font-weight: 700; font-size: 0.84rem; cursor: pointer;
     }
     .btn-ghost { background: var(--pill-bg); color: var(--primary); }
 
     /* Cover & Article */
-    .cover-wrap { background: #0f172a; min-height: 240px; display: flex; align-items: center; justify-content: center; }
+    .cover-wrap { background: #0f172a; min-height: 220px; display: flex; align-items: center; justify-content: center; }
     .cover-wrap img { width: 100%; height: auto; display: block; object-fit: cover; }
     .cover-fallback { color: #cbd5e1; text-align: center; padding: 36px 20px; font-size: 0.82rem; }
-    .article p { font-family: Georgia, serif; font-size: 1rem; margin-bottom: 14px; color: #1F2937; }
+    .article p { font-family: Georgia, serif; font-size: 0.98rem; margin-bottom: 14px; color: #1F2937; }
     blockquote.pull-quote {
-      border-left: 4px solid var(--secondary);
-      padding: 10px 14px;
-      margin: 16px 0;
-      background: #FAF8F3;
-      font-family: Georgia, serif;
-      font-style: italic;
-      font-size: 1.03rem;
-      color: var(--primary);
+      border-left: 4px solid var(--secondary); padding: 10px 14px; margin: 16px 0;
+      background: #FAF8F3; font-family: Georgia, serif; font-style: italic; font-size: 1.02rem; color: var(--primary);
     }
-    blockquote.pull-quote cite { display: block; font-style: normal; font-family: -apple-system, sans-serif; font-size: 0.75rem; color: var(--muted); margin-top: 6px; }
+    blockquote.pull-quote cite { display: block; font-style: normal; font-family: -apple-system, sans-serif; font-size: 0.74rem; color: var(--muted); margin-top: 6px; }
 
     /* Stats */
     .stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 10px; }
     .stat-box { background: #FAF8F3; border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
-    .stat-label { font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); font-weight: 700; }
-    .stat-val { font-size: 1.4rem; font-weight: 800; color: var(--primary); margin: 2px 0; }
-    .stat-note { font-size: 0.74rem; color: var(--muted); }
+    .stat-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); font-weight: 700; }
+    .stat-val { font-size: 1.35rem; font-weight: 800; color: var(--primary); margin: 2px 0; }
+    .stat-note { font-size: 0.73rem; color: var(--muted); }
 
-    /* Filter Chips */
-    .chip-row { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 10px; margin-bottom: 6px; scrollbar-width: none; }
+    /* Chips */
+    .chip-row { display: flex; gap: 7px; overflow-x: auto; padding: 0 0 10px; scrollbar-width: none; }
     .chip-row::-webkit-scrollbar { display: none; }
     .chip {
-      flex: 0 0 auto;
-      background: #fff;
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 0.78rem;
-      font-weight: 600;
-      cursor: pointer;
+      flex: 0 0 auto; background: #fff; border: 1px solid var(--border); color: var(--text);
+      padding: 6px 12px; border-radius: 999px; font-size: 0.77rem; font-weight: 700; cursor: pointer;
     }
     .chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
 
-    /* Desks / Writers */
-    .writer-card { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-bottom: 1px solid var(--border); }
+    /* Desks */
+    .writer-card { display: flex; gap: 12px; align-items: flex-start; padding: 13px 16px; border-bottom: 1px solid var(--border); }
     .writer-card:last-child { border-bottom: none; }
-    .avatar {
-      width: 42px; height: 42px; border-radius: 50%;
-      background: var(--primary); color: var(--secondary);
-      display: flex; align-items: center; justify-content: center;
-      font-weight: 800; font-size: 0.9rem; flex-shrink: 0;
-    }
-    .avatar.team { background: var(--primary-dark); border: 2px solid var(--secondary); font-family: Georgia, serif; }
-    .writer-meta { flex: 1; min-width: 0; }
-    .writer-name { font-weight: 700; font-size: 0.94rem; }
+    .writer-name { font-weight: 800; font-size: 0.92rem; display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
     .writer-outlet { font-size: 0.74rem; color: var(--primary); font-weight: 700; }
-    .writer-bio { font-size: 0.82rem; color: #4B5563; margin-top: 4px; }
-    .pill { font-size: 0.68rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--pill-bg); color: var(--primary); display: inline-block; }
+    .writer-bio { font-size: 0.81rem; color: #4B5563; margin-top: 3px; }
+    .pill { font-size: 0.66rem; font-weight: 700; padding: 2px 7px; border-radius: 999px; background: var(--pill-bg); color: var(--primary); }
 
-    /* Twitter / Social Clone */
-    .post-card { padding: 14px 16px; border-bottom: 1px solid var(--border); }
-    .post-card:last-child { border-bottom: none; }
-    .post-head { display: flex; gap: 10px; align-items: flex-start; }
-    .post-author-row { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
-    .post-name { font-weight: 800; font-size: 0.9rem; }
-    .verified {
+    /* Avatar System */
+    .pfp {
+      width: 40px; height: 40px; border-radius: 50%;
+      flex-shrink: 0; overflow: hidden; display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 0.8rem; letter-spacing: 0.02em; color: #fff;
+      border: 1px solid rgba(0,0,0,0.08);
+    }
+    .pfp.sm { width: 32px; height: 32px; font-size: 0.68rem; }
+    .pfp img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    /* X / Twitter UI */
+    .x-shell { background: var(--x-bg); color: var(--x-text); min-height: 100vh; }
+    .x-topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 10px 14px; border-bottom: 1px solid var(--x-border);
+      position: sticky; top: calc(56px + env(safe-area-inset-top)); z-index: 30;
+      background: var(--x-bg);
+    }
+    .x-tabs { display: flex; gap: 16px; }
+    .x-tab {
+      background: none; border: none; color: var(--x-muted); font-size: 0.88rem;
+      font-weight: 700; padding: 4px 0 8px; cursor: pointer; position: relative;
+    }
+    .x-tab.active { color: var(--x-text); }
+    .x-tab.active::after {
+      content: ""; position: absolute; left: 0; right: 0; bottom: 0;
+      height: 3px; background: var(--x-blue); border-radius: 3px;
+    }
+    .theme-btn {
+      background: var(--x-hover); border: 1px solid var(--x-border); color: var(--x-text);
+      border-radius: 999px; width: 32px; height: 32px; font-size: 0.9rem; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+    }
+
+    /* Trending Strip */
+    .x-trending {
+      display: flex; gap: 10px; overflow-x: auto; padding: 10px 14px;
+      border-bottom: 1px solid var(--x-border); scrollbar-width: none;
+    }
+    .x-trending::-webkit-scrollbar { display: none; }
+    .trend-item {
+      flex: 0 0 auto; background: var(--x-hover); border: 1px solid var(--x-border);
+      border-radius: 10px; padding: 7px 11px; min-width: 145px;
+    }
+    .trend-cat { font-size: 0.65rem; color: var(--x-muted); font-weight: 600; }
+    .trend-topic { font-size: 0.82rem; font-weight: 800; color: var(--x-text); margin: 1px 0; }
+    .trend-vol { font-size: 0.66rem; color: var(--x-muted); }
+
+    /* Composer */
+    .x-composer {
+      display: flex; gap: 10px; padding: 12px 14px;
+      border-bottom: 6px solid var(--x-border);
+    }
+    .x-composer-body { flex: 1; min-width: 0; }
+    .x-composer textarea {
+      width: 100%; border: none; background: transparent; color: var(--x-text);
+      font-family: inherit; font-size: 0.96rem; resize: none; outline: none; min-height: 48px;
+    }
+    .x-composer textarea::placeholder { color: var(--x-muted); }
+    .x-composer-foot {
+      display: flex; align-items: center; justify-content: space-between;
+      border-top: 1px solid var(--x-border); padding-top: 8px; margin-top: 4px;
+    }
+    .x-post-btn {
+      background: var(--x-blue); color: #fff; border: none; border-radius: 999px;
+      padding: 6px 16px; font-weight: 800; font-size: 0.84rem; cursor: pointer;
+    }
+
+    /* Tweet */
+    .x-tweet {
+      padding: 12px 14px; border-bottom: 1px solid var(--x-border);
+      display: flex; gap: 10px; align-items: flex-start;
+    }
+    .x-tweet-col { flex: 1; min-width: 0; }
+    .x-head { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; line-height: 1.25; }
+    .x-name { font-weight: 800; font-size: 0.9rem; color: var(--x-text); }
+    .x-handle { font-size: 0.82rem; color: var(--x-muted); }
+    .x-time { font-size: 0.82rem; color: var(--x-muted); }
+    .v-blue {
       display: inline-flex; align-items: center; justify-content: center;
       width: 15px; height: 15px; border-radius: 50%;
-      background: #1D9BF0; color: #fff; font-size: 0.62rem; font-weight: 900;
+      background: #1D9BF0; color: #fff; font-size: 0.6rem; font-weight: 900;
     }
-    .post-handle { color: var(--muted); font-size: 0.8rem; }
-    .post-text { font-size: 0.93rem; color: #111827; margin: 6px 0 8px; }
-    .post-graphic {
-      background: linear-gradient(135deg, #002347, #003262);
-      color: #fff;
-      border-radius: 10px;
-      padding: 16px;
-      margin: 8px 0 10px;
-      border: 1px solid #1E3A5F;
-      text-align: center;
+    .v-gold {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 15px; height: 15px; border-radius: 50%;
+      background: #EAB308; color: #000; font-size: 0.6rem; font-weight: 900;
     }
-    .post-graphic-tag { font-size: 0.65rem; letter-spacing: 0.14em; color: var(--secondary); font-weight: 800; text-transform: uppercase; }
-    .post-graphic-score { font-size: 1.5rem; font-weight: 900; margin: 6px 0 2px; }
-    .post-graphic-sub { font-size: 0.78rem; color: #CBD5E1; }
-    .post-actions { display: flex; gap: 18px; align-items: center; margin-top: 6px; }
-    .action-btn {
-      background: none; border: none; color: var(--muted);
-      font-size: 0.8rem; font-weight: 600; cursor: pointer;
-      display: inline-flex; align-items: center; gap: 5px; padding: 2px 0;
+    .x-text { font-size: 0.93rem; color: var(--x-text); margin: 4px 0 8px; white-space: pre-wrap; }
+    .x-text .mention, .x-text .tag { color: var(--x-blue); }
+
+    /* Media Graphic */
+    .x-graphic {
+      background: linear-gradient(135deg, #001B36, #003262);
+      color: #fff; border-radius: 14px; padding: 18px 14px; margin: 6px 0 8px;
+      border: 1px solid var(--x-border); text-align: center;
     }
-    .action-btn.liked { color: #E11D48; }
-    .replies-thread { margin-left: 24px; padding-left: 12px; border-left: 2px solid var(--border); margin-top: 10px; }
-    .reply-item { padding: 8px 0; border-bottom: 1px dashed #ECE7DC; }
-    .reply-item:last-child { border-bottom: none; }
-    .reply-composer { display: flex; gap: 8px; margin-top: 10px; }
-    .reply-composer input {
-      flex: 1;
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 8px 12px;
-      font-size: 0.84rem;
-      background: #FAF8F3;
+    .x-graphic-kicker { font-size: 0.64rem; letter-spacing: 0.14em; color: var(--secondary); font-weight: 800; text-transform: uppercase; }
+    .x-graphic-title { font-size: 1.45rem; font-weight: 900; margin: 5px 0 3px; }
+    .x-graphic-sub { font-size: 0.78rem; color: #CBD5E1; }
+
+    /* Quote Tweet */
+    .x-quote {
+      border: 1px solid var(--x-border); border-radius: 12px; padding: 10px 12px;
+      margin: 6px 0 8px; background: var(--x-hover);
     }
-    .reply-composer button {
-      background: var(--primary);
-      color: #fff;
-      border: none;
-      border-radius: 999px;
-      padding: 8px 14px;
-      font-size: 0.8rem;
-      font-weight: 700;
-      cursor: pointer;
+    .x-quote-text { font-size: 0.85rem; color: var(--x-text); margin-top: 3px; }
+
+    /* Poll */
+    .x-poll { margin: 6px 0 10px; display: flex; flex-direction: column; gap: 6px; }
+    .poll-opt {
+      position: relative; border: 1px solid var(--x-blue); border-radius: 999px;
+      padding: 7px 12px; font-size: 0.84rem; font-weight: 700; color: var(--x-blue);
+      cursor: pointer; overflow: hidden; display: flex; justify-content: space-between;
+      background: transparent;
+    }
+    .poll-opt.voted { border-color: var(--x-border); color: var(--x-text); }
+    .poll-bar {
+      position: absolute; left: 0; top: 0; bottom: 0;
+      background: rgba(29, 155, 240, 0.22); z-index: 0;
+    }
+    .poll-opt span { position: relative; z-index: 1; }
+    .poll-meta { font-size: 0.74rem; color: var(--x-muted); }
+
+    /* Actions */
+    .x-actions {
+      display: flex; justify-content: space-between; max-width: 340px;
+      margin-top: 6px; color: var(--x-muted);
+    }
+    .x-act {
+      background: none; border: none; color: var(--x-muted); font-size: 0.76rem;
+      display: inline-flex; align-items: center; gap: 4px; cursor: pointer; padding: 2px 0;
+    }
+    .x-act svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 1.7; }
+    .x-act.liked { color: #F91880; }
+    .x-act.liked svg { fill: #F91880; stroke: #F91880; }
+    .x-act.reposted { color: #00BA7C; }
+
+    /* Replies */
+    .x-replies { margin-top: 8px; border-left: 2px solid var(--x-border); padding-left: 12px; }
+    .x-reply { display: flex; gap: 8px; padding: 8px 0; border-top: 1px solid var(--x-border); }
+    .x-reply-box { display: flex; gap: 8px; margin-top: 8px; }
+    .x-reply-box input {
+      flex: 1; border: 1px solid var(--x-border); border-radius: 999px;
+      padding: 7px 12px; font-size: 0.82rem; background: var(--x-hover); color: var(--x-text); outline: none;
+    }
+    .x-reply-box button {
+      background: var(--x-blue); color: #fff; border: none; border-radius: 999px;
+      padding: 6px 13px; font-size: 0.78rem; font-weight: 800; cursor: pointer;
     }
 
     /* Bottom Nav */
     nav.bottom-nav {
-      position: fixed;
-      bottom: 0; left: 0; right: 0;
-      background: #FFFFFF;
-      border-top: 1px solid var(--border);
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      padding: 6px 0 calc(6px + env(safe-area-inset-bottom));
-      z-index: 40;
+      position: fixed; bottom: 0; left: 0; right: 0;
+      background: #FFFFFF; border-top: 1px solid var(--border);
+      display: grid; grid-template-columns: repeat(5, 1fr);
+      padding: 6px 0 calc(6px + env(safe-area-inset-bottom)); z-index: 50;
     }
+    body.social-mode.x-dark nav.bottom-nav { background: #000000; border-top-color: #2F3336; }
     nav.bottom-nav button {
-      background: none;
-      border: none;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 3px;
-      font-size: 0.65rem;
-      font-weight: 700;
-      color: var(--muted);
-      padding: 4px 0;
-      cursor: pointer;
-      position: relative;
+      background: none; border: none; display: flex; flex-direction: column;
+      align-items: center; gap: 3px; font-size: 0.64rem; font-weight: 700;
+      color: var(--muted); padding: 4px 0; cursor: pointer; position: relative;
     }
     nav.bottom-nav button svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 1.9; }
     nav.bottom-nav button.active { color: var(--primary); }
+    body.social-mode.x-dark nav.bottom-nav button.active { color: #FFFFFF; }
     nav.bottom-nav button.active::before {
-      content: "";
-      position: absolute;
-      top: -6px;
-      width: 36px;
-      height: 3px;
-      background: var(--secondary);
-      border-radius: 0 0 3px 3px;
+      content: ""; position: absolute; top: -6px; width: 34px; height: 3px;
+      background: var(--secondary); border-radius: 0 0 3px 3px;
     }
-    .footer-note { text-align: center; font-size: 0.72rem; color: var(--muted); padding: 12px 8px 4px; }
   </style>
 </head>
 <body>
-  <header>
+  <header class="app-header">
     <div class="brand">
       <span class="brand-title" id="pub-name">The Berkeley Beat</span>
       <span class="brand-sub" id="pub-sub">2026 Season</span>
@@ -290,7 +356,7 @@
     </button>
     <button data-tab="social">
       <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
-      <span>Social</span>
+      <span>X / Feed</span>
     </button>
   </nav>
 
@@ -298,49 +364,108 @@
     let appData = null;
     let currentIssue = null;
     let activeDesk = 'All';
-    let socialFilter = 'All';
-    let likedPosts = JSON.parse(localStorage.getItem('bb_likes') || '{}');
-    let customReplies = JSON.parse(localStorage.getItem('bb_replies') || '{}');
+    let socialTab = 'For You';
+    let liked = JSON.parse(localStorage.getItem('bb_v3_likes') || '{}');
+    let reposted = JSON.parse(localStorage.getItem('bb_v3_rts') || '{}');
+    let pollVotes = JSON.parse(localStorage.getItem('bb_v3_polls') || '{}');
+    let customPosts = JSON.parse(localStorage.getItem('bb_v3_posts') || '[]');
+    let customReplies = JSON.parse(localStorage.getItem('bb_v3_replies') || '{}');
+    let isDark = localStorage.getItem('bb_v3_dark') === '1';
+
+    if (isDark) document.body.classList.add('x-dark');
+
+    function getAcct(handle) {
+      return (appData.accounts && appData.accounts[handle]) || {
+        name: handle, handle, initials: handle.replace('@','').slice(0,2).toUpperCase(),
+        color: '#003262', verified: false, badge: ''
+      };
+    }
+
+    function renderPfp(acct, small = false) {
+      const cls = small ? 'pfp sm' : 'pfp';
+      if (acct.pfp) {
+        return `<div class="${cls}" style="background:${acct.color || '#003262'}"><img src="${acct.pfp}" alt="${acct.name}" onerror="this.remove();this.parentNode.textContent='${acct.initials}';" /></div>`;
+      }
+      return `<div class="${cls}" style="background:${acct.color || '#003262'};color:${acct.textColor || '#fff'}">${acct.initials}</div>`;
+    }
+
+    function renderBadge(acct) {
+      if (!acct.verified) return '';
+      return acct.badge === 'gold'
+        ? `<span class="v-gold" title="Official">✓</span>`
+        : `<span class="v-blue" title="Verified">✓</span>`;
+    }
+
+    function formatTweetText(txt) {
+      return txt
+        .replace(/(@\w+)/g, '<span class="mention">$1</span>')
+        .replace(/(#\w+)/g, '<span class="tag">$1</span>');
+    }
 
     function switchTab(tab) {
       document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
       document.getElementById('tab-' + tab).classList.add('active');
-      document.querySelectorAll('nav.bottom-nav button').forEach(b => {
-        b.classList.toggle('active', b.dataset.tab === tab);
-      });
+      document.querySelectorAll('nav.bottom-nav button').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+      document.body.classList.toggle('social-mode', tab === 'social');
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    function toggleLike(postId) {
-      likedPosts[postId] = !likedPosts[postId];
-      localStorage.setItem('bb_likes', JSON.stringify(likedPosts));
+    function toggleDark() {
+      isDark = !isDark;
+      document.body.classList.toggle('x-dark', isDark);
+      localStorage.setItem('bb_v3_dark', isDark ? '1' : '0');
+      renderSocial(currentIssue);
+    }
+
+    function toggleLike(id) {
+      liked[id] = !liked[id];
+      localStorage.setItem('bb_v3_likes', JSON.stringify(liked));
+      renderSocial(currentIssue);
+    }
+
+    function toggleRepost(id) {
+      reposted[id] = !reposted[id];
+      localStorage.setItem('bb_v3_rts', JSON.stringify(reposted));
+      renderSocial(currentIssue);
+    }
+
+    function votePoll(postId, idx) {
+      pollVotes[postId] = idx;
+      localStorage.setItem('bb_v3_polls', JSON.stringify(pollVotes));
+      renderSocial(currentIssue);
+    }
+
+    function postAsMercer() {
+      const box = document.getElementById('mercer-composer');
+      const text = (box.value || '').trim();
+      if (!text) return;
+      const id = 'mercer-' + Date.now();
+      const autoReplies = [
+        { handle: '@NinaTorresCFB', time: 'Just now', text: 'Coach, how much of that focus carries straight into Arizona week?' },
+        { handle: '@OskiAfterDark', time: 'Just now', text: 'Say less Coach. Keep calling the shots and let JKS cook.' },
+        { handle: '@BerkeleyBlues', time: 'Just now', text: 'Love the message. Just want to see clean red-zone execution against a Pac-12 defense.' }
+      ];
+      customPosts.unshift({
+        id, handle: '@CoachMercer_Cal', time: 'Just now', group: 'Cal',
+        text, likes: 124, reposts: 18, views: '2.1K', replies: autoReplies
+      });
+      localStorage.setItem('bb_v3_posts', JSON.stringify(customPosts));
+      box.value = '';
       renderSocial(currentIssue);
     }
 
     function addReply(postId) {
-      const input = document.getElementById('reply-input-' + postId);
-      const text = (input.value || '').trim();
+      const inp = document.getElementById('ri-' + postId);
+      const text = (inp.value || '').trim();
       if (!text) return;
       if (!customReplies[postId]) customReplies[postId] = [];
-      customReplies[postId].push({
-        name: 'You (Fan)',
-        handle: '@CalFaithful',
-        tag: 'Reader',
-        text
-      });
-      localStorage.setItem('bb_replies', JSON.stringify(customReplies));
+      customReplies[postId].push({ handle: '@CoachMercer_Cal', time: 'Just now', text });
+      localStorage.setItem('bb_v3_replies', JSON.stringify(customReplies));
       renderSocial(currentIssue);
     }
 
-    function setDeskFilter(desk) {
-      activeDesk = desk;
-      renderDesks();
-    }
-
-    function setSocialFilter(f) {
-      socialFilter = f;
-      renderSocial(currentIssue);
-    }
+    function setDesk(d) { activeDesk = d; renderDesks(); }
+    function setSocialTab(t) { socialTab = t; renderSocial(currentIssue); }
 
     function renderHome(issue) {
       document.getElementById('tab-home').innerHTML = `
@@ -353,29 +478,21 @@
           <div class="sb-loc">${issue.game.location} • ${issue.game.result === 'W' ? 'Win' : 'Loss'}</div>
         </div>
         <div class="card card-pad">
-          <div class="kicker">${issue.week} / ${issue.date} / Football</div>
+          <div class="kicker">${issue.week} / ${issue.date}</div>
           <h1 class="headline">${issue.headline}</h1>
           <p class="subheadline">${issue.subheadline}</p>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button class="btn" onclick="switchTab('feature')">Read Full Feature →</button>
-            <button class="btn btn-ghost" onclick="switchTab('social')">@CalFootball Feed</button>
+            <button class="btn" onclick="switchTab('feature')">Read Feature →</button>
+            <button class="btn btn-ghost" onclick="switchTab('social')">Open X / Feed</button>
           </div>
         </div>
         <div class="card card-pad">
           <div class="kicker">Player of the Game</div>
-          <div style="font-family:Georgia,serif;font-weight:700;font-size:1.25rem;color:var(--primary);">#${issue.featuredPlayer.number} ${issue.featuredPlayer.name}</div>
-          <div style="font-size:0.78rem;color:var(--muted);margin-bottom:4px;">${issue.featuredPlayer.position} • ${issue.week}</div>
+          <div style="font-family:Georgia,serif;font-weight:700;font-size:1.22rem;color:var(--primary);">#${issue.featuredPlayer.number} ${issue.featuredPlayer.name}</div>
           <div class="stat-grid">
-            ${issue.featuredPlayer.stats.map(s => `
-              <div class="stat-box">
-                <div class="stat-label">${s.label}</div>
-                <div class="stat-val">${s.value}</div>
-                <div class="stat-note">${s.note}</div>
-              </div>
-            `).join('')}
+            ${issue.featuredPlayer.stats.map(s => `<div class="stat-box"><div class="stat-label">${s.label}</div><div class="stat-val">${s.value}</div><div class="stat-note">${s.note}</div></div>`).join('')}
           </div>
         </div>
-        <div class="footer-note">The Berkeley Beat • ${appData.publication.season} Season • ${appData.publication.coach}</div>
       `;
     }
 
@@ -383,158 +500,191 @@
       document.getElementById('tab-feature').innerHTML = `
         <div class="card">
           <div class="cover-wrap">
-            <img src="${issue.coverImage}" alt="${issue.headline} cover"
-                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-            <div class="cover-fallback" style="display:none;">
-              Upload cover PNG at:<br /><strong>${issue.coverImage}</strong>
-            </div>
+            <img src="${issue.coverImage}" alt="${issue.headline}" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+            <div class="cover-fallback" style="display:none;">Upload cover PNG at:<br /><strong>${issue.coverImage}</strong></div>
           </div>
           <div class="card-pad article">
-            <div class="kicker">${issue.week} / ${issue.date} / ${issue.section || 'Cover Story'}</div>
+            <div class="kicker">${issue.week} / ${issue.date}</div>
             <h1 class="headline">${issue.headline}</h1>
             <p class="subheadline">${issue.subheadline}</p>
             <div class="byline">By <strong>${issue.byline}</strong> • ${issue.outlet}</div>
-            ${issue.articleParagraphs.map((p, idx) =>
-              idx === 1
-                ? `<p>${p}</p><blockquote class="pull-quote">“${issue.pullQuote}”<cite>— ${issue.pullQuoteAttribution}</cite></blockquote>`
-                : `<p>${p}</p>`
-            ).join('')}
+            ${issue.articleParagraphs.map((p, idx) => idx === 1
+              ? `<p>${p}</p><blockquote class="pull-quote">“${issue.pullQuote}”<cite>— ${issue.pullQuoteAttribution}</cite></blockquote>`
+              : `<p>${p}</p>`).join('')}
           </div>
         </div>
       `;
     }
 
     function renderDesks() {
-      const desks = ['All', ...new Set(appData.writers.map(w => w.desk))];
-      const filteredWriters = activeDesk === 'All'
-        ? appData.writers
-        : appData.writers.filter(w => w.desk === activeDesk);
-      const allPieces = appData.desksContent || [];
-      const filteredPieces = activeDesk === 'All'
-        ? allPieces
-        : allPieces.filter(c => c.desk === activeDesk);
-
+      const list = Object.values(appData.accounts || {});
+      const desks = ['All', 'Media', 'Cal', 'Pac-12', 'Rivals', 'National'];
+      const filtered = activeDesk === 'All' ? list : list.filter(a => a.group === activeDesk);
       document.getElementById('tab-desks').innerHTML = `
         <div style="margin-bottom:8px;">
-          <div class="kicker">Media Ecosystem</div>
-          <h2 class="section-title">Desks & Beat Writers</h2>
-          <p class="subheadline" style="margin-bottom:10px;">Tap a desk to filter coverage and writer lore across the dynasty.</p>
+          <div class="kicker">28-Account Directory & Lore</div>
+          <h2 class="section-title">Desks, Analysts & Fanbases</h2>
         </div>
-        <div class="chip-row">
-          ${desks.map(d => `<button class="chip ${activeDesk === d ? 'active' : ''}" onclick="setDeskFilter('${d}')">${d}</button>`).join('')}
-        </div>
+        <div class="chip-row">${desks.map(d => `<button class="chip ${activeDesk === d ? 'active' : ''}" onclick="setDesk('${d}')">${d}</button>`).join('')}</div>
         <div class="card">
-          ${filteredWriters.map(w => `
+          ${filtered.map(a => `
             <div class="writer-card">
-              <div class="avatar">${w.initials}</div>
-              <div class="writer-meta">
-                <div class="writer-name">${w.name} <span class="pill">${w.desk}</span></div>
-                <div class="writer-outlet">${w.outlet} • ${w.handle}</div>
-                <div class="writer-bio">${w.lore}</div>
+              ${renderPfp(a)}
+              <div style="flex:1;min-width:0;">
+                <div class="writer-name">${a.name} ${renderBadge(a)} <span class="pill">${a.group}</span></div>
+                <div class="writer-outlet">${a.handle}${a.outlet ? ' • ' + a.outlet : ''}</div>
+                <div class="writer-bio">${a.lore || ''}</div>
               </div>
             </div>
           `).join('')}
         </div>
-        <div class="kicker" style="margin:12px 0 6px;">Latest Desk Dispatches</div>
-        ${filteredPieces.map(piece => `
-          <div class="card card-pad">
-            <div class="kicker">${piece.desk} • ${piece.week}</div>
-            <div style="font-family:Georgia,serif;font-weight:700;font-size:1.1rem;color:var(--primary);margin-bottom:4px;">${piece.title}</div>
-            <div style="font-size:0.78rem;color:var(--muted);margin-bottom:6px;">By ${piece.author} (${piece.outlet})</div>
-            <p style="font-size:0.9rem;color:#374151;">${piece.excerpt}</p>
-          </div>
-        `).join('')}
       `;
     }
 
     function renderStats(issue) {
       document.getElementById('tab-stats').innerHTML = `
         <div class="card card-pad">
-          <div class="kicker">${issue.week} Box Score Snapshot</div>
+          <div class="kicker">${issue.week} Snapshot</div>
           <h2 class="section-title">${issue.featuredPlayer.name}</h2>
-          <p class="subheadline" style="margin-bottom:10px;">${issue.game.homeTeam} ${issue.game.homeScore}, ${issue.game.opponent} ${issue.game.awayScore}</p>
           <div class="stat-grid">
-            ${issue.featuredPlayer.stats.map(s => `
-              <div class="stat-box">
-                <div class="stat-label">${s.label}</div>
-                <div class="stat-val">${s.value}</div>
-                <div class="stat-note">${s.note}</div>
-              </div>
-            `).join('')}
+            ${issue.featuredPlayer.stats.map(s => `<div class="stat-box"><div class="stat-label">${s.label}</div><div class="stat-val">${s.value}</div><div class="stat-note">${s.note}</div></div>`).join('')}
           </div>
         </div>
       `;
     }
 
     function renderSocial(issue) {
-      const posts = issue.socialPosts || [];
-      const filtered = socialFilter === 'All'
-        ? posts
-        : posts.filter(p => p.category === socialFilter);
+      const mercer = getAcct('@CoachMercer_Cal');
+      const basePosts = issue.socialPosts || [];
+      const allPosts = [...customPosts, ...basePosts];
+      const filtered = socialTab === 'For You'
+        ? allPosts
+        : allPosts.filter(p => (p.group || getAcct(p.handle).group) === socialTab);
 
       document.getElementById('tab-social').innerHTML = `
-        <div style="margin-bottom:8px;">
-          <div class="kicker">${issue.week} / Live Timeline</div>
-          <h2 class="section-title">The Conversation</h2>
-          <p class="subheadline" style="margin-bottom:10px;">Official team posts, fan reactions, and replies. Tap Reply to chime in.</p>
-        </div>
-        <div class="chip-row">
-          ${['All', 'Team', 'Fans', 'Media'].map(f => `<button class="chip ${socialFilter === f ? 'active' : ''}" onclick="setSocialFilter('${f}')">${f}</button>`).join('')}
-        </div>
-        <div class="card">
-          ${filtered.map(post => {
-            const isLiked = !!likedPosts[post.id];
-            const likeCount = (post.likes || 0) + (isLiked ? 1 : 0);
-            const allReplies = [...(post.replies || []), ...(customReplies[post.id] || [])];
-            return `
-              <div class="post-card">
-                <div class="post-head">
-                  <div class="avatar ${post.isTeam ? 'team' : ''}">${post.initials}</div>
-                  <div style="flex:1;min-width:0;">
-                    <div class="post-author-row">
-                      <span class="post-name">${post.name}</span>
-                      ${post.verified ? '<span class="verified">✓</span>' : ''}
-                      <span class="post-handle">${post.handle}</span>
-                      <span class="pill">${post.tag}</span>
+        <div class="x-shell">
+          <div class="x-topbar">
+            <div class="x-tabs">
+              ${['For You', 'Cal', 'Pac-12', 'Rivals', 'Media'].map(t =>
+                `<button class="x-tab ${socialTab === t ? 'active' : ''}" onclick="setSocialTab('${t}')">${t}</button>`
+              ).join('')}
+            </div>
+            <button class="theme-btn" onclick="toggleDark()" title="Toggle Dark Mode">${isDark ? '☀️' : '🌙'}</button>
+          </div>
+
+          <div class="x-trending">
+            ${(issue.trending || []).map(tr => `
+              <div class="trend-item">
+                <div class="trend-cat">${tr.cat}</div>
+                <div class="trend-topic">${tr.topic}</div>
+                <div class="trend-vol">${tr.vol}</div>
+              </div>
+            `).join('')}
+          </div>
+
+          <div class="x-composer">
+            ${renderPfp(mercer)}
+            <div class="x-composer-body">
+              <textarea id="mercer-composer" placeholder="What's happening, Coach? (Tweet as @CoachMercer_Cal)"></textarea>
+              <div class="x-composer-foot">
+                <span style="font-size:0.74rem;color:var(--x-muted);">${mercer.handle} • Auto-replies enabled</span>
+                <button class="x-post-btn" onclick="postAsMercer()">Post</button>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            ${filtered.map(post => {
+              const a = getAcct(post.handle);
+              const isLiked = !!liked[post.id];
+              const isRt = !!reposted[post.id];
+              const replies = [...(post.replies || []), ...(customReplies[post.id] || [])];
+              const voted = pollVotes[post.id];
+              return `
+                <article class="x-tweet">
+                  ${renderPfp(a)}
+                  <div class="x-tweet-col">
+                    <div class="x-head">
+                      <span class="x-name">${a.name}</span>
+                      ${renderBadge(a)}
+                      <span class="x-handle">${a.handle}</span>
+                      <span class="x-time">· ${post.time || '2h'}</span>
                     </div>
-                    <div class="post-text">${post.text}</div>
+                    <div class="x-text">${formatTweetText(post.text)}</div>
+
                     ${post.graphic ? `
-                      <div class="post-graphic">
-                        <div class="post-graphic-tag">${post.graphic.kicker}</div>
-                        <div class="post-graphic-score">${post.graphic.headline}</div>
-                        <div class="post-graphic-sub">${post.graphic.sub}</div>
+                      <div class="x-graphic">
+                        <div class="x-graphic-kicker">${post.graphic.kicker}</div>
+                        <div class="x-graphic-title">${post.graphic.headline}</div>
+                        <div class="x-graphic-sub">${post.graphic.sub}</div>
                       </div>
                     ` : ''}
-                    <div class="post-actions">
-                      <button class="action-btn ${isLiked ? 'liked' : ''}" onclick="toggleLike('${post.id}')">
-                        ${isLiked ? '♥' : '♡'} ${likeCount}
-                      </button>
-                      <span class="action-btn">💬 ${allReplies.length}</span>
-                      <span class="action-btn">↻ ${post.reposts || 0}</span>
-                    </div>
-                    ${allReplies.length ? `
-                      <div class="replies-thread">
-                        ${allReplies.map(r => `
-                          <div class="reply-item">
-                            <div class="post-author-row">
-                              <span class="post-name" style="font-size:0.82rem;">${r.name}</span>
-                              <span class="post-handle" style="font-size:0.75rem;">${r.handle}</span>
-                              ${r.tag ? `<span class="pill" style="font-size:0.62rem;">${r.tag}</span>` : ''}
-                            </div>
-                            <div class="post-text" style="font-size:0.86rem;margin:3px 0 0;">${r.text}</div>
+
+                    ${post.quote ? (() => {
+                      const qa = getAcct(post.quote.handle);
+                      return `
+                        <div class="x-quote">
+                          <div class="x-head">
+                            ${renderPfp(qa, true)}
+                            <span class="x-name" style="font-size:0.82rem;">${qa.name}</span>
+                            ${renderBadge(qa)}
+                            <span class="x-handle" style="font-size:0.76rem;">${qa.handle}</span>
                           </div>
+                          <div class="x-quote-text">${formatTweetText(post.quote.text)}</div>
+                        </div>
+                      `;
+                    })() : ''}
+
+                    ${post.poll ? `
+                      <div class="x-poll">
+                        ${post.poll.options.map((opt, idx) => `
+                          <button class="poll-opt ${voted !== undefined ? 'voted' : ''}" onclick="votePoll('${post.id}', ${idx})">
+                            ${voted !== undefined ? `<div class="poll-bar" style="width:${opt.pct}%"></div>` : ''}
+                            <span>${opt.label}${voted === idx ? ' ✓' : ''}</span>
+                            ${voted !== undefined ? `<span>${opt.pct}%</span>` : ''}
+                          </button>
                         `).join('')}
+                        <div class="poll-meta">${post.poll.votes}</div>
                       </div>
                     ` : ''}
-                    <div class="reply-composer">
-                      <input id="reply-input-${post.id}" type="text" placeholder="Reply as @CalFaithful..." />
+
+                    <div class="x-actions">
+                      <button class="x-act"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>${replies.length}</button>
+                      <button class="x-act ${isRt ? 'reposted' : ''}" onclick="toggleRepost('${post.id}')"><svg viewBox="0 0 24 24"><path d="M17 1l4 4-4 4M3 11V9a4 4 0 014-4h14M7 23l-4-4 4-4M21 13v2a4 4 0 01-4 4H3"/></svg>${(post.reposts || 0) + (isRt ? 1 : 0)}</button>
+                      <button class="x-act ${isLiked ? 'liked' : ''}" onclick="toggleLike('${post.id}')"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>${(post.likes || 0) + (isLiked ? 1 : 0)}</button>
+                      <span class="x-act"><svg viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>${post.views || '1.4K'}</span>
+                    </div>
+
+                    ${replies.length ? `
+                      <div class="x-replies">
+                        ${replies.map(r => {
+                          const ra = getAcct(r.handle);
+                          return `
+                            <div class="x-reply">
+                              ${renderPfp(ra, true)}
+                              <div style="flex:1;min-width:0;">
+                                <div class="x-head">
+                                  <span class="x-name" style="font-size:0.82rem;">${ra.name}</span>
+                                  ${renderBadge(ra)}
+                                  <span class="x-handle" style="font-size:0.75rem;">${ra.handle} · ${r.time || '1h'}</span>
+                                </div>
+                                <div class="x-text" style="font-size:0.86rem;margin:2px 0 0;">${formatTweetText(r.text)}</div>
+                              </div>
+                            </div>
+                          `;
+                        }).join('')}
+                      </div>
+                    ` : ''}
+
+                    <div class="x-reply-box">
+                      <input id="ri-${post.id}" type="text" placeholder="Post your reply as @CoachMercer_Cal" />
                       <button onclick="addReply('${post.id}')">Reply</button>
                     </div>
                   </div>
-                </div>
-              </div>
-            `;
-          }).join('')}
+                </article>
+              `;
+            }).join('')}
+          </div>
         </div>
       `;
     }
