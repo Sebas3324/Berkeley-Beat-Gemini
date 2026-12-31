@@ -64,12 +64,13 @@
     select.issue-select {
       background: #fff;
       color: var(--primary);
-      border: none;
-      border-radius: 6px;
-      padding: 5px 8px;
-      font-size: 0.76rem;
-      font-weight: 700;
-      max-width: 155px;
+      border: 1.5px solid var(--secondary);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      max-width: 165px;
+      cursor: pointer;
     }
 
     main { max-width: 620px; margin: 0 auto; padding: 14px; }
@@ -160,23 +161,23 @@
     /* X / Twitter UI */
     .x-shell { background: var(--x-bg); color: var(--x-text); min-height: 100vh; }
     .x-topbar {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 10px 14px; border-bottom: 1px solid var(--x-border);
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 8px 14px; border-bottom: 1px solid var(--x-border);
       position: sticky; top: calc(56px + env(safe-area-inset-top)); z-index: 30;
       background: var(--x-bg);
     }
-    .x-tabs { display: flex; gap: 16px; }
+    .x-tabs { display: flex; gap: 7px; overflow-x: auto; scrollbar-width: none; align-items: center; }
+    .x-tabs::-webkit-scrollbar { display: none; }
     .x-tab {
-      background: none; border: none; color: var(--x-muted); font-size: 0.88rem;
-      font-weight: 700; padding: 4px 0 8px; cursor: pointer; position: relative;
+      flex: 0 0 auto; background: var(--x-hover); border: 1px solid var(--x-border);
+      color: var(--x-muted); font-size: 0.78rem; font-weight: 700;
+      padding: 6px 12px; border-radius: 999px; cursor: pointer;
     }
-    .x-tab.active { color: var(--x-text); }
-    .x-tab.active::after {
-      content: ""; position: absolute; left: 0; right: 0; bottom: 0;
-      height: 3px; background: var(--x-blue); border-radius: 3px;
+    .x-tab.active {
+      background: var(--x-blue); color: #fff; border-color: var(--x-blue);
     }
     .theme-btn {
-      background: var(--x-hover); border: 1px solid var(--x-border); color: var(--x-text);
+      flex-shrink: 0; background: var(--x-hover); border: 1px solid var(--x-border); color: var(--x-text);
       border-radius: 999px; width: 32px; height: 32px; font-size: 0.9rem; cursor: pointer;
       display: flex; align-items: center; justify-content: center;
     }
@@ -235,8 +236,29 @@
       width: 15px; height: 15px; border-radius: 50%;
       background: #EAB308; color: #000; font-size: 0.6rem; font-weight: 900;
     }
-    .x-text { font-size: 0.93rem; color: var(--x-text); margin: 4px 0 8px; white-space: pre-wrap; }
+    .x-text { font-size: 0.93rem; color: var(--x-text); margin: 4px 0 6px; white-space: pre-wrap; }
     .x-text .mention, .x-text .tag { color: var(--x-blue); }
+    .x-show-more {
+      display: inline-block; background: none; border: none; color: var(--x-blue);
+      font-size: 0.84rem; font-weight: 600; cursor: pointer; margin: 0 0 8px; padding: 0;
+    }
+    .x-posted-from {
+      font-size: 0.72rem; color: var(--x-muted); margin: 4px 0 2px;
+      display: flex; align-items: center; gap: 5px; flex-wrap: wrap;
+    }
+
+    /* Embedded Media Image */
+    .x-media {
+      margin: 6px 0 8px; border-radius: 14px; overflow: hidden;
+      border: 1px solid var(--x-border); background: #0f172a;
+    }
+    .x-media img {
+      width: 100%; max-height: 360px; object-fit: cover; display: block;
+    }
+    .x-media-caption {
+      font-size: 0.74rem; color: var(--x-muted); padding: 6px 10px;
+      background: var(--x-hover); border-top: 1px solid var(--x-border);
+    }
 
     /* Media Graphic */
     .x-graphic {
@@ -273,8 +295,8 @@
 
     /* Actions */
     .x-actions {
-      display: flex; justify-content: space-between; max-width: 340px;
-      margin-top: 6px; color: var(--x-muted);
+      display: flex; justify-content: space-between; align-items: center;
+      margin-top: 6px; color: var(--x-muted); max-width: 100%;
     }
     .x-act {
       background: none; border: none; color: var(--x-muted); font-size: 0.76rem;
@@ -284,6 +306,8 @@
     .x-act.liked { color: #F91880; }
     .x-act.liked svg { fill: #F91880; stroke: #F91880; }
     .x-act.reposted { color: #00BA7C; }
+    .x-act.bookmarked { color: var(--x-blue); }
+    .x-act.bookmarked svg { fill: var(--x-blue); stroke: var(--x-blue); }
 
     /* Replies */
     .x-replies { margin-top: 8px; border-left: 2px solid var(--x-border); padding-left: 12px; }
@@ -367,6 +391,8 @@
     let socialTab = 'For You';
     let liked = JSON.parse(localStorage.getItem('bb_v3_likes') || '{}');
     let reposted = JSON.parse(localStorage.getItem('bb_v3_rts') || '{}');
+    let bookmarked = JSON.parse(localStorage.getItem('bb_v3_bookmarks') || '{}');
+    let expandedPosts = {};
     let pollVotes = JSON.parse(localStorage.getItem('bb_v3_polls') || '{}');
     let customPosts = JSON.parse(localStorage.getItem('bb_v3_posts') || '[]');
     let customReplies = JSON.parse(localStorage.getItem('bb_v3_replies') || '{}');
@@ -397,7 +423,7 @@
     }
 
     function formatTweetText(txt) {
-      return txt
+      return (txt || '')
         .replace(/(@\w+)/g, '<span class="mention">$1</span>')
         .replace(/(#\w+)/g, '<span class="tag">$1</span>');
     }
@@ -429,6 +455,17 @@
       renderSocial(currentIssue);
     }
 
+    function toggleBookmark(id) {
+      bookmarked[id] = !bookmarked[id];
+      localStorage.setItem('bb_v3_bookmarks', JSON.stringify(bookmarked));
+      renderSocial(currentIssue);
+    }
+
+    function toggleExpand(id) {
+      expandedPosts[id] = !expandedPosts[id];
+      renderSocial(currentIssue);
+    }
+
     function votePoll(postId, idx) {
       pollVotes[postId] = idx;
       localStorage.setItem('bb_v3_polls', JSON.stringify(pollVotes));
@@ -446,7 +483,7 @@
         { handle: '@BerkeleyBlues', time: 'Just now', text: 'Love the message. Just want to see clean red-zone execution against a Pac-12 defense.' }
       ];
       customPosts.unshift({
-        id, handle: '@CoachMercer_Cal', time: 'Just now', group: 'Cal',
+        id, handle: '@CoachMercer_Cal', time: 'Just now', postedFrom: 'X for iPhone', group: 'Cal',
         text, likes: 124, reposts: 18, views: '2.1K', replies: autoReplies
       });
       localStorage.setItem('bb_v3_posts', JSON.stringify(customPosts));
@@ -501,7 +538,7 @@
         <div class="card">
           <div class="cover-wrap">
             <img src="${issue.coverImage}" alt="${issue.headline}" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
-            <div class="cover-fallback" style="display:none;">Upload cover PNG at:<br /><strong>${issue.coverImage}</strong></div>
+            <div class="cover-fallback" style="display:none;">Upload cover image at:<br /><strong>${issue.coverImage}</strong></div>
           </div>
           <div class="card-pad article">
             <div class="kicker">${issue.week} / ${issue.date}</div>
@@ -565,7 +602,7 @@
         <div class="x-shell">
           <div class="x-topbar">
             <div class="x-tabs">
-              ${['For You', 'Cal', 'Pac-12', 'Rivals', 'Media'].map(t =>
+              ${['For You', 'Cal', 'Rivals', 'Pac-12', 'Media', 'National'].map(t =>
                 `<button class="x-tab ${socialTab === t ? 'active' : ''}" onclick="setSocialTab('${t}')">${t}</button>`
               ).join('')}
             </div>
@@ -598,8 +635,12 @@
               const a = getAcct(post.handle);
               const isLiked = !!liked[post.id];
               const isRt = !!reposted[post.id];
+              const isSaved = !!bookmarked[post.id];
+              const isExpanded = !!expandedPosts[post.id];
               const replies = [...(post.replies || []), ...(customReplies[post.id] || [])];
               const voted = pollVotes[post.id];
+              const hasMore = !!post.moreText;
+              const bodyText = hasMore && isExpanded ? `${post.text}\n\n${post.moreText}` : post.text;
               return `
                 <article class="x-tweet">
                   ${renderPfp(a)}
@@ -610,7 +651,15 @@
                       <span class="x-handle">${a.handle}</span>
                       <span class="x-time">· ${post.time || '2h'}</span>
                     </div>
-                    <div class="x-text">${formatTweetText(post.text)}</div>
+                    <div class="x-text">${formatTweetText(bodyText)}</div>
+                    ${hasMore ? `<button class="x-show-more" onclick="toggleExpand('${post.id}')">${isExpanded ? 'Show less' : 'Show more'}</button>` : ''}
+
+                    ${post.image ? `
+                      <div class="x-media">
+                        <img src="${post.image}" alt="${post.imageCaption || 'Post attachment'}" onerror="this.closest('.x-media').style.display='none';" />
+                        ${post.imageCaption ? `<div class="x-media-caption">${post.imageCaption}</div>` : ''}
+                      </div>
+                    ` : ''}
 
                     ${post.graphic ? `
                       <div class="x-graphic">
@@ -648,11 +697,20 @@
                       </div>
                     ` : ''}
 
+                    ${(post.postedFrom || post.fullDate) ? `
+                      <div class="x-posted-from">
+                        ${post.fullDate ? `<span>${post.fullDate}</span>` : ''}
+                        ${(post.postedFrom && post.fullDate) ? '<span>·</span>' : ''}
+                        ${post.postedFrom ? `<span>${post.postedFrom}</span>` : ''}
+                      </div>
+                    ` : ''}
+
                     <div class="x-actions">
                       <button class="x-act"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>${replies.length}</button>
                       <button class="x-act ${isRt ? 'reposted' : ''}" onclick="toggleRepost('${post.id}')"><svg viewBox="0 0 24 24"><path d="M17 1l4 4-4 4M3 11V9a4 4 0 014-4h14M7 23l-4-4 4-4M21 13v2a4 4 0 01-4 4H3"/></svg>${(post.reposts || 0) + (isRt ? 1 : 0)}</button>
                       <button class="x-act ${isLiked ? 'liked' : ''}" onclick="toggleLike('${post.id}')"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>${(post.likes || 0) + (isLiked ? 1 : 0)}</button>
                       <span class="x-act"><svg viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>${post.views || '1.4K'}</span>
+                      <button class="x-act ${isSaved ? 'bookmarked' : ''}" onclick="toggleBookmark('${post.id}')" title="Bookmark"><svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 012-2h10a2 2 0 012 2z"/></svg></button>
                     </div>
 
                     ${replies.length ? `
