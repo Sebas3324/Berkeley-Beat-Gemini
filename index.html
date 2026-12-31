@@ -306,6 +306,73 @@
     .x-reply-box input { flex: 1; border: 1px solid var(--x-border); border-radius: 999px; padding: 7px 12px; font-size: 0.82rem; background: var(--x-hover); color: var(--x-text); outline: none; }
     .x-reply-box button { background: var(--x-blue); color: #fff; border: none; border-radius: 999px; padding: 6px 13px; font-size: 0.78rem; font-weight: 800; cursor: pointer; }
 
+
+    /* Account Profile Modal (X / Twitter style) */
+    .acct-clickable { cursor: pointer; }
+    .acct-clickable:active { opacity: 0.72; }
+    .acct-modal-sheet {
+      background: var(--x-bg);
+      color: var(--x-text);
+      width: 100%;
+      max-width: 540px;
+      border-radius: 18px 18px 0 0;
+      overflow: hidden;
+      max-height: 88vh;
+      overflow-y: auto;
+      padding-bottom: calc(20px + env(safe-area-inset-bottom));
+      box-shadow: 0 -8px 30px rgba(0,0,0,0.32);
+    }
+    .acct-banner {
+      height: 84px;
+      position: relative;
+      display: flex;
+      justify-content: flex-end;
+      padding: 12px;
+    }
+    .acct-profile-head {
+      padding: 0 16px 14px;
+      border-bottom: 1px solid var(--x-border);
+      position: relative;
+    }
+    .acct-avatar-lg {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      border: 3px solid var(--x-bg);
+      margin-top: -36px;
+      margin-bottom: 8px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.35rem;
+      color: #fff;
+      background: #003262;
+    }
+    .acct-avatar-lg img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .acct-bio { font-size: 0.86rem; color: var(--x-text); margin-top: 6px; line-height: 1.4; }
+    .acct-meta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; font-size: 0.78rem; color: var(--x-muted); }
+    .acct-meta-row strong { color: var(--x-text); }
+    .acct-week-tag {
+      display: inline-block;
+      font-size: 0.65rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--x-blue);
+      background: rgba(29, 155, 240, 0.12);
+      padding: 2px 7px;
+      border-radius: 999px;
+      margin-bottom: 4px;
+    }
+    .acct-empty {
+      padding: 28px 18px;
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--x-muted);
+    }
+
     /* Bottom Nav */
     nav.bottom-nav {
       position: fixed; bottom: 0; left: 0; right: 0;
@@ -351,6 +418,12 @@
       <div class="modal-hero" id="modal-hero"></div>
       <div class="modal-body" id="modal-body"></div>
     </div>
+  </div>
+
+
+  <!-- Account Profile Modal -->
+  <div id="account-modal" class="modal-backdrop" onclick="if(event.target===this) closeAccountModal()">
+    <div class="acct-modal-sheet" id="account-modal-sheet"></div>
   </div>
 
   <nav class="bottom-nav" role="tablist">
@@ -485,6 +558,84 @@
       document.getElementById('player-modal').classList.add('open');
     }
 
+
+    function openAccountModal(handle) {
+      if (!appData) return;
+      const a = getAcct(handle);
+      const sheet = document.getElementById('account-modal-sheet');
+      const bannerColor = a.color || '#003262';
+      const avatarInner = a.pfp
+        ? `<img src="${a.pfp}" alt="${a.name}" onerror="this.remove();this.parentNode.textContent='${a.initials}';" />`
+        : `${a.initials}`;
+
+      // Collect all posts by this handle across customPosts and every issue in appData.issues
+      const collected = [];
+      (customPosts || []).forEach(p => {
+        if (p.handle === handle) {
+          collected.push({ ...p, _week: 'Composed' });
+        }
+      });
+      (appData.issues || []).forEach(iss => {
+        (iss.socialPosts || []).forEach(p => {
+          if (p.handle === handle) {
+            collected.push({ ...p, _week: iss.week || iss.id });
+          }
+        });
+      });
+
+      const postsHtml = collected.length ? collected.map(post => `
+        <article class="x-tweet" style="border-bottom:1px solid var(--x-border);">
+          ${renderPfp(a)}
+          <div class="x-tweet-col">
+            <div class="acct-week-tag">${post._week}</div>
+            <div class="x-head">
+              <span class="x-name">${a.name}</span>
+              ${renderBadge(a)}
+              <span class="x-handle">${a.handle}</span>
+              <span class="x-time">· ${post.time || ''}</span>
+            </div>
+            <div class="x-text">${formatTweetText(post.text)}${post.moreText ? '\n\n' + formatTweetText(post.moreText) : ''}</div>
+            ${post.image ? `<div class="x-media"><img src="${post.image}" alt="${post.imageCaption || 'Post attachment'}" onerror="this.closest('.x-media').style.display='none';" />${post.imageCaption ? `<div class="x-media-caption">${post.imageCaption}</div>` : ''}</div>` : ''}
+            ${post.graphic ? `<div class="x-graphic"><div class="x-graphic-kicker">${post.graphic.kicker}</div><div class="x-graphic-title">${post.graphic.headline}</div><div class="x-graphic-sub">${post.graphic.sub}</div></div>` : ''}
+            <div style="display:flex;gap:14px;font-size:0.74rem;color:var(--x-muted);margin-top:6px;">
+              <span>💬 ${(post.replies || []).length + (customReplies[post.id] || []).length}</span>
+              <span>🔁 ${post.reposts || 0}</span>
+              <span>❤️ ${post.likes || 0}</span>
+              <span>📊 ${post.views || '1.4K'}</span>
+            </div>
+          </div>
+        </article>
+      `).join('') : `<div class="acct-empty">No archived posts yet for <strong>${a.handle}</strong> in the current issues.<br/>Past &amp; future tweets will appear here automatically.</div>`;
+
+      sheet.innerHTML = `
+        <div class="acct-banner" style="background:linear-gradient(135deg, ${bannerColor}, #0F172A);">
+          <button class="modal-close" style="position:static;" onclick="closeAccountModal()" aria-label="Close">×</button>
+        </div>
+        <div class="acct-profile-head">
+          <div class="acct-avatar-lg" style="background:${bannerColor};color:${a.textColor || '#fff'}">${avatarInner}</div>
+          <div class="x-head" style="gap:5px;">
+            <span class="x-name" style="font-size:1.12rem;">${a.name}</span>
+            ${renderBadge(a)}
+          </div>
+          <div class="x-handle" style="font-size:0.86rem;">${a.handle}${a.outlet ? ' • ' + a.outlet : ''}</div>
+          ${a.lore ? `<div class="acct-bio">${a.lore}</div>` : ''}
+          <div class="acct-meta-row">
+            <span><strong>${collected.length}</strong> ${collected.length === 1 ? 'Post' : 'Posts'}</span>
+            ${a.style ? `<span>${a.style}</span>` : ''}
+          </div>
+        </div>
+        <div>
+          <div style="padding:10px 14px;border-bottom:1px solid var(--x-border);font-size:0.78rem;font-weight:800;color:var(--x-text);">Posts &amp; Archive</div>
+          ${postsHtml}
+        </div>
+      `;
+      document.getElementById('account-modal').classList.add('open');
+    }
+
+    function closeAccountModal() {
+      document.getElementById('account-modal').classList.remove('open');
+    }
+
     function closePlayerModal() {
       document.getElementById('player-modal').classList.remove('open');
     }
@@ -613,7 +764,7 @@
         <div class="chip-row">${desks.map(d => `<button class="chip ${activeDesk === d ? 'active' : ''}" onclick="setDesk('${d}')">${d}</button>`).join('')}</div>
         <div class="card">
           ${filtered.map(a => `
-            <div class="writer-card">
+            <div class="writer-card acct-clickable" onclick="openAccountModal('${a.handle}')">
               ${renderPfp(a)}
               <div style="flex:1;min-width:0;">
                 <div class="writer-name">${a.name} ${renderBadge(a)} <span class="pill">${a.group}</span></div>
@@ -808,9 +959,9 @@
               const bodyText = hasMore && isExpanded ? `${post.text}\n\n${post.moreText}` : post.text;
               return `
                 <article class="x-tweet">
-                  ${renderPfp(a)}
+                  <div class="acct-clickable" onclick="openAccountModal('${a.handle}')">${renderPfp(a)}</div>
                   <div class="x-tweet-col">
-                    <div class="x-head">
+                    <div class="x-head acct-clickable" onclick="openAccountModal('${a.handle}')">
                       <span class="x-name">${a.name}</span>
                       ${renderBadge(a)}
                       <span class="x-handle">${a.handle}</span>
@@ -830,7 +981,7 @@
                       <span class="x-act"><svg viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>${post.views || '1.4K'}</span>
                       <button class="x-act ${isSaved ? 'bookmarked' : ''}" onclick="toggleBookmark('${post.id}')" title="Bookmark"><svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 012-2h10a2 2 0 012 2z"/></svg></button>
                     </div>
-                    ${replies.length ? `<div class="x-replies">${replies.map(r => { const ra = getAcct(r.handle); return `<div class="x-reply">${renderPfp(ra, true)}<div style="flex:1;min-width:0;"><div class="x-head"><span class="x-name" style="font-size:0.82rem;">${ra.name}</span>${renderBadge(ra)}<span class="x-handle" style="font-size:0.75rem;">${ra.handle} · ${r.time || '1h'}</span></div><div class="x-text" style="font-size:0.86rem;margin:2px 0 0;">${formatTweetText(r.text)}</div></div></div>`; }).join('')}</div>` : ''}
+                    ${replies.length ? `<div class="x-replies">${replies.map(r => { const ra = getAcct(r.handle); return `<div class="x-reply"><div class="acct-clickable" onclick="openAccountModal('${ra.handle}')">${renderPfp(ra, true)}</div><div style="flex:1;min-width:0;"><div class="x-head acct-clickable" onclick="openAccountModal('${ra.handle}')"><span class="x-name" style="font-size:0.82rem;">${ra.name}</span>${renderBadge(ra)}<span class="x-handle" style="font-size:0.75rem;">${ra.handle} · ${r.time || '1h'}</span></div><div class="x-text" style="font-size:0.86rem;margin:2px 0 0;">${formatTweetText(r.text)}</div></div></div>`; }).join('')}</div>` : ''}
                     <div class="x-reply-box"><input id="ri-${post.id}" type="text" placeholder="Post your reply as @CoachMercer_Cal" /><button onclick="addReply('${post.id}')">Reply</button></div>
                   </div>
                 </article>
