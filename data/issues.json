@@ -1,157 +1,30 @@
-{
-  "publication": {
-    "name": "The Berkeley Beat",
-    "season": 2026,
-    "coach": "Adrian Mercer (OC)"
-  },
   "accounts": {
     "@CoachMercer_Cal": { "name": "Adrian Mercer", "handle": "@CoachMercer_Cal", "initials": "AM", "color": "#003262", "textColor": "#FDB515", "verified": true, "badge": "blue", "group": "Cal", "outlet": "California OC", "pfp": "public/images/mercer.png", "lore": "Sacramento-born offensive coordinator. Former Sac State QB, 49ers QC, SJSU passing game. Installing the Multiple Pro-Spread V2.0 at Cal." },
     "@CalFootball": { "name": "Cal Football", "handle": "@CalFootball", "initials": "CAL", "color": "#002347", "textColor": "#FDB515", "verified": true, "badge": "gold", "group": "Cal", "outlet": "Official Athletics", "pfp": "public/images/cal-logo.png", "lore": "Official California Golden Bears Football account. Final scores, game notes, awards, and highlights." },
-    "@NinaTorresCFB": { "name": "Nina Torres", "handle": "@NinaTorresCFB", "initials": "NT", "color": "#1E3A5F", "verified": true, "badge": "blue", "group": "Media", "outlet": "The Berkeley Beat", "lore": "Lead Cal beat writer since 2022. Crisp, fair, slightly guarded—always asks the tough red-zone questions." },
-    "@CalFilmRoom": { "name": "Evan Cross", "handle": "@CalFilmRoom", "initials": "EC", "color": "#0F172A", "verified": true, "badge": "blue", "group": "Media", "outlet": "Balance Sheet / Film", "lore": "Former Pac-12 GA obsessed with All-22 spacing, condensed stacks, and EPA/play. Skeptical of FCS box scores." },
-    "@MarcusBellCFB": { "name": "Marcus Bell", "handle": "@MarcusBellCFB", "initials": "MB", "color": "#334155", "verified": true, "badge": "blue", "group": "Media", "outlet": "Fourth & Field", "lore": "West Coast insider tracking Mercer's coaching trajectory and the JKS QB lineage." },
-    "@ElenaParkRecruits": { "name": "Elena Park", "handle": "@ElenaParkRecruits", "initials": "EP", "color": "#475569", "verified": true, "badge": "blue", "group": "Media", "outlet": "Inside the Headset", "lore": "Host of Inside the Headset and co-covers Cal recruiting pipelines." },
-    "@LeahBennettCFB": { "name": "Leah Bennett", "handle": "@LeahBennettCFB", "initials": "LB", "color": "#1D4ED8", "verified": true, "badge": "blue", "group": "Media", "outlet": "Recruiting Wire", "lore": "Tracks 2027 commitments (Titus Davis), Manu Raines's top 5, and weekend official visits." },
-    "@BayAreaSportsGuy": { "name": "Ray Callahan", "handle": "@BayAreaSportsGuy", "initials": "RC", "color": "#7C2D12", "verified": false, "group": "Media", "outlet": "Local Radio", "lore": "Old-school radio host. Overreacts in ALL CAPS—either Cal is going to the Playoff or doomed." },
-    "@BerkeleyBlues": { "name": "Berkeley Blues", "handle": "@BerkeleyBlues", "initials": "BB", "color": "#1E40AF", "verified": false, "group": "Cal", "lore": "Long-suffering 2000s alumnus. Refuses to celebrate anything until Cal beats a ranked FBS front." },
-    "@OskiAfterDark": { "name": "Oski After Dark", "handle": "@OskiAfterDark", "initials": "OA", "color": "#CA8A04", "textColor": "#002347", "verified": false, "group": "Cal", "lore": "Unhinged student section account. Memes, late-night sarcasm, and reckless optimism." },
-    "@StrawberryCynic": { "name": "Strawberry Cynic", "handle": "@StrawberryCynic", "initials": "SC", "color": "#374151", "verified": false, "group": "Cal", "lore": "Grad student who immediately finds the one negative stat in a 41-point win." },
-    "@TightwadHill1897": { "name": "Tightwad Hill 1897", "handle": "@TightwadHill1897", "initials": "TH", "color": "#14532D", "verified": false, "group": "Cal", "lore": "30-year veteran watching from the hill. Wants more run game and hates late kickoffs." },
-    "@BlueAndGold88": { "name": "Blue & Gold 88", "handle": "@BlueAndGold88", "initials": "BG", "color": "#003262", "textColor": "#FDB515", "verified": false, "group": "Cal", "lore": "Relentlessly positive alum. Loves the band, always signs off with Go Bears!" },
-    "@BancroftBear": { "name": "Bancroft Bear", "handle": "@BancroftBear", "initials": "BR", "color": "#0369A1", "verified": false, "group": "Cal", "lore": "Recruiting junkie who argues with rival fans in every reply thread." },
-    "@ShattuckSpirits": { "name": "Shattuck Spirits", "handle": "@ShattuckSpirits", "initials": "SS", "color": "#9A3412", "verified": false, "group": "Cal", "lore": "Tailgate vibes, Memorial Stadium weather, and celebratory postgame pours." },
-    "@CalBandDad": { "name": "Cal Band Dad", "handle": "@CalBandDad", "initials": "BD", "color": "#1E293B", "verified": false, "group": "Cal", "lore": "Wholesome parent focused on halftime shows, student GPA, and safe drives home." },
+    "@NinaTorresCFB": { "name": "Nina Torres", "handle": "@NinaTorresCFB", "initials": "NT", "color": "#1E3A5F", "verified": true, "badge": "blue", "group": "Media", "outlet": "The Berkeley Beat", "pfp": "https://randomuser.me/api/portraits/women/44.jpg", "lore": "Lead Cal beat writer since 2022. Crisp, fair, slightly guarded—always asks the tough red-zone questions." },
+    "@CalFilmRoom": { "name": "Evan Cross", "handle": "@CalFilmRoom", "initials": "EC", "color": "#0F172A", "verified": true, "badge": "blue", "group": "Media", "outlet": "Balance Sheet / Film", "pfp": "https://randomuser.me/api/portraits/men/32.jpg", "lore": "Former Pac-12 GA obsessed with All-22 spacing, condensed stacks, and EPA/play. Skeptical of FCS box scores." },
+    "@MarcusBellCFB": { "name": "Marcus Bell", "handle": "@MarcusBellCFB", "initials": "MB", "color": "#334155", "verified": true, "badge": "blue", "group": "Media", "outlet": "Fourth & Field", "pfp": "https://randomuser.me/api/portraits/men/46.jpg", "lore": "West Coast insider tracking Mercer's coaching trajectory and the JKS QB lineage." },
+    "@ElenaParkRecruits": { "name": "Elena Park", "handle": "@ElenaParkRecruits", "initials": "EP", "color": "#475569", "verified": true, "badge": "blue", "group": "Media", "outlet": "Inside the Headset", "pfp": "https://randomuser.me/api/portraits/women/63.jpg", "lore": "Host of Inside the Headset and co-covers Cal recruiting pipelines." },
+    "@LeahBennettCFB": { "name": "Leah Bennett", "handle": "@LeahBennettCFB", "initials": "LB", "color": "#1D4ED8", "verified": true, "badge": "blue", "group": "Media", "outlet": "Recruiting Wire", "pfp": "https://randomuser.me/api/portraits/women/28.jpg", "lore": "Tracks 2027 commitments (Titus Davis), Manu Raines's top 5, and weekend official visits." },
+    "@BayAreaSportsGuy": { "name": "Ray Callahan", "handle": "@BayAreaSportsGuy", "initials": "RC", "color": "#7C2D12", "verified": false, "group": "Media", "outlet": "Local Radio", "pfp": "https://randomuser.me/api/portraits/men/64.jpg", "lore": "Old-school radio host. Overreacts in ALL CAPS—either Cal is going to the Playoff or doomed." },
+    "@BerkeleyBlues": { "name": "Berkeley Blues", "handle": "@BerkeleyBlues", "initials": "BB", "color": "#1E40AF", "verified": false, "group": "Cal", "pfp": "https://randomuser.me/api/portraits/men/52.jpg", "lore": "Long-suffering 2000s alumnus. Refuses to celebrate anything until Cal beats a ranked FBS front." },
+    "@OskiAfterDark": { "name": "Oski After Dark", "handle": "@OskiAfterDark", "initials": "OA", "color": "#CA8A04", "textColor": "#002347", "verified": false, "group": "Cal", "pfp": "https://randomuser.me/api/portraits/men/22.jpg", "lore": "Unhinged student section account. Memes, late-night sarcasm, and reckless optimism." },
+    "@StrawberryCynic": { "name": "Strawberry Cynic", "handle": "@StrawberryCynic", "initials": "SC", "color": "#374151", "verified": false, "group": "Cal", "pfp": "https://randomuser.me/api/portraits/women/33.jpg", "lore": "Grad student who immediately finds the one negative stat in a 41-point win." },
+    "@TightwadHill1897": { "name": "Tightwad Hill 1897", "handle": "@TightwadHill1897", "initials": "TH", "color": "#14532D", "verified": false, "group": "Cal", "pfp": "https://randomuser.me/api/portraits/men/71.jpg", "lore": "30-year veteran watching from the hill. Wants more run game and hates late kickoffs." },
+    "@BlueAndGold88": { "name": "Blue & Gold 88", "handle": "@BlueAndGold88", "initials": "BG", "color": "#003262", "textColor": "#FDB515", "verified": false, "group": "Cal", "pfp": "https://randomuser.me/api/portraits/men/58.jpg", "lore": "Relentlessly positive alum. Loves the band, always signs off with Go Bears!" },
+    "@BancroftBear": { "name": "Bancroft Bear", "handle": "@BancroftBear", "initials": "BR", "color": "#0369A1", "verified": false, "group": "Cal", "pfp": "https://randomuser.me/api/portraits/men/18.jpg", "lore": "Recruiting junkie who argues with rival fans in every reply thread." },
+    "@ShattuckSpirits": { "name": "Shattuck Spirits", "handle": "@ShattuckSpirits", "initials": "SS", "color": "#9A3412", "verified": false, "group": "Cal", "pfp": "https://randomuser.me/api/portraits/men/36.jpg", "lore": "Tailgate vibes, Memorial Stadium weather, and celebratory postgame pours." },
+    "@CalBandDad": { "name": "Cal Band Dad", "handle": "@CalBandDad", "initials": "BD", "color": "#1E293B", "verified": false, "group": "Cal", "pfp": "https://randomuser.me/api/portraits/men/67.jpg", "lore": "Wholesome parent focused on halftime shows, student GPA, and safe drives home." },
     "@Pac12Saturday": { "name": "Pac-12 Saturday", "handle": "@Pac12Saturday", "initials": "P12", "color": "#0F172A", "textColor": "#38BDF8", "verified": true, "badge": "gold", "group": "Pac-12", "outlet": "Conference Studio", "lore": "Scores, standings, and weekly honors across the realigned 12-team Pac-12." },
-    "@WestCoastCFB": { "name": "West Coast CFB", "handle": "@WestCoastCFB", "initials": "WC", "color": "#0284C7", "verified": true, "badge": "blue", "group": "Pac-12", "outlet": "Regional Observer", "lore": "Neutral analyst tracking power rankings, BYU vs Oregon, and Manu Raines." },
-    "@Pac12FilmJunkie": { "name": "Pac-12 Film Junkie", "handle": "@Pac12FilmJunkie", "initials": "PF", "color": "#312E81", "verified": false, "group": "Pac-12", "lore": "All-22 sicko covering Fifita at Arizona, Utah's front seven, and Mercer's TE sets." },
-    "@FarmFaithful": { "name": "Farm Faithful", "handle": "@FarmFaithful", "initials": "ST", "color": "#8C1515", "verified": false, "group": "Rivals", "lore": "Stanford rival. Snobby academic jokes and constant Big Game Axe reminders." },
-    "@WestwoodHoopsAndFB": { "name": "Westwood Bruins", "handle": "@WestwoodHoopsAndFB", "initials": "LA", "color": "#2774AE", "textColor": "#FFD100", "verified": false, "group": "Rivals", "lore": "UCLA fan still gloating over the Week 1 20–14 win in Pasadena." },
-    "@TrojanConquest": { "name": "Trojan Conquest", "handle": "@TrojanConquest", "initials": "SC", "color": "#990000", "textColor": "#FFC72C", "verified": false, "group": "Rivals", "lore": "USC blue-blood energy dismissing Cal until Week 10 at the Coliseum." },
-    "@ZonaZooRed": { "name": "Zona Zoo Red", "handle": "@ZonaZooRed", "initials": "AZ", "color": "#CC0033", "verified": false, "group": "Rivals", "lore": "Arizona fan hyped for Week 3 in Berkeley and spamming Noah Fifita highlights." },
-    "@ProvoBlueNation": { "name": "Provo Blue Nation", "handle": "@ProvoBlueNation", "initials": "BY", "color": "#002E5D", "verified": false, "group": "Rivals", "lore": "BYU supporter riding high at #5 and 3–0 in the Pac-12." },
-    "@DuckTrackPanic": { "name": "Duck Track Panic", "handle": "@DuckTrackPanic", "initials": "UO", "color": "#154733", "textColor": "#FEE123", "verified": false, "group": "Rivals", "lore": "Oregon fan in full 0–3 meltdown mode taking stray shots at everyone." },
-    "@UteDefenseFirst": { "name": "Ute Defense First", "handle": "@UteDefenseFirst", "initials": "UT", "color": "#BE0000", "verified": false, "group": "Rivals", "lore": "Physicality purist warning Cal to bring a helmet for Week 7." },
+    "@WestCoastCFB": { "name": "West Coast CFB", "handle": "@WestCoastCFB", "initials": "WC", "color": "#0284C7", "verified": true, "badge": "blue", "group": "Pac-12", "outlet": "Regional Observer", "pfp": "https://randomuser.me/api/portraits/men/41.jpg", "lore": "Neutral analyst tracking power rankings, BYU vs Oregon, and Manu Raines." },
+    "@Pac12FilmJunkie": { "name": "Pac-12 Film Junkie", "handle": "@Pac12FilmJunkie", "initials": "PF", "color": "#312E81", "verified": false, "group": "Pac-12", "pfp": "https://randomuser.me/api/portraits/men/29.jpg", "lore": "All-22 sicko covering Fifita at Arizona, Utah's front seven, and Mercer's TE sets." },
+    "@FarmFaithful": { "name": "Farm Faithful", "handle": "@FarmFaithful", "initials": "ST", "color": "#8C1515", "verified": false, "group": "Rivals", "pfp": "https://randomuser.me/api/portraits/men/49.jpg", "lore": "Stanford rival. Snobby academic jokes and constant Big Game Axe reminders." },
+    "@WestwoodHoopsAndFB": { "name": "Westwood Bruins", "handle": "@WestwoodHoopsAndFB", "initials": "LA", "color": "#2774AE", "textColor": "#FFD100", "verified": false, "group": "Rivals", "pfp": "https://randomuser.me/api/portraits/men/15.jpg", "lore": "UCLA fan still gloating over the Week 1 20–14 win in Pasadena." },
+    "@TrojanConquest": { "name": "Trojan Conquest", "handle": "@TrojanConquest", "initials": "SC", "color": "#990000", "textColor": "#FFC72C", "verified": false, "group": "Rivals", "pfp": "https://randomuser.me/api/portraits/men/39.jpg", "lore": "USC blue-blood energy dismissing Cal until Week 10 at the Coliseum." },
+    "@ZonaZooRed": { "name": "Zona Zoo Red", "handle": "@ZonaZooRed", "initials": "AZ", "color": "#CC0033", "verified": false, "group": "Rivals", "pfp": "https://randomuser.me/api/portraits/men/24.jpg", "lore": "Arizona fan hyped for Week 3 in Berkeley and spamming Noah Fifita highlights." },
+    "@ProvoBlueNation": { "name": "Provo Blue Nation", "handle": "@ProvoBlueNation", "initials": "BY", "color": "#002E5D", "verified": false, "group": "Rivals", "pfp": "https://randomuser.me/api/portraits/men/54.jpg", "lore": "BYU supporter riding high at #5 and 3–0 in the Pac-12." },
+    "@DuckTrackPanic": { "name": "Duck Track Panic", "handle": "@DuckTrackPanic", "initials": "UO", "color": "#154733", "textColor": "#FEE123", "verified": false, "group": "Rivals", "pfp": "https://randomuser.me/api/portraits/men/27.jpg", "lore": "Oregon fan in full 0–3 meltdown mode taking stray shots at everyone." },
+    "@UteDefenseFirst": { "name": "Ute Defense First", "handle": "@UteDefenseFirst", "initials": "UT", "color": "#BE0000", "verified": false, "group": "Rivals", "pfp": "https://randomuser.me/api/portraits/men/61.jpg", "lore": "Physicality purist warning Cal to bring a helmet for Week 7." },
     "@CFB_Matrix": { "name": "CFB Matrix", "handle": "@CFB_Matrix", "initials": "MX", "color": "#0F172A", "verified": true, "badge": "blue", "group": "National", "lore": "Cold analytics account dropping EPA/play and YPA percentiles." },
-    "@SEC_Skeptic": { "name": "SEC Skeptic", "handle": "@SEC_Skeptic", "initials": "SE", "color": "#450A0A", "verified": false, "group": "National", "lore": "National troll dismissing every West Coast stat as soft." }
+    "@SEC_Skeptic": { "name": "SEC Skeptic", "handle": "@SEC_Skeptic", "initials": "SE", "color": "#450A0A", "verified": false, "group": "National", "pfp": "https://randomuser.me/api/portraits/men/75.jpg", "lore": "National troll dismissing every West Coast stat as soft." }
   },
-  "issues": [
-    {
-      "id": "CAL26-W02",
-      "week": "Week 2",
-      "date": "September 2026",
-      "headline": "Finding His Rhythm",
-      "subheadline": "Jaron-Keawe Sagapolutele commands Adrian Mercer's Multiple Pro-Spread in a 58–17 statement win over FCS West.",
-      "byline": "Nina Torres",
-      "outlet": "The Berkeley Beat",
-      "coverImage": "public/images/CAL26-W02-cover.png",
-      "game": {
-        "opponent": "FCS West",
-        "homeTeam": "California",
-        "homeScore": 58,
-        "awayScore": 17,
-        "result": "W",
-        "location": "California Memorial Stadium"
-      },
-      "featuredPlayer": {
-        "name": "Jaron-Keawe Sagapolutele",
-        "position": "QB",
-        "number": "3",
-        "stats": [
-          { "label": "CMP / ATT", "value": "23 / 34", "note": "67.6% completion" },
-          { "label": "PASS YDS", "value": "377", "note": "11.1 yards / attempt" },
-          { "label": "TD / INT", "value": "5 / 0", "note": "Zero turnovers" },
-          { "label": "PASSER RTG", "value": "209.3", "note": "Collegiate rating" }
-        ]
-      },
-      "pullQuote": "Make the complex simple for our players and the simple complex for our opponents.",
-      "pullQuoteAttribution": "Adrian Mercer, Offensive Coordinator",
-      "articleParagraphs": [
-        "BERKELEY — For the first time in the Adrian Mercer era, California's offense looked less like an installation project and more like a finished identity. Behind sophomore quarterback Jaron-Keawe Sagapolutele, the Golden Bears rolled past FCS West 58–17, stacking explosive intermediate throws with disciplined pocket management.",
-        "Sagapolutele finished 23-of-34 passing for 377 yards, five touchdowns, and zero interceptions—posting a 209.3 collegiate passer rating and averaging 11.1 yards per attempt.",
-        "Next comes Arizona in Week 3 as Pac-12 play ramps up in Berkeley."
-      ],
-      "trending": [
-        { "cat": "Sports · Trending", "topic": "#GoBears", "vol": "14.2K posts" },
-        { "cat": "Pac-12 · Trending", "topic": "Oregon 0-3", "vol": "28.9K posts" },
-        { "cat": "College Football", "topic": "Sagapolutele", "vol": "6,410 posts" },
-        { "cat": "Recruiting", "topic": "Manu Raines", "vol": "3,180 posts" }
-      ],
-      "socialPosts": [
-        {
-          "id": "w02-team-final",
-          "group": "Cal",
-          "handle": "@CalFootball",
-          "time": "2h",
-          "text": "FINAL from California Memorial Stadium. First win of the @CoachMercer_Cal era. #GoBears",
-          "likes": 1842,
-          "reposts": 312,
-          "views": "48.2K",
-          "graphic": {
-            "kicker": "FINAL • WEEK 2 • BERKELEY, CA",
-            "headline": "CAL 58 — FCS WEST 17",
-            "sub": "J. Sagapolutele: 23/34, 377 YDS, 5 TD, 0 INT"
-          },
-          "replies": [
-            { "handle": "@OskiAfterDark", "time": "2h", "text": "Somebody check if @CoachMercer_Cal left the playbook on rookie mode. 58 points and zero picks!!" },
-            { "handle": "@BerkeleyBlues", "time": "1h", "text": "Clean game. Now show me that exact same pocket poise next week against Arizona." },
-            { "handle": "@WestwoodHoopsAndFB", "time": "1h", "text": "Cool win against an FCS school. Still 14-20 last week though ✌️" },
-            { "handle": "@BancroftBear", "time": "45m", "text": "Rent free in Westwood. Worry about holding onto a lead in Week 3." }
-          ]
-        },
-        {
-          "id": "w02-pac12-drama",
-          "group": "Pac-12",
-          "handle": "@Pac12Saturday",
-          "time": "3h",
-          "text": "Two very different Pac-12 trajectories entering Week 3:\n\n• #5 BYU: 3–0 (1–0)\n• Oregon: 0–3 (0–1)\n\nAre the Ducks officially in crisis mode?",
-          "likes": 914,
-          "reposts": 205,
-          "views": "31.5K",
-          "poll": {
-            "votes": "12,418 votes · Final results",
-            "options": [
-              { "label": "Yes — panic button hit", "pct": 74 },
-              { "label": "No — they'll rebound", "pct": 26 }
-            ]
-          },
-          "replies": [
-            { "handle": "@DuckTrackPanic", "time": "2h", "text": "I don't even want to talk about football anymore. Delete the whole sport." },
-            { "handle": "@ProvoBlueNation", "time": "2h", "text": "Just glad we're handling business in the new Pac-12. See Cal in Week 8." }
-          ]
-        },
-        {
-          "id": "w02-filmroom",
-          "group": "Media",
-          "handle": "@CalFilmRoom",
-          "time": "4h",
-          "text": "11.1 yards per attempt with zero interceptions. Mercer used condensed sets to give Sagapolutele clean intermediate windows all afternoon.",
-          "likes": 428,
-          "reposts": 94,
-          "views": "11.8K",
-          "quote": {
-            "handle": "@CFB_Matrix",
-            "text": "Cal's 11.1 YPA in Week 2 ranks top 5 nationally. Multiple Pro-Spread efficiency jumped sharply after Week 1."
-          },
-          "replies": [
-            { "handle": "@SEC_Skeptic", "time": "3h", "text": "Try throwing those condensed routes against a real SEC front in November lol." },
-            { "handle": "@StrawberryCynic", "time": "2h", "text": "Hate agreeing with an SEC troll, but let's see the rushing YPC excluding one 78-yard breakout." }
-          ]
-        },
-        {
-          "id": "w02-zona",
-          "group": "Rivals",
-          "handle": "@ZonaZooRed",
-          "time": "5h",
-          "text": "Cal beats up on an FCS team and thinks they're back. Noah Fifita is walking into Memorial Stadium next Saturday and dropping 400. #BearDown",
-          "likes": 182,
-          "reposts": 33,
-          "views": "6.2K",
-          "replies": [
-            { "handle": "@TightwadHill1897", "time": "4h", "text": "Tell your boy to hold onto the ball first. 5 picks already? Good luck." },
-            { "handle": "@FarmFaithful", "time": "3h", "text": "Just here to remind everyone the Axe still lives on the Farm." }
-          ]
-        }
-      ]
-    }
-  ]
-}
