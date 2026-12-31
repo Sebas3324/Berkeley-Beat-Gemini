@@ -1,0 +1,80 @@
+{
+  "publication": {
+    "name": "The Berkeley Beat",
+    "tagline": "Independent Coverage of California Golden Bears Football",
+    "season": 2026,
+    "coach": "Adrian Mercer (OC)",
+    "colors": {
+      "primary": "#003262",
+      "secondary": "#FDB515"
+    }
+  },
+  "issues": [
+    {
+      "id": "CAL26-W02",
+      "week": "Week 2",
+      "date": "September 2026",
+      "headline": "Finding His Rhythm",
+      "subheadline": "Jaron-Keawe Sagapolutele commands Adrian Mercer's Multiple Pro-Spread in a 58–17 statement win over FCS West.",
+      "byline": "Nina Torres",
+      "outlet": "The Berkeley Beat",
+      "coverImage": "public/images/CAL26-W02-cover.png",
+      "game": {
+        "opponent": "FCS West",
+        "homeTeam": "California",
+        "homeScore": 58,
+        "awayScore": 17,
+        "result": "W",
+        "location": "California Memorial Stadium"
+      },
+      "featuredPlayer": {
+        "name": "Jaron-Keawe Sagapolutele",
+        "position": "QB",
+        "number": "3",
+        "stats": [
+          { "label": "CMP / ATT", "value": "23 / 34", "note": "67.6% completion" },
+          { "label": "PASS YDS", "value": "377", "note": "11.1 yards / attempt" },
+          { "label": "TD / INT", "value": "5 / 0", "note": "Zero turnovers" },
+          { "label": "PASSER RTG", "value": "209.3", "note": "Collegiate rating" }
+        ]
+      },
+      "pullQuote": "Make the complex simple for our players and the simple complex for our opponents.",
+      "pullQuoteAttribution": "Adrian Mercer, Offensive Coordinator",
+      "articleParagraphs": [
+        "BERKELEY — For the first time in the Adrian Mercer era, California's offense looked less like an installation project and more like a finished identity. Behind sophomore quarterback Jaron-Keawe Sagapolutele, the Golden Bears rolled past FCS West 58–17, stacking explosive intermediate throws with disciplined pocket management.",
+        "Sagapolutele finished 23-of-34 passing for 377 yards, five touchdowns, and zero interceptions—posting a 209.3 collegiate passer rating and averaging 11.1 yards per attempt. More important than the raw box score was the tempo: quick answers against light boxes, layered play-action concepts off motion, and clean decision-making whenever the first read was capped.",
+        "Next comes the real test as conference play ramps up. Putting up 58 points on an FCS opponent doesn't settle the Pac-12 race, but after Saturday in Berkeley, there is tangible proof that Mercer's Multiple Pro-Spread V2.0 fits his quarterback's arm talent."
+      ],
+      "feed": [
+        {
+          "handle": "@BerkeleyBlues",
+          "name": "Berkeley Blues",
+          "role": "Fan",
+          "tag": "Skeptical",
+          "text": "Good bounce-back win and JKS looked sharp (5 TD, 0 INT). Still want to see this exact protection and timing against a real conference front before I buy the hype."
+        },
+        {
+          "handle": "@OskiAfterDark",
+          "name": "Oski After Dark",
+          "role": "Fan",
+          "tag": "Memes",
+          "text": "209.3 passer rating? 58 points? Somebody check if Adrian Mercer accidentally left the playbook on rookie mode."
+        },
+        {
+          "handle": "@CalFilmRoom",
+          "name": "Cal Film Room",
+          "role": "Analysis",
+          "tag": "Scheme",
+          "text": "11.1 yards per attempt with zero interceptions tells the story. Mercer used condensed formations to give Sagapolutele clean intermediate windows all afternoon."
+        },
+        {
+          "handle": "@MarcusBellCFB",
+          "name": "Marcus Bell",
+          "role": "Fourth & Field",
+          "tag": "Beat",
+          "text": "Week 2 check-in on the Mercer QB Lineage: Sagapolutele delivered the clean, turnover-free game California needed to see. Real test is still ahead."
+        }
+      ]
+    }
+  ]
+}
