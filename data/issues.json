@@ -31,7 +31,43 @@
       "preseasonAllAmericans": "None",
       "preseasonAllConference": "None",
       "philosophy": "Make the complex simple for our players and the simple complex for our opponents.",
-      "secondaryQuote": "We ideally want the defense to be a step behind what we’re doing."
+      "secondaryQuote": "We ideally want the defense to be a step behind what we’re doing.",
+      "careerHistory": [
+        {
+          "years": "2010–2014",
+          "role": "Sacramento State — Reserve quarterback"
+        },
+        {
+          "years": "2015–2016",
+          "role": "High school football — Quarterbacks coach"
+        },
+        {
+          "years": "2017–2018",
+          "role": "American River College — Junior college coaching experience"
+        },
+        {
+          "years": "2019–2020",
+          "role": "Fresno State — Graduate assistant"
+        },
+        {
+          "years": "2021–2022",
+          "role": "San Francisco 49ers — Quality control"
+        },
+        {
+          "years": "2023–2024",
+          "role": "Sacramento State — Quarterbacks and passing game"
+        },
+        {
+          "years": "2025",
+          "role": "San Jose State — Final coaching stop before Berkeley"
+        },
+        {
+          "years": "2026",
+          "role": "California — Offensive coordinator (age 34)"
+        }
+      ],
+      "developmentPath": "Tactician → Motivator → Recruiting & Program Building (intended progression; not yet unlocked)",
+      "jobSecurity": "Safe for Now (Preseason) • Hot Seat (Week 0)"
     },
     "offensiveSystem": {
       "name": "Mercer Multiple Pro-Spread V2.0",
@@ -110,7 +146,7 @@
       {
         "label": "Total Offense",
         "value": "440.0",
-        "note": "1,320 yds in 3 games (W0–W1: 336.5/G)"
+        "note": "1,320 yds (W0–W1: 336.5/G • W2: 647)"
       },
       {
         "label": "Passing YPG",
@@ -120,22 +156,22 @@
       {
         "label": "Rushing YPG",
         "value": "123.3",
-        "note": "370 yds (28.0% share) • 100 yds W0–W1"
+        "note": "370 yds (28.0%) • 101 att, 3.66 YPC"
       },
       {
-        "label": "3rd / 4th Down (W0–W1)",
-        "value": "33.3%",
-        "note": "3rd: 11/33 • 4th: 5/10 (50.0%)"
+        "label": "3rd / 4th Down (3G)",
+        "value": "35.6%",
+        "note": "3rd: 16/45 • 4th: 5/12 (41.7%)"
       },
       {
         "label": "Red-Zone TD%",
-        "value": "61.7%",
-        "note": "W0 3/3 (100%) • W1 1/4 (25%) • W2 85%"
+        "value": "66.7%",
+        "note": "10/15 overall (W0 75% • W1 25% • W2 85%)"
       },
       {
-        "label": "Turnovers (W0–W1)",
-        "value": "5",
-        "note": "2.5/G vs FBS • 0 INT in W2"
+        "label": "Turnovers (3G)",
+        "value": "7",
+        "note": "W0–W1: 5 • W2: 2 (FCS West had 3)"
       },
       {
         "label": "W1 vs UCLA Plays / TOP",
@@ -145,9 +181,10 @@
     ],
     "dataNotes": [
       "W0 Virginia rushing discrepancy preserved: Team 27 att / 47 net yds vs. summed individual 26 att / 49 yds.",
-      "W0 4th-down conversion (1/3) is derived from two-game total (5/10) minus UCLA (4/7).",
-      "W0 Ian Strong line (4 rec / 43 yds / 0 TD) is derived from two-game total (17/219/1) minus UCLA (13/176/1).",
-      "W2 FCS West unattributed receiving: 4 rec / 46 yds remain unassigned until primary box score is recovered."
+      "W0 Virginia 4th downs corrected to 1/4 (primary ledger); W0–W1 4th downs: 5/11 (45.5%).",
+      "W2 FCS West team passing screen shows 24 completions vs. 23 individual completions (discrepancy preserved).",
+      "W2 Ricky Fletcher Pac-12 Defensive POTW award screen shows 6 tackles / 2 PBU vs. 7 total tackles on box score.",
+      "JKS 2025 historical baseline (3,454 yds, 18 TD, 9 INT) + 2026 3G = provisional 4,404 yds / 25 TD (verify in-game career screen to avoid double-counting)."
     ]
   },
   "milestones": [
@@ -210,6 +247,11 @@
       "week": "W3 Cycle",
       "player": "Titus Davis",
       "milestone": "First confirmed 2027 verbal commitment of Mercer era"
+    },
+    {
+      "week": "W2",
+      "player": "Ricky Fletcher",
+      "milestone": "Pac-12 Defensive POTW (award screen: 6 tkl, 2 PBU; box score: 7 tkl)"
     }
   ],
   "schedule": [
@@ -328,6 +370,7 @@
   ],
   "roster": [
     {
+      "id": "CAL26-001",
       "name": "Jaron-Keawe Sagapolutele",
       "pos": "QB",
       "cls": "SO",
@@ -336,32 +379,77 @@
       "height": "6'3\"",
       "weight": "225 lbs",
       "hometown": "Ewa Beach, HI",
-      "archetype": "Left-Handed Pocket Passer",
-      "stars": "Returning Starter • Mercer QB Lineage #1",
-      "key": "92 THP • 91 MAC • 88 SAC • 87 DAC • 81 AWR",
+      "archetype": "Pocket Passer",
+      "stars": "Returning Starter (2025: 3,454 YDS, 18 TD, 9 INT, 178 att no-INT streak) • Mercer QB Lineage #1",
+      "key": "92 THP • 91 MAC • 88 SAC • 87 DAC • 81 AWR • 78 TOR • 78 SPD • 83 ACC",
       "role": "QB1 • Mercer Lineage Watch",
       "bio": "Sophomore lefty with live arm talent and touch on intermediate throws. First quarterback monitored in Adrian Mercer's Multiple Pro-Spread V2.0.",
       "seasonTotals": "80/123 (65.0%) • 950 YDS • 7 TD • 4 INT • 140.4 RTG",
-      "advanced": "YPA: 7.72 (W0–W1 FBS: 6.44, W2: 11.1) • TD%: 5.69% • INT%: 3.25% • TD:INT 1.75 • 316.7 YPG",
+      "advanced": "Abilities: Resistance, Step Up, Dot, On Time • YPA: 7.72 • Provisional career: 4,404 yds, 25 TD • W2 long: 66 yds • W2 rush: 2/9, 1 fum",
       "gameLog": [
         {
           "wk": "W0",
           "opp": "@ Virginia",
-          "line": "24/41 (58.5%), 297 yds, 0 TD, 2 INT • 3 sacks (7.24 YPA)"
+          "line": "24/41 (58.5%), 297 yds, 0 TD, 2 INT • 3 sacks (109.6 rtg)"
         },
         {
           "wk": "W1",
           "opp": "@ UCLA",
-          "line": "33/48 (68.8%), 276 yds, 2 TD, 2 INT • 5.75 YPA"
+          "line": "33/48 (68.8%), 276 yds, 2 TD, 2 INT (122.4 rtg)"
         },
         {
           "wk": "W2",
           "opp": "vs FCS West",
-          "line": "23/34 (67.6%), 377 yds, 5 TD, 0 INT • 11.1 YPA (209.3 rtg)"
+          "line": "23/34 (67.6%), 377 yds, 5 TD, 0 INT • long 66 (209.3 rtg)"
         }
       ]
     },
     {
+      "id": "CAL26-002",
+      "name": "Jackson Brousseau",
+      "pos": "QB",
+      "cls": "JR(RS)",
+      "num": "11",
+      "ovr": 77,
+      "height": "6'4\"",
+      "weight": "225 lbs",
+      "hometown": "Lehi, UT",
+      "archetype": "Pocket Passer",
+      "stars": "QB2",
+      "key": "88 THP • 88 MAC • 85 SAC • 79 DAC • 79 AWR • 78 TOR • 77 SPD",
+      "role": "QB2 • Backup",
+      "bio": "Capable backup arm developing behind Sagapolutele.",
+      "seasonTotals": "W2: 0/3 passing, 1 INT",
+      "advanced": "—",
+      "gameLog": [
+        {
+          "wk": "W2",
+          "opp": "vs FCS West",
+          "line": "0/3 passing, 1 INT"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-003",
+      "name": "Caminong",
+      "pos": "QB",
+      "cls": "SO(RS)",
+      "num": "—",
+      "ovr": 66,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "QB3",
+      "stars": "Depth QB",
+      "key": "85 THP • 77 SAC • 77 MAC • 75 DAC • 74 AWR • 74 TOR • 74 SPD",
+      "role": "QB3",
+      "bio": "Backup quarterback from preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-004",
       "name": "Adam Mohammed",
       "pos": "HB",
       "cls": "JR",
@@ -372,11 +460,11 @@
       "hometown": "—",
       "archetype": "Workhorse RB",
       "stars": "W0 Pac-12 Offensive POTW",
-      "key": "89 SPD • 93 ACC • 86 CAR • 86 AGI",
+      "key": "89 SPD • 93 ACC • 86 AGI • 85 COD • 86 CAR • 82 AWR • 78 STR",
       "role": "RB1 • Managing Foot Pain (Rested 2H W2)",
       "bio": "Physical junior back who earned Week 0 Pac-12 Offensive Player of the Week honors at Virginia with 130 scrimmage yards and three rushing scores. Recorded first 100-yard rushing game of Mercer era in Week 2.",
-      "seasonTotals": "3G Rush: 66 car, 223 yds (3.38 YPC, 74.3 YPG) • W0–W1 Rec: 13/93/1 TD",
-      "advanced": "W0–W1: 59 touches, 212 scrimmage yds, 4 total TD • W2 receiving/TD unrecovered",
+      "seasonTotals": "3G: 66 car, 223 yds, 3 TD • 15 rec, 115 yds, 1 TD (338 scrim, 81 touches, 4 TD)",
+      "advanced": "112.7 scrim yds/G • 3.38 YPC • W2 long run: 31 yds • Rested 2H W2 (foot pain)",
       "gameLog": [
         {
           "wk": "W0",
@@ -391,11 +479,134 @@
         {
           "wk": "W2",
           "opp": "vs FCS West",
-          "line": "20 car / 104 yds (5.20) • rested 2H (foot pain)"
+          "line": "20 car / 104 yds (5.20) / 0 TD (long 31) • 2 rec / 22 yds (long 14)"
         }
       ]
     },
     {
+      "id": "CAL26-005",
+      "name": "Ashten Emory",
+      "pos": "HB",
+      "cls": "SO(RS)",
+      "num": "20",
+      "ovr": 75,
+      "height": "5'11\"",
+      "weight": "205 lbs",
+      "hometown": "Dallas, TX",
+      "archetype": "East/West Playmaker",
+      "stars": "RB2 • W2 2-TD Game",
+      "key": "88 SPD • 90 ACC • 85 AGI • 80 COD • 76 BTK • 75 CAR • 75 AWR",
+      "role": "RB2 • Change of Pace",
+      "bio": "Shifty change-of-pace option who broke out with 63 rushing yards and 2 rushing TDs against FCS West.",
+      "seasonTotals": "W0–W2: 17 car, 74 yds (4.35 YPC), 2 TD • 2 rec, 0 yds",
+      "advanced": "W2: 13 car / 63 yds (4.85 YPC) / 2 TD (long 24)",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "2 car / 3 yds"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "2 car / 8 yds • 2 rec / 0 yds"
+        },
+        {
+          "wk": "W2",
+          "opp": "vs FCS West",
+          "line": "13 car / 63 yds (4.85) / 2 TD (long 24)"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-006",
+      "name": "Carter Vargas",
+      "pos": "HB",
+      "cls": "SO(RS)",
+      "num": "—",
+      "ovr": 74,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "HB3",
+      "stars": "W2 78-yd TD Run",
+      "key": "86 SPD • 88 ACC • 85 AGI • 85 COD • 79 CAR • 74 STR • 73 AWR",
+      "role": "RB3 • Rotational Back",
+      "bio": "Played the final three drives against FCS West, ripping off 94 rushing yards including a 78-yard touchdown run.",
+      "seasonTotals": "W1–W2: 6 car, 90 yds, 1 TD (78-yd long)",
+      "advanced": "W2: 4 car / 94 yds (23.50 YPC) / 1 TD (78-yd TD, final 3 drives)",
+      "gameLog": [
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "2 car / -4 yds"
+        },
+        {
+          "wk": "W2",
+          "opp": "vs FCS West",
+          "line": "4 car / 94 yds (23.50) / 1 TD (78-yd long)"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-007",
+      "name": "A. League",
+      "pos": "HB",
+      "cls": "FR(RS)",
+      "num": "—",
+      "ovr": 71,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "HB",
+      "stars": "",
+      "key": "86 SPD • 88 ACC • 82 AGI • 80 COD • 78 STR • 78 CAR • 63 AWR",
+      "role": "HB4 • Depth",
+      "bio": "HB from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-008",
+      "name": "Price",
+      "pos": "FB",
+      "cls": "—",
+      "num": "—",
+      "ovr": 66,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "FB (HB alt 64)",
+      "stars": "Depth FB",
+      "key": "72 SPD • 78 ACC • 75 AGI • 73 COD • 74 CAR • 69 STR • 63 AWR",
+      "role": "FB2",
+      "bio": "Competing fullback option behind converted TE Rico Walker.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-009",
+      "name": "Weaver",
+      "pos": "FB",
+      "cls": "—",
+      "num": "—",
+      "ovr": 63,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "FB (HB alt 60)",
+      "stars": "",
+      "key": "71 SPD • 76 ACC • 72 AGI • 70 COD • 72 CAR • 70 STR • 62 AWR",
+      "role": "FB Depth",
+      "bio": "FB (HB alt 60) from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-010",
       "name": "Ian Strong",
       "pos": "WR",
       "cls": "SR",
@@ -406,7 +617,7 @@
       "hometown": "Coram, NY",
       "archetype": "Contested Specialist (X)",
       "stars": "Senior WR1 • Highest-Rated Player • NFL Watch",
-      "key": "95 CIT • 94 RLS • 93 JMP • 92 AWR • 90 SPC",
+      "key": "95 CIT • 94 RLS • 93 JMP • 92 AWR • 90 SPC • 89 MRR • 84 DRR • 88 SPD",
       "role": "WR1 • Primary Target",
       "bio": "Physical boundary receiver commanding the highest target share in Mercer's offense. Exploded for 362 combined yards across UCLA and FCS West.",
       "seasonTotals": "26 rec • 405 yds • 2 TD (15.58 avg • 135.0 YPG)",
@@ -415,21 +626,22 @@
         {
           "wk": "W0",
           "opp": "@ Virginia",
-          "line": "4 rec* / 43 yds* / 0 TD* (derived)"
+          "line": "4 rec / 43 yds / 0 TD"
         },
         {
           "wk": "W1",
           "opp": "@ UCLA",
-          "line": "13 rec / 176 yds (13.54) / 1 TD (long 50)"
+          "line": "13 rec / 176 yds / 1 TD (long 50)"
         },
         {
           "wk": "W2",
           "opp": "vs FCS West",
-          "line": "9 rec / 186 yds / 1 TD"
+          "line": "9 rec / 186 yds / 1 TD (long 66)"
         }
       ]
     },
     {
+      "id": "CAL26-011",
       "name": "Chase Hendricks",
       "pos": "WR",
       "cls": "SR",
@@ -438,9 +650,9 @@
       "height": "6'0\"",
       "weight": "200 lbs",
       "hometown": "—",
-      "archetype": "Slot Receiver",
+      "archetype": "Speedster / Slot",
       "stars": "Senior WR2",
-      "key": "91 SRR • 90 MRR • 92 SPC • 90 SPD",
+      "key": "92 SPC • 91 SRR • 91 AWR • 90 MRR • 90 SPD • 90 ACC • 90 AGI",
       "role": "WR2 • Primary Slot Target",
       "bio": "Complementary senior slot receiver who increased scoring involvement in Week 2 with two touchdown catches.",
       "seasonTotals": "W0–W2: 10 rec, 129 yds, 2 TD",
@@ -459,110 +671,31 @@
         {
           "wk": "W2",
           "opp": "vs FCS West",
-          "line": "3 rec / 62 yds / 2 TD"
+          "line": "3 rec / 62 yds / 2 TD (long 47)"
         }
       ]
     },
     {
-      "name": "Mason Mini",
-      "pos": "TE",
-      "cls": "JR(RS)",
-      "num": "85",
-      "ovr": 83,
-      "height": "6'4\"",
-      "weight": "240 lbs",
+      "id": "CAL26-012",
+      "name": "Cooper Perry",
+      "pos": "WR",
+      "cls": "SO",
+      "num": "10",
+      "ovr": 81,
+      "height": "6'1\"",
+      "weight": "195 lbs",
       "hometown": "—",
-      "archetype": "Vertical Threat TE",
-      "stars": "TE1",
-      "key": "84 SPD • 85 CTH • 82 SRR • 65 RBK",
-      "role": "TE1 • Receiving Threat",
-      "bio": "Athletic seam-stretcher paired with Dorian Thomas in Mercer's frequent 12-personnel packages.",
-      "seasonTotals": "W0–W2: 10 rec, 133 yds, 1 TD",
-      "advanced": "13.3 yds/rec across 3 games",
-      "gameLog": [
-        {
-          "wk": "W0",
-          "opp": "@ Virginia",
-          "line": "2 rec / 57 yds (long 29, 33 RAC)"
-        },
-        {
-          "wk": "W1",
-          "opp": "@ UCLA",
-          "line": "3 rec / 22 yds • 1 pancake"
-        },
-        {
-          "wk": "W2",
-          "opp": "vs FCS West",
-          "line": "5 rec / 54 yds / 1 TD"
-        }
-      ]
-    },
-    {
-      "name": "Dorian Thomas",
-      "pos": "TE",
-      "cls": "JR(RS)",
-      "num": "0",
-      "ovr": 77,
-      "height": "—",
-      "weight": "—",
-      "hometown": "—",
-      "archetype": "Physical Route Runner",
-      "stars": "TE2",
-      "key": "75 RBK • 70 PBK • 83 SPD • 77 CTH",
-      "role": "TE2 • Blocking / 12-Pers",
-      "bio": "Better run-blocking profile than Mini with athletic upside as a checkdown option.",
-      "seasonTotals": "W0–W1: 7 rec, 75 yds",
-      "advanced": "10.7 yds/rec across W0–W1",
-      "gameLog": [
-        {
-          "wk": "W0",
-          "opp": "@ Virginia",
-          "line": "5 rec / 57 yds (long 17)"
-        },
-        {
-          "wk": "W1",
-          "opp": "@ UCLA",
-          "line": "2 rec / 18 yds (long 10)"
-        }
-      ]
-    },
-    {
-      "name": "Rico Walker",
-      "pos": "FB",
-      "cls": "—",
-      "num": "—",
-      "ovr": 0,
-      "height": "—",
-      "weight": "—",
-      "hometown": "—",
-      "archetype": "TE → FB / H-Back",
-      "stars": "Position Convert",
-      "key": "Preferred FB/H-Back option over Price",
-      "role": "FB1 / H-Back",
-      "bio": "Converted from tight end into a fullback/H-back role for Mercer's 12- and 22-personnel packages.",
+      "archetype": "Elusive Route Runner",
+      "stars": "WR3/4 Battle",
+      "key": "91 SPD • 92 ACC • 91 AGI • 90 COD • 90 JMP • 84 SPC • 82 SRR",
+      "role": "WR3/4 • Motion / Bunch Fit",
+      "bio": "Polished route-runner identified as a potential beneficiary of motion and bunch formations, competing with Kyion Grayes.",
       "seasonTotals": "—",
       "advanced": "—",
       "gameLog": []
     },
     {
-      "name": "Price",
-      "pos": "FB",
-      "cls": "—",
-      "num": "—",
-      "ovr": 0,
-      "height": "—",
-      "weight": "—",
-      "hometown": "—",
-      "archetype": "Fullback",
-      "stars": "Depth FB",
-      "key": "Competing behind Rico Walker",
-      "role": "FB2",
-      "bio": "Competing fullback option behind converted TE Rico Walker.",
-      "seasonTotals": "—",
-      "advanced": "—",
-      "gameLog": []
-    },
-    {
+      "id": "CAL26-013",
       "name": "Kyion Grayes",
       "pos": "WR",
       "cls": "JR(RS)",
@@ -573,7 +706,7 @@
       "hometown": "—",
       "archetype": "Elusive / Gadget",
       "stars": "WR3 Competition",
-      "key": "92 SPD • 94 ACC • 92 AGI",
+      "key": "92 SPD • 94 ACC • 92 AGI • 91 COD • 83 SPC • 81 JMP • 76 CTH",
       "role": "WR3 • PR / KR",
       "bio": "Burst and explosive return threat sharing WR3 snaps with Cooper Perry. Scored a receiving TD in Week 2.",
       "seasonTotals": "W0–W2: 8 rec, 69 yds, 1 TD",
@@ -592,40 +725,42 @@
         {
           "wk": "W2",
           "opp": "vs FCS West",
-          "line": "2 rec / 29 yds / 1 TD"
+          "line": "2 rec / 29 yds / 1 TD (long 17)"
         }
       ]
     },
     {
-      "name": "Cooper Perry",
+      "id": "CAL26-014",
+      "name": "Jordan King",
       "pos": "WR",
-      "cls": "SO",
-      "num": "10",
-      "ovr": 81,
-      "height": "6'1\"",
-      "weight": "195 lbs",
+      "cls": "SR(RS)",
+      "num": "4",
+      "ovr": 76,
+      "height": "—",
+      "weight": "—",
       "hometown": "—",
-      "archetype": "Elusive Route Runner",
-      "stars": "WR3/4 Battle",
-      "key": "91 SPD • 92 ACC • 82 SRR • 90 JMP",
-      "role": "WR3/4 • Motion / Bunch Fit",
-      "bio": "Polished route-runner identified as a potential beneficiary of motion and bunch formations, competing with Kyion Grayes.",
+      "archetype": "Elusive WR",
+      "stars": "Preseason Baseline",
+      "key": "87 SPD • 87 ACC • 88 JMP • 87 SPC • 81 CTH • 80 SRR • 79 AWR",
+      "role": "WR Depth",
+      "bio": "Experienced senior receiver from preseason baseline.",
       "seasonTotals": "—",
       "advanced": "—",
       "gameLog": []
     },
     {
-      "name": "Hamper",
+      "id": "CAL26-015",
+      "name": "Mark Hamper",
       "pos": "WR",
-      "cls": "—",
-      "num": "—",
-      "ovr": 0,
+      "cls": "JR(RS)",
+      "num": "15",
+      "ovr": 75,
       "height": "—",
       "weight": "—",
       "hometown": "—",
-      "archetype": "Depth WR",
+      "archetype": "Route Artist",
       "stars": "Depth Receiver",
-      "key": "—",
+      "key": "87 SPD • 89 ACC • 88 AGI • 89 JMP • 81 RLS • 79 SRR • 79 MRR",
       "role": "WR Depth",
       "bio": "Depth receiver in California's wide receiver rotation.",
       "seasonTotals": "—",
@@ -633,117 +768,115 @@
       "gameLog": []
     },
     {
-      "name": "Ashten Emory",
-      "pos": "HB",
-      "cls": "SO(RS)",
-      "num": "20",
-      "ovr": 75,
-      "height": "5'11\"",
-      "weight": "205 lbs",
-      "hometown": "Dallas, TX",
-      "archetype": "East/West Playmaker",
-      "stars": "RB2 • W2 2-TD Game",
-      "key": "88 SPD • 90 ACC • 76 BTK",
-      "role": "RB2 • Change of Pace",
-      "bio": "Shifty change-of-pace option who broke out with 63 rushing yards and 2 rushing TDs against FCS West.",
-      "seasonTotals": "W0–W2: 74 rush yds, 2 TD • W0–W1: 2 rec, 0 yds",
-      "advanced": "W2 carries unrecovered",
-      "gameLog": [
-        {
-          "wk": "W0",
-          "opp": "@ Virginia",
-          "line": "2 car / 3 yds"
-        },
-        {
-          "wk": "W1",
-          "opp": "@ UCLA",
-          "line": "2 car / 8 yds • 2 rec / 0 yds"
-        },
-        {
-          "wk": "W2",
-          "opp": "vs FCS West",
-          "line": "63 rush yds / 2 TD (carries unrecovered)"
-        }
-      ]
-    },
-    {
-      "name": "Carter Vargas",
-      "pos": "HB",
-      "cls": "SO(RS)",
-      "num": "—",
-      "ovr": 74,
-      "height": "—",
-      "weight": "—",
-      "hometown": "—",
-      "archetype": "RB3",
-      "stars": "W2 78-yd TD Run",
-      "key": "86 SPD • 88 ACC • 79 CAR",
-      "role": "RB3 • Rotational Back",
-      "bio": "Played the final three drives against FCS West, ripping off 94 rushing yards including a 78-yard touchdown run.",
-      "seasonTotals": "W1: 2 car / -4 yds • W2: 94 yds, 1 TD (78-yd long)",
-      "advanced": "W2 carries unrecovered • final 3 drives",
-      "gameLog": [
-        {
-          "wk": "W1",
-          "opp": "@ UCLA",
-          "line": "2 car / -4 yds"
-        },
-        {
-          "wk": "W2",
-          "opp": "vs FCS West",
-          "line": "94 rush yds / 1 TD (78-yd TD)"
-        }
-      ]
-    },
-    {
-      "name": "Daniel McMorris",
-      "pos": "RT",
-      "cls": "FR",
-      "num": "55",
-      "ovr": 74,
-      "height": "6'6\"",
-      "weight": "260 lbs",
-      "hometown": "Norman, OK",
-      "archetype": "Athletic Swing Tackle",
-      "stars": "True Freshman • W1 First Start",
-      "key": "76 SPD • 82 ACC • 81 PBK • 81 RBK",
-      "role": "RT2 • Started W1 @ UCLA",
-      "bio": "Long-armed true freshman who stepped in for injured RT1 Jacob Arop at the Rose Bowl. Redshirt decision remains a key storyline.",
-      "seasonTotals": "W1: 1 pancake, 0 sacks allowed",
-      "advanced": "Redshirt status undecided",
-      "gameLog": [
-        {
-          "wk": "W1",
-          "opp": "@ UCLA",
-          "line": "1st start • 1 pancake, 0 sacks credited"
-        }
-      ]
-    },
-    {
-      "name": "Tyson Ruffins",
-      "pos": "LG",
+      "id": "CAL26-016",
+      "name": "Mason Mini",
+      "pos": "TE",
       "cls": "JR(RS)",
-      "num": "56",
-      "ovr": 86,
-      "height": "—",
-      "weight": "—",
+      "num": "85",
+      "ovr": 83,
+      "height": "6'4\"",
+      "weight": "240 lbs",
       "hometown": "—",
-      "archetype": "Pass-Pro Anchor",
-      "stars": "Highest-Rated OL",
-      "key": "89 PBK • 90 STR • 90 AWR • 91 TGH",
-      "role": "LG1 • Starter",
-      "bio": "Technical pass protector anchored on the interior line tasked with keeping Sagapolutele clean.",
-      "seasonTotals": "W0: 1 pancake, 0 sacks",
-      "advanced": "0 individually attributed sacks (W0–W1)",
+      "archetype": "Vertical Threat TE",
+      "stars": "TE1",
+      "key": "84 SPD • 86 ACC • 85 CTH • 82 SRR • 77 CIT • 65 RBK • 60 PBK",
+      "role": "TE1 • Receiving Threat",
+      "bio": "Athletic seam-stretcher paired with Dorian Thomas in Mercer's frequent 12-personnel packages.",
+      "seasonTotals": "W0–W2: 10 rec, 133 yds, 1 TD",
+      "advanced": "13.3 yds/rec across 3 games",
       "gameLog": [
         {
           "wk": "W0",
           "opp": "@ Virginia",
-          "line": "1 pancake, 0 sacks"
+          "line": "2 rec / 57 yds (long 29, 33 RAC)"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "3 rec / 22 yds • 1 pancake"
+        },
+        {
+          "wk": "W2",
+          "opp": "vs FCS West",
+          "line": "5 rec / 54 yds / 1 TD (long 25)"
         }
       ]
     },
     {
+      "id": "CAL26-017",
+      "name": "Dorian Thomas",
+      "pos": "TE",
+      "cls": "JR(RS)",
+      "num": "0",
+      "ovr": 77,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Physical Route Runner",
+      "stars": "TE2",
+      "key": "83 SPD • 86 ACC • 77 CTH • 76 SRR • 75 RBK • 70 PBK",
+      "role": "TE2 • Blocking / 12-Pers",
+      "bio": "Better run-blocking profile than Mini with athletic upside as a checkdown option.",
+      "seasonTotals": "W0–W2: 9 rec, 99 yds, 0 TD",
+      "advanced": "11.0 yds/rec across 3 games",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "5 rec / 57 yds (long 17)"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "2 rec / 18 yds (long 10)"
+        },
+        {
+          "wk": "W2",
+          "opp": "vs FCS West",
+          "line": "2 rec / 24 yds (long 18)"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-018",
+      "name": "Taimane Purcell",
+      "pos": "TE",
+      "cls": "FR",
+      "num": "22",
+      "ovr": 77,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Physical Route Runner",
+      "stars": "Freshman TE3",
+      "key": "81 SPD • 86 ACC • 80 CTH • 78 SRR • 71 CIT • 66 RBK • 63 PBK",
+      "role": "TE3 • Receiving Complement",
+      "bio": "Promising freshman pass-catcher behind Mini and Thomas.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-019",
+      "name": "Rico Walker",
+      "pos": "TE",
+      "cls": "SR",
+      "num": "—",
+      "ovr": 0,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "TE → FB / H-Back",
+      "stars": "Position Convert",
+      "key": "Partial baseline row; converted to FB/H-Back",
+      "role": "FB1 / H-Back",
+      "bio": "Converted from tight end into a fullback/H-back role for Mercer's 12- and 22-personnel packages.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-020",
       "name": "Frederick Williams III",
       "pos": "LT",
       "cls": "JR(RS)",
@@ -754,7 +887,7 @@
       "hometown": "Los Angeles, CA",
       "archetype": "Agile Tackle",
       "stars": "LT1",
-      "key": "83 PBK • 86 PBP • 80 RBK",
+      "key": "86 STR • 86 PBP • 83 PBK • 82 PBF • 80 RBK • 85 IBL • 89 STA",
       "role": "LT1 • Steady Starter",
       "bio": "Dependable Los Angeles native protecting the front side for left-handed QB JKS.",
       "seasonTotals": "W1: 1 pancake",
@@ -768,24 +901,32 @@
       ]
     },
     {
-      "name": "S. Vatikani",
-      "pos": "RG",
-      "cls": "SR(RS)",
-      "num": "71",
-      "ovr": 81,
+      "id": "CAL26-021",
+      "name": "Tyson Ruffins",
+      "pos": "LG",
+      "cls": "JR(RS)",
+      "num": "56",
+      "ovr": 86,
       "height": "—",
       "weight": "—",
       "hometown": "—",
-      "archetype": "Interior Mauler",
-      "stars": "Veteran RG1",
-      "key": "92 STR • 89 AWR • 82 PBK",
-      "role": "RG1 • Starter",
-      "bio": "Veteran interior blocker pairing with Ruffins and Swinney.",
-      "seasonTotals": "W0: 1 pancake • W1: 1 sack allowed",
-      "advanced": "—",
-      "gameLog": []
+      "archetype": "Pass-Pro Anchor",
+      "stars": "Highest-Rated OL",
+      "key": "91 TGH • 90 STR • 90 AWR • 90 PBP • 90 IBL • 89 PBK • 81 RBK",
+      "role": "LG1 • Starter",
+      "bio": "Technical pass protector anchored on the interior line tasked with keeping Sagapolutele clean.",
+      "seasonTotals": "W0: 1 pancake, 0 sacks",
+      "advanced": "0 individually attributed sacks (W0–W1)",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "1 pancake, 0 sacks"
+        }
+      ]
     },
     {
+      "id": "CAL26-022",
       "name": "Swinney",
       "pos": "C",
       "cls": "SR(RS)",
@@ -796,7 +937,7 @@
       "hometown": "—",
       "archetype": "Veteran Center",
       "stars": "C1",
-      "key": "83 PBK • 88 PBF • 85 STR",
+      "key": "90 STA • 88 PBF • 88 TGH • 86 RBF • 85 STR • 83 PBK • 79 RBK",
       "role": "C1 • Starter",
       "bio": "Veteran pivot making protection calls up front.",
       "seasonTotals": "W1: 1 sack allowed",
@@ -804,24 +945,26 @@
       "gameLog": []
     },
     {
-      "name": "Hasenhuetl",
-      "pos": "C",
-      "cls": "—",
-      "num": "—",
-      "ovr": 0,
+      "id": "CAL26-023",
+      "name": "S. Vatikani",
+      "pos": "RG",
+      "cls": "SR(RS)",
+      "num": "71",
+      "ovr": 81,
       "height": "—",
       "weight": "—",
       "hometown": "—",
-      "archetype": "Backup Center",
-      "stars": "C2",
-      "key": "—",
-      "role": "C2 • Interior Depth",
-      "bio": "Backup center behind starter Swinney.",
-      "seasonTotals": "—",
+      "archetype": "Interior Mauler",
+      "stars": "Veteran RG1",
+      "key": "92 STR • 90 TGH • 89 AWR • 86 IBL • 84 PBP • 82 PBK • 79 RBK",
+      "role": "RG1 • Starter",
+      "bio": "Veteran interior blocker pairing with Ruffins and Swinney.",
+      "seasonTotals": "W0: 1 pancake • W1: 1 sack allowed",
       "advanced": "—",
       "gameLog": []
     },
     {
+      "id": "CAL26-024",
       "name": "Jacob Arop",
       "pos": "RT",
       "cls": "SO(RS)",
@@ -830,9 +973,9 @@
       "height": "6'6\"",
       "weight": "320 lbs",
       "hometown": "South Omaha, NE",
-      "archetype": "Blindside Protector",
+      "archetype": "Blindside Protector (Natural LT)",
       "stars": "RT1",
-      "key": "82 PBK • 85 STR • 88 STA",
+      "key": "88 STA • 87 TGH • 85 STR • 84 PBP • 82 PBK • 73 RBK",
       "role": "RT1 • Out W1 (Quad Strain)",
       "bio": "Natural LT playing RT1 to guard left-handed JKS's blind side. Sidelined before Week 1 with a quad strain.",
       "seasonTotals": "—",
@@ -840,42 +983,480 @@
       "gameLog": []
     },
     {
-      "name": "Jackson Brousseau",
-      "pos": "QB",
-      "cls": "JR(RS)",
-      "num": "11",
-      "ovr": 77,
-      "height": "6'4\"",
-      "weight": "225 lbs",
-      "hometown": "Lehi, UT",
-      "archetype": "Pocket Passer",
-      "stars": "QB2",
-      "key": "88 THP • 88 MAC • 85 SAC",
-      "role": "QB2 • Backup",
-      "bio": "Capable backup arm developing behind Sagapolutele.",
+      "id": "CAL26-025",
+      "name": "Lewis",
+      "pos": "LT",
+      "cls": "SO(RS)",
+      "num": "77",
+      "ovr": 75,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Natural RT",
+      "stars": "",
+      "key": "88 STR • 88 TGH • 83 RBF • 80 PBP • 78 PBK • 73 RBK",
+      "role": "LT2",
+      "bio": "Natural RT from Cal's 2026 preseason baseline.",
       "seasonTotals": "—",
       "advanced": "—",
       "gameLog": []
     },
     {
-      "name": "Taimane Purcell",
-      "pos": "TE",
+      "id": "CAL26-026",
+      "name": "Killings",
+      "pos": "LT",
+      "cls": "JR",
+      "num": "79",
+      "ovr": 72,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Natural RT",
+      "stars": "",
+      "key": "88 TGH • 87 STA • 84 STR • 82 PBK • 81 PBP • 67 RBK",
+      "role": "LT3",
+      "bio": "Natural RT from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-027",
+      "name": "Tafai",
+      "pos": "LG",
+      "cls": "JR(RS)",
+      "num": "51",
+      "ovr": 74,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Interior Guard",
+      "stars": "",
+      "key": "91 STR • 90 TGH • 85 IBL • 81 RBP • 76 RBK • 71 PBK",
+      "role": "LG2",
+      "bio": "Interior Guard from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-028",
+      "name": "McPherson",
+      "pos": "LG",
+      "cls": "SO",
+      "num": "50",
+      "ovr": 69,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Interior Guard",
+      "stars": "",
+      "key": "86 STR • 86 STA • 82 AWR • 76 PBP • 74 PBK • 66 RBK",
+      "role": "LG3",
+      "bio": "Interior Guard from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-029",
+      "name": "Robinson",
+      "pos": "C",
+      "cls": "SR(RS)",
+      "num": "78",
+      "ovr": 73,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Center",
+      "stars": "",
+      "key": "89 STA • 87 TGH • 86 STR • 86 IBL • 82 PBF • 81 PBK",
+      "role": "C2",
+      "bio": "Center from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-030",
+      "name": "Hasenhuetl",
+      "pos": "C",
+      "cls": "FR(RS)",
+      "num": "65",
+      "ovr": 71,
+      "height": "—",
+      "weight": "—",
+      "hometown": "Cologne, Germany",
+      "archetype": "Center",
+      "stars": "C2",
+      "key": "93 TGH • 89 LBK • 82 RBF • 81 IBL • 79 STR • 78 RBK • 74 PBK",
+      "role": "C2 • Interior Depth",
+      "bio": "Backup center behind starter Swinney.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-031",
+      "name": "Rivera",
+      "pos": "RG",
+      "cls": "JR(RS)",
+      "num": "58",
+      "ovr": 70,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Interior Guard",
+      "stars": "",
+      "key": "87 TGH • 86 STR • 85 IBL • 80 RBP • 75 RBK • 71 PBK",
+      "role": "RG2",
+      "bio": "Interior Guard from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-032",
+      "name": "Fields",
+      "pos": "RG",
+      "cls": "FR(RS)",
+      "num": "63",
+      "ovr": 68,
+      "height": "6'2\"",
+      "weight": "290 lbs",
+      "hometown": "Spring Valley, CA",
+      "archetype": "Interior Guard",
+      "stars": "",
+      "key": "89 STA • 88 TGH • 84 STR • 82 RBF • 77 IBL • 74 PBK",
+      "role": "RG3",
+      "bio": "Interior Guard from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-033",
+      "name": "Daniel McMorris",
+      "pos": "RT",
       "cls": "FR",
-      "num": "22",
+      "num": "55",
+      "ovr": 74,
+      "height": "6'6\"",
+      "weight": "260 lbs",
+      "hometown": "Norman, OK",
+      "archetype": "Athletic Swing Tackle",
+      "stars": "True Freshman • W1 First Start",
+      "key": "82 ACC • 82 TGH • 81 PBK • 81 RBK • 81 PBF • 81 RBF • 76 SPD",
+      "role": "RT2 • Started W1 @ UCLA",
+      "bio": "Long-armed true freshman who stepped in for injured RT1 Jacob Arop at the Rose Bowl. Redshirt decision remains a key storyline.",
+      "seasonTotals": "W1: 1 pancake, 0 sacks allowed",
+      "advanced": "Redshirt status undecided",
+      "gameLog": [
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "1st start • 1 pancake, 0 sacks credited"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-034",
+      "name": "Faamatuainu",
+      "pos": "RT",
+      "cls": "FR",
+      "num": "52",
+      "ovr": 70,
+      "height": "6'4\"",
+      "weight": "335 lbs",
+      "hometown": "Murrieta, CA",
+      "archetype": "Natural LT",
+      "stars": "",
+      "key": "88 TGH • 81 STR • 81 IBL • 80 RBP • 79 PBK • 78 RBK",
+      "role": "RT3",
+      "bio": "Natural LT from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-035",
+      "name": "JD McKinley",
+      "pos": "DE",
+      "cls": "FR",
+      "num": "—",
+      "ovr": 81,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "LEDG",
+      "stars": "W0–W1: 10 tkl",
+      "key": "88 ACC • 86 SPD • 83 AGI • 80 COD • 75 AWR • 74 STR • 73 PRC",
+      "role": "DEF",
+      "bio": "Tied for 4th in team tackles through Week 1.",
+      "seasonTotals": "W0–W1: 10 tkl",
+      "advanced": "—",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "4 tkl"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "6 tkl"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-036",
+      "name": "Burrell",
+      "pos": "DE",
+      "cls": "SR(RS)",
+      "num": "—",
       "ovr": 77,
       "height": "—",
       "weight": "—",
       "hometown": "—",
-      "archetype": "Physical Route Runner",
-      "stars": "Freshman TE3",
-      "key": "80 CTH • 81 SPD • 66 RBK",
-      "role": "TE3 • Receiving Complement",
-      "bio": "Promising freshman pass-catcher behind Mini and Thomas.",
+      "archetype": "LEDG",
+      "stars": "",
+      "key": "82 STR • 79 AWR • 78 ACC • 77 PRC • 73 SPD • 73 AGI",
+      "role": "LEDG2",
+      "bio": "LEDG from Cal's 2026 preseason baseline.",
       "seasonTotals": "—",
       "advanced": "—",
       "gameLog": []
     },
     {
+      "id": "CAL26-037",
+      "name": "Journey",
+      "pos": "DE",
+      "cls": "SO(RS)",
+      "num": "—",
+      "ovr": 74,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "LEDG",
+      "stars": "",
+      "key": "81 ACC • 81 STR • 77 AGI • 75 SPD • 75 PRC • 74 AWR",
+      "role": "LEDG3",
+      "bio": "LEDG from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-038",
+      "name": "Solomon Williams",
+      "pos": "DE",
+      "cls": "SO(RS)",
+      "num": "—",
+      "ovr": 78,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "REDG (Depth 80)",
+      "stars": "W0–W1: 6 tkl",
+      "key": "86 ACC • 81 STR • 80 AWR • 79 PRC • 77 SPD • 76 AGI",
+      "role": "DEF",
+      "bio": "Defensive front contributor through Week 1.",
+      "seasonTotals": "W0–W1: 6 tkl",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-039",
+      "name": "Canady",
+      "pos": "DE",
+      "cls": "SO(RS)",
+      "num": "—",
+      "ovr": 75,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "REDG",
+      "stars": "",
+      "key": "81 ACC • 80 STR • 74 AWR • 73 SPD • 72 AGI • 72 PRC",
+      "role": "REDG2",
+      "bio": "REDG from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-040",
+      "name": "Shepphard",
+      "pos": "DE",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 73,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "REDG",
+      "stars": "",
+      "key": "82 ACC • 81 STR • 79 PRC • 75 AWR • 73 SPD • 73 AGI",
+      "role": "REDG3",
+      "bio": "REDG from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-041",
+      "name": "Derek Wilkins",
+      "pos": "DT",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 82,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "DT (Depth 84)",
+      "stars": "DT1",
+      "key": "88 STR • 80 AWR • 78 PRC • 75 ACC • 69 SPD",
+      "role": "DT • Interior Starter",
+      "bio": "Anchor on the interior defensive line.",
+      "seasonTotals": "W0–W1: 8 tkl • 1 TFL • 0.5 sack",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-042",
+      "name": "J. Johnson",
+      "pos": "DT",
+      "cls": "SO(RS)",
+      "num": "—",
+      "ovr": 82,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "DT / Nose",
+      "stars": "DT2",
+      "key": "95 STR • 78 PRC • 76 AWR • 65 ACC • 50 SPD",
+      "role": "DT • 95 Strength",
+      "bio": "Physical interior presence clogging run lanes.",
+      "seasonTotals": "W0–W1: 7 tkl • 1 TFL • 1 sack",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-043",
+      "name": "S. Saole-McKenzie",
+      "pos": "DT",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 82,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "DT",
+      "stars": "",
+      "key": "92 STR • 75 AWR • 74 PRC • 62 ACC • 52 SPD",
+      "role": "DT3",
+      "bio": "DT from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-044",
+      "name": "J. Williams",
+      "pos": "DT",
+      "cls": "JR",
+      "num": "—",
+      "ovr": 80,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "DT",
+      "stars": "",
+      "key": "85 STR • 78 ACC • 74 AWR • 74 PRC • 71 SPD",
+      "role": "DT4",
+      "bio": "DT from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-045",
+      "name": "N. Telona",
+      "pos": "DT",
+      "cls": "FR",
+      "num": "—",
+      "ovr": 76,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "DT",
+      "stars": "",
+      "key": "83 STR • 68 AGI • 65 AWR • 64 ACC • 61 PRC",
+      "role": "DT5",
+      "bio": "DT from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-046",
+      "name": "AJ Tuitele",
+      "pos": "WILL",
+      "cls": "FR(RS)",
+      "num": "—",
+      "ovr": 77,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "WILL (SAM depth 78)",
+      "stars": "",
+      "key": "87 ACC • 84 COD • 83 SPD • 83 PRC • 81 AGI • 81 AWR",
+      "role": "WILL1",
+      "bio": "WILL (SAM depth 78) from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-047",
+      "name": "E. Okoye",
+      "pos": "WILL",
+      "cls": "SO(RS)",
+      "num": "—",
+      "ovr": 74,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "WILL",
+      "stars": "",
+      "key": "88 ACC • 82 AGI • 81 SPD • 81 COD • 80 AWR • 77 STR",
+      "role": "WILL2",
+      "bio": "WILL from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-048",
+      "name": "O. Okaka",
+      "pos": "SAM",
+      "cls": "SR",
+      "num": "—",
+      "ovr": 68,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "SAM",
+      "stars": "",
+      "key": "84 ACC • 79 SPD • 78 AGI • 72 AWR • 72 PRC",
+      "role": "SAM3",
+      "bio": "SAM from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-049",
       "name": "Kamar Mothudi",
       "pos": "MIKE",
       "cls": "SO(RS)",
@@ -884,9 +1465,9 @@
       "height": "—",
       "weight": "—",
       "hometown": "—",
-      "archetype": "MLB",
+      "archetype": "MIKE (Depth 79)",
       "stars": "Team Tackles Leader",
-      "key": "84 SPD • 90 ACC • 83 PRC",
+      "key": "90 ACC • 86 AGI • 84 SPD • 83 COD • 83 PRC • 78 STR",
       "role": "MIKE • Defensive Signal-Caller",
       "bio": "Active sideline-to-sideline linebacker tied for the team lead in tackles through Week 1.",
       "seasonTotals": "W0–W1: 14 tkl • 1 TFL • 0.5 sack • 1 PD",
@@ -905,6 +1486,45 @@
       ]
     },
     {
+      "id": "CAL26-050",
+      "name": "Jernigan",
+      "pos": "MIKE",
+      "cls": "SO(RS)",
+      "num": "—",
+      "ovr": 74,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "MIKE",
+      "stars": "",
+      "key": "90 ACC • 85 AGI • 83 SPD • 81 COD • 81 PRC • 77 AWR",
+      "role": "MIKE2",
+      "bio": "MIKE from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-051",
+      "name": "Hampton",
+      "pos": "MIKE",
+      "cls": "JR",
+      "num": "—",
+      "ovr": 73,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "MIKE",
+      "stars": "",
+      "key": "85 ACC • 81 SPD • 80 AGI • 80 COD • 78 AWR • 75 STR",
+      "role": "MIKE3",
+      "bio": "MIKE from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-052",
       "name": "Jayden Wayne",
       "pos": "SAM",
       "cls": "SR",
@@ -913,9 +1533,9 @@
       "height": "—",
       "weight": "—",
       "hometown": "—",
-      "archetype": "Edge / LB",
+      "archetype": "SAM (WILL depth 74)",
       "stars": "Senior Defender",
-      "key": "83 SPD • 84 PRC",
+      "key": "87 ACC • 84 PRC • 83 SPD • 83 AWR • 78 AGI",
       "role": "SAM • Edge/LB",
       "bio": "Consistent senior defender tied with Mothudi for 14 tackles through Weeks 0–1.",
       "seasonTotals": "W0–W1: 14 tkl • 1 PD",
@@ -934,53 +1554,162 @@
       ]
     },
     {
-      "name": "Derek Wilkins",
-      "pos": "DT",
+      "id": "CAL26-053",
+      "name": "Beadles",
+      "pos": "SAM",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 71,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "SAM",
+      "stars": "",
+      "key": "86 PRC • 84 AWR • 83 ACC • 82 STR • 76 SPD",
+      "role": "SAM2",
+      "bio": "SAM from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-054",
+      "name": "Pierce",
+      "pos": "WILL",
+      "cls": "JR(RS)",
+      "num": "—",
+      "ovr": 68,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "WILL",
+      "stars": "",
+      "key": "83 ACC • 76 SPD • 75 AGI • 75 PRC • 73 STR • 73 AWR",
+      "role": "WILL3",
+      "bio": "WILL from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-055",
+      "name": "Daniel Harris",
+      "pos": "CB",
+      "cls": "SR",
+      "num": "—",
+      "ovr": 85,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "CB (Depth 86)",
+      "stars": "W0–W1: 8 tkl",
+      "key": "95 SPD • 93 ACC • 91 AGI • 89 COD • 83 AWR • 80 PRC",
+      "role": "DEF",
+      "bio": "Consistent contributor in the secondary.",
+      "seasonTotals": "W0–W1: 8 tkl",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-056",
+      "name": "Ricky Fletcher",
+      "pos": "CB",
       "cls": "SR(RS)",
       "num": "—",
       "ovr": 82,
       "height": "—",
       "weight": "—",
       "hometown": "—",
-      "archetype": "Interior DL",
-      "stars": "DT1",
-      "key": "88 STR • 80 AWR",
-      "role": "DT • Interior Starter",
-      "bio": "Anchor on the interior defensive line.",
-      "seasonTotals": "W0–W1: 8 tkl • 1 TFL • 0.5 sack",
+      "archetype": "CB",
+      "stars": "W0 INT • W2 Pac-12 Defensive POTW",
+      "key": "91 ACC • 89 SPD • 88 AGI • 85 COD • 85 AWR • 85 PRC",
+      "role": "CB/S • Secondary (W2 POTW: 6 tkl / 2 PBU award screen)",
+      "bio": "Recorded Cal's first interception of the 2026 season at Virginia.",
+      "seasonTotals": "W0–W1: 12 tkl • 1 INT",
       "advanced": "—",
-      "gameLog": []
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "7 tkl, 1 INT (5 yds)"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "5 tkl (1 solo, 4 ast)"
+        }
+      ]
     },
     {
-      "name": "J. Johnson",
-      "pos": "DT",
-      "cls": "SO(RS)",
+      "id": "CAL26-057",
+      "name": "J. Young",
+      "pos": "CB",
+      "cls": "FR(RS)",
       "num": "—",
-      "ovr": 82,
+      "ovr": 79,
       "height": "—",
       "weight": "—",
       "hometown": "—",
-      "archetype": "Nose / Power DT",
-      "stars": "DT2",
-      "key": "95 STR • 76 AWR",
-      "role": "DT • 95 Strength",
-      "bio": "Physical interior presence clogging run lanes.",
-      "seasonTotals": "W0–W1: 7 tkl • 1 TFL • 1 sack",
+      "archetype": "CB",
+      "stars": "",
+      "key": "95 ACC • 93 SPD • 91 AGI • 87 COD • 73 PRC",
+      "role": "CB3",
+      "bio": "CB from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
       "advanced": "—",
       "gameLog": []
     },
     {
+      "id": "CAL26-058",
+      "name": "K. Hudson",
+      "pos": "CB",
+      "cls": "FR(RS)",
+      "num": "—",
+      "ovr": 76,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "CB",
+      "stars": "",
+      "key": "91 ACC • 89 COD • 88 SPD • 88 AGI • 73 AWR",
+      "role": "CB4",
+      "bio": "CB from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-059",
+      "name": "M. Groves-Killebrew",
+      "pos": "CB",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 74,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "CB",
+      "stars": "",
+      "key": "94 ACC • 92 SPD • 91 AGI • 87 COD • 69 AWR",
+      "role": "CB5",
+      "bio": "CB from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-060",
       "name": "Kingston Lopa",
       "pos": "DB",
-      "cls": "—",
+      "cls": "SO(RS)",
       "num": "—",
-      "ovr": 0,
+      "ovr": 86,
       "height": "—",
       "weight": "—",
       "hometown": "—",
-      "archetype": "Playmaking DB",
+      "archetype": "FS (Depth 87)",
       "stars": "W0 Sack / W1 INT",
-      "key": "1 Sack • 1 INT • 1 TFL",
+      "key": "91 PRC • 90 ACC • 90 AWR • 88 SPD • 87 AGI • 86 COD",
       "role": "DB • Turnover Maker",
       "bio": "Made splash plays in both Week 0 (sack, TFL) and Week 1 (interception returned 11 yards).",
       "seasonTotals": "W0–W1: 9 tkl • 1 TFL • 1 sack • 1 INT",
@@ -999,107 +1728,265 @@
       ]
     },
     {
-      "name": "Ricky Fletcher",
+      "id": "CAL26-061",
+      "name": "Sanford",
       "pos": "DB",
-      "cls": "—",
+      "cls": "SR",
+      "num": "—",
+      "ovr": 76,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "FS",
+      "stars": "",
+      "key": "93 ACC • 92 SPD • 88 AGI • 86 COD • 74 PRC",
+      "role": "FS2",
+      "bio": "FS from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-062",
+      "name": "Dunn",
+      "pos": "DB",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 75,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "FS",
+      "stars": "",
+      "key": "89 ACC • 87 SPD • 85 AGI • 84 COD • 77 PRC • 75 AWR",
+      "role": "FS3",
+      "bio": "FS from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-063",
+      "name": "Manutai",
+      "pos": "DB",
+      "cls": "SO",
       "num": "—",
       "ovr": 0,
       "height": "—",
       "weight": "—",
       "hometown": "—",
-      "archetype": "Ballhawk DB",
-      "stars": "W0 INT",
-      "key": "12 tkl • 1 INT",
-      "role": "CB/S • Secondary",
-      "bio": "Recorded Cal's first interception of the 2026 season at Virginia.",
-      "seasonTotals": "W0–W1: 12 tkl • 1 INT",
+      "archetype": "FS (Alt 78; base unverified)",
+      "stars": "",
+      "key": "91 ACC • 88 AGI • 87 SPD • 86 COD • 79 PRC • 76 AWR",
+      "role": "FS4",
+      "bio": "FS (Alt 78; base unverified) from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
       "advanced": "—",
-      "gameLog": [
-        {
-          "wk": "W0",
-          "opp": "@ Virginia",
-          "line": "7 tkl, 1 INT (5 yds)"
-        },
-        {
-          "wk": "W1",
-          "opp": "@ UCLA",
-          "line": "5 tkl (1 solo, 4 ast)"
-        }
-      ]
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-064",
+      "name": "Isaiah Crosby",
+      "pos": "DB",
+      "cls": "JR(RS)",
+      "num": "—",
+      "ovr": 81,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "SS (Depth 82)",
+      "stars": "W0–W1: 7 tkl",
+      "key": "93 ACC • 92 AGI • 90 SPD • 90 COD • 80 AWR • 78 PRC",
+      "role": "DEF",
+      "bio": "Secondary contributor through Week 1.",
+      "seasonTotals": "W0–W1: 7 tkl",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-065",
+      "name": "Sidney",
+      "pos": "DB",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 77,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "SS",
+      "stars": "",
+      "key": "91 ACC • 90 SPD • 88 AGI • 86 COD • 78 PRC • 75 AWR",
+      "role": "SS2",
+      "bio": "SS from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-066",
+      "name": "Hurst Jr.",
+      "pos": "DB",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 73,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "SS",
+      "stars": "",
+      "key": "90 ACC • 88 SPD • 86 AGI • 86 COD • 74 PRC • 70 AWR",
+      "role": "SS3",
+      "bio": "SS from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-067",
+      "name": "Towns McGough",
+      "pos": "K",
+      "cls": "SO(RS)",
+      "num": "33",
+      "ovr": 78,
+      "height": "6'0\"",
+      "weight": "200 lbs",
+      "hometown": "Auburn, AL",
+      "archetype": "Power Kicker",
+      "stars": "Special Teams",
+      "key": "93 KPW • 88 KAC • 72 SPD • 72 ACC • 59 AWR",
+      "role": "K1",
+      "bio": "Starting kicker through Week 1.",
+      "seasonTotals": "W0–W1: 5/5 XP, 0/1 FG",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-068",
+      "name": "C. Meyer",
+      "pos": "K",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 74,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Kicker",
+      "stars": "",
+      "key": "87 KPW • 82 KAC • 70 ACC • 69 SPD • 60 AWR",
+      "role": "K2",
+      "bio": "Kicker from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-069",
+      "name": "Angus Davies",
+      "pos": "P",
+      "cls": "SR",
+      "num": "29",
+      "ovr": 80,
+      "height": "6'1\"",
+      "weight": "210 lbs",
+      "hometown": "Torquay",
+      "archetype": "Power Punter",
+      "stars": "Special Teams",
+      "key": "92 KPW • 88 KAC • 66 AWR • 66 ACC • 59 SPD",
+      "role": "P1",
+      "bio": "Starting punter through Week 1.",
+      "seasonTotals": "W0–W1: 8 punts, 325 yds (40.6 avg)",
+      "advanced": "—",
+      "gameLog": []
     }
   ],
   "recruitingBoard": [
     {
-      "name": "Titus Davis",
-      "pos": "RT",
-      "stars": "3★",
-      "status": "COMMITTED",
-      "calRank": "1st (Verbal) • San Diego, CA",
-      "notes": "First confirmed 2027 verbal commitment of the Adrian Mercer era."
-    },
-    {
       "name": "Manu Raines",
-      "pos": "OT",
+      "pos": "RT",
       "stars": "5★",
       "status": "TOP 5",
-      "calRank": "Top 5 • #22 Nat / #2 State",
-      "notes": "Cal, Nebraska, Texas, Oregon, BYU. Jumped from earlier #8 ranking after Davis committed & W2 win."
-    },
-    {
-      "name": "Darryl Addai",
-      "pos": "LG",
-      "stars": "3★",
-      "status": "TOP 5",
-      "calRank": "#1 Cal",
-      "notes": "Priority trench target alongside Titus Davis. Berkeley visit planned."
-    },
-    {
-      "name": "Ty Jocelyn",
-      "pos": "C",
-      "stars": "3★",
-      "status": "TARGET",
-      "calRank": "OL Target",
-      "notes": "Recovered offensive line target; further details pending."
+      "calRank": "#1 Cal (Leads NEB, TEX, ORE, BYU)",
+      "notes": "6'4\" 312 • Flagstaff, AZ • Nat #22 / State #2."
     },
     {
       "name": "Brett Bosch",
       "pos": "TE",
       "stars": "4★",
       "status": "OPEN",
-      "calRank": "#2 (LSU leads)",
-      "notes": "6'6\" 207, Reseda, CA. Nat #67/#87. Vertical threat."
+      "calRank": "#2 (LSU leads & offered)",
+      "notes": "6'6\" 207 • Reseda, CA • Nat #67 • Vertical threat."
     },
     {
-      "name": "Jeff Sauerbrun",
-      "pos": "TE",
+      "name": "Titus Davis",
+      "pos": "RT",
       "stars": "3★",
-      "status": "VISIT W4",
-      "calRank": "#1 (UCLA #2)",
-      "notes": "6'3\" 216, Studio City, CA. Official visit scheduled for Week 4 bye."
+      "status": "COMMITTED",
+      "calRank": "1st (Verbal) • Nat #641",
+      "notes": "San Diego, CA • Strength archetype. Committed after FCS West visit (1st of Mercer era)."
+    },
+    {
+      "name": "Darryl Addai",
+      "pos": "LG",
+      "stars": "3★",
+      "status": "TOP 5",
+      "calRank": "#1 Cal (UW closing)",
+      "notes": "Clackamas, OR • Nat #766 • Well-rounded archetype. Interest rose post-visit."
+    },
+    {
+      "name": "Jay Hammer",
+      "pos": "ATH/WR",
+      "stars": "3★",
+      "status": "VISIT W5",
+      "calRank": "#1 Cal (Stanford offer)",
+      "notes": "La Mesa, CA • Nat #829 • Contested receiver. W5 WSU visit."
     },
     {
       "name": "Deontay Turay",
-      "pos": "—",
-      "stars": "—",
+      "pos": "QB",
+      "stars": "3★",
       "status": "TOP 5",
-      "calRank": "#1 Cal (W3 Snapshot)",
-      "notes": "Dated Week 3 recruiting snapshot; position/rating pending verification."
+      "calRank": "#1 Cal (Sole offer)",
+      "notes": "San Francisco, CA • Nat #981 • Pocket passer."
     },
     {
       "name": "Isaac Simonson",
-      "pos": "—",
-      "stars": "—",
+      "pos": "HB",
+      "stars": "3★",
       "status": "OPEN",
-      "calRank": "#1 Cal (Only Offer)",
-      "notes": "Dated Week 3 recruiting snapshot; reported only offer."
+      "calRank": "#1 Cal (Sole offer)",
+      "notes": "San Mateo, CA • Nat #990 • Contact seeker."
     },
     {
       "name": "Gil Marshall",
-      "pos": "ATH",
+      "pos": "ATH/WR",
       "stars": "3★",
       "status": "VISIT W4",
       "calRank": "#1 Cal • Top 5",
-      "notes": "Scheduled Week 4 bye official visit."
+      "notes": "Culver City, CA • Nat #995 • Contested receiver. W4 Berkeley visit."
+    },
+    {
+      "name": "Jamar Tandy",
+      "pos": "WR",
+      "stars": "3★",
+      "status": "TARGET",
+      "calRank": "Pipeline Target • Nat #1,031",
+      "notes": "San Francisco, CA • Physical receiver."
+    },
+    {
+      "name": "Rico Salas",
+      "pos": "WR",
+      "stars": "3★",
+      "status": "TARGET",
+      "calRank": "Pipeline Target • Nat #1,034",
+      "notes": "Lancaster, CA • Route artist."
+    },
+    {
+      "name": "Leon Darden",
+      "pos": "TE",
+      "stars": "3★",
+      "status": "OPEN",
+      "calRank": "#1 Cal (Sole offer)",
+      "notes": "Nat #1,167 • Tight end target."
     },
     {
       "name": "Sam Tafoya",
@@ -1107,7 +1994,23 @@
       "stars": "3★",
       "status": "VISIT W4",
       "calRank": "#2 (Stanford #1)",
-      "notes": "Scheduled Week 4 bye official visit."
+      "notes": "Gardena, CA • Nat #1,207 • Rock strength. W4 Berkeley visit."
+    },
+    {
+      "name": "Ty Jocelyn",
+      "pos": "C",
+      "stars": "3★",
+      "status": "OPEN",
+      "calRank": "#1 Cal (Sole offer)",
+      "notes": "Mesquite, TX • Nat #1,273 • Pass protector."
+    },
+    {
+      "name": "Jeff Sauerbrun",
+      "pos": "TE",
+      "stars": "3★",
+      "status": "VISIT W4",
+      "calRank": "#1 Cal (UCLA #2, BSU #3)",
+      "notes": "6'3\" 216 • Studio City, CA • Nat #1,274 • Vertical threat. W4 Berkeley visit."
     }
   ],
   "records": [
@@ -1133,6 +2036,27 @@
       "current": "JKS High: 377"
     },
     {
+      "scope": "Career",
+      "metric": "Pass Yards",
+      "holder": "Jared Goff",
+      "value": "12,200",
+      "current": "JKS prov.: 4,404 (36.1%)"
+    },
+    {
+      "scope": "Career",
+      "metric": "NCAA Pass Eff.",
+      "holder": "Aaron Rodgers",
+      "value": "150.3",
+      "current": "JKS 2026: 140.4"
+    },
+    {
+      "scope": "Season",
+      "metric": "Pass Eff.",
+      "holder": "Dave Barr",
+      "value": "164.5",
+      "current": "JKS 2026: 140.4"
+    },
+    {
       "scope": "Season",
       "metric": "Rec Yards",
       "holder": "Geoff McArthur",
@@ -1147,18 +2071,53 @@
       "current": "Strong: 26 (24.1%)"
     },
     {
+      "scope": "Career",
+      "metric": "Receptions",
+      "holder": "Keenan Allen",
+      "value": "205",
+      "current": "—"
+    },
+    {
+      "scope": "Season",
+      "metric": "Rush Yards",
+      "holder": "J.J. Arrington",
+      "value": "2,018",
+      "current": "Mohammed: 223 (11.1%)"
+    },
+    {
       "scope": "Season",
       "metric": "Rush TDs",
       "holder": "Arrington/Forsett/Best",
       "value": "15",
-      "current": "Mohammed: 3+ (W0–W1)"
+      "current": "Mohammed: 3 (20.0%)"
     },
     {
-      "scope": "Career",
-      "metric": "NCAA Pass Eff.",
-      "holder": "Aaron Rodgers",
-      "value": "150.3",
-      "current": "JKS 2026: 140.4"
+      "scope": "Game",
+      "metric": "Rush Yards",
+      "holder": "Jahvid Best",
+      "value": "311",
+      "current": "Mohammed High: 104"
+    },
+    {
+      "scope": "Season",
+      "metric": "Tackles",
+      "holder": "Evan Weaver",
+      "value": "182",
+      "current": "Mothudi/Wayne: 14 (W0–W1)"
+    },
+    {
+      "scope": "Season",
+      "metric": "Sacks",
+      "holder": "Ryan Riddle",
+      "value": "14.5",
+      "current": "—"
+    },
+    {
+      "scope": "Season",
+      "metric": "Interceptions",
+      "holder": "Deltha O'Neal",
+      "value": "9",
+      "current": "Fletcher/Lopa: 1"
     }
   ],
   "storylineTracker": [
@@ -1209,6 +2168,14 @@
       "origin": "Week 1 Recruiting Dossier",
       "receipt": "Titus Davis (3★ RT, San Diego) & Darryl Addai (3★ LG) ranked Cal #1; 5★ OT Manu Raines (#22 Nat / #2 State) sat at #8.",
       "current": "Davis committed (first 2027 verbal). Raines trimmed to Top 5 (Cal, Nebraska, Texas, Oregon, BYU)."
+    },
+    {
+      "id": "CAL26-ITH-01",
+      "title": "Inside the Headset Ep. 01 — Verbatim Archive",
+      "status": "Locked",
+      "origin": "Preseason Podcast (Elena Park & Marcus Bell)",
+      "receipt": "Mercer (verbatim): 'I think just the raw talent his arm is live , he can put great touch on the intermediate levels given his age, the next step again is between the ears fixing some of the mental lapses being able to progress through reads and read the game better, I think growing as a leader for him as well I’m excited to see his growth this year'",
+      "current": "All 6 verbatim answers archived from Drive (QB development, freedom vs structure, offensive balance, McMorris redshirt consultation, Ian Strong NFL route tree & run blocking, and first headset moment)."
     }
   ],
   "accounts": {
@@ -2004,5 +2971,102 @@
         }
       ]
     }
-  ]
+  ],
+  "opponentScouting": {
+    "week": 3,
+    "team": "Arizona Wildcats",
+    "record": "1–2 (1–1 Pac-12)",
+    "standing": "5th in Pac-12 (Cal is 12th)",
+    "ratings": {
+      "OVR": 82,
+      "OFF": 84,
+      "DEF": 81
+    },
+    "offense": [
+      "Noah Fifita (QB): 65/116, 766 pass yds, 4 TD, 5 INT",
+      "Reescano (RB): 36 car, 176 yds, 3 TD • Q. Craig (RB): 25 car, 72 yds",
+      "Tre Spivey (WR): 20 rec, 246 yds, 2 TD • I. Mizell: 11/195/1 • G. Richardson: 15/156/1"
+    ],
+    "defense": [
+      "Taye Brown: 18 tkl • E. Roussaw Jr.: 17 tkl • C. Kennedy: 17 tkl",
+      "D. Bootle: 15 tkl • M. Hartzog: 14 tkl • C. Chapa: 12 tkl • J. Cole: 12 tkl"
+    ]
+  },
+  "nationalContext": {
+    "asOf": "Week 3 Pregame (2026)",
+    "rankings": [
+      {
+        "rank": 1,
+        "team": "Ohio State",
+        "note": "National leader"
+      },
+      {
+        "rank": 2,
+        "team": "Notre Dame",
+        "note": "Championship contender"
+      },
+      {
+        "rank": 5,
+        "team": "BYU",
+        "note": "3–0, emerging Pac-12 contender"
+      },
+      {
+        "rank": 20,
+        "team": "Virginia",
+        "note": "Cal's Week 0 opponent is now ranked"
+      }
+    ],
+    "storylines": [
+      "Oregon is 0–3 — major early-season disappointment and national storyline."
+    ],
+    "heismanWatch": [
+      {
+        "rank": 1,
+        "player": "Bear Bachmeier",
+        "school": "BYU"
+      },
+      {
+        "rank": 2,
+        "player": "John Mateer",
+        "school": "Oklahoma"
+      },
+      {
+        "rank": 3,
+        "player": "DeSean Bishop",
+        "school": "Tennessee"
+      },
+      {
+        "rank": 4,
+        "player": "Kevin Jennings",
+        "school": "SMU"
+      }
+    ],
+    "preseasonPoll": [
+      "1. Ohio State",
+      "2. Oregon",
+      "3. Notre Dame",
+      "4. Georgia",
+      "5. Indiana",
+      "6. Miami",
+      "7. Texas",
+      "8. Texas A&M",
+      "9. Ole Miss",
+      "10. Oklahoma",
+      "11. LSU",
+      "12. BYU",
+      "13. Alabama",
+      "14. Michigan",
+      "15. USC",
+      "16. Texas Tech",
+      "17. Penn State",
+      "18. Iowa",
+      "19. Utah",
+      "20. Tennessee",
+      "21. Houston",
+      "22. SMU",
+      "23. Washington",
+      "24. Louisville",
+      "25. Florida"
+    ]
+  }
 }
