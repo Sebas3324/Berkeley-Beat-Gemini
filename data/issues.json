@@ -15,7 +15,7 @@
       "badge": "blue",
       "group": "Cal",
       "outlet": "California OC",
-      "pfp": "public/images/ASSET-MERCER-REF-001_Adrian_Mercer_Likeness.png",
+      "pfp": "public/images/ASSET-MERCER-REF-001_Adrian_Mercer_Likeness.jpeg",
       "lore": "Sacramento-born offensive coordinator. Former Sac State QB, 49ers QC, SJSU passing game. Installing the Multiple Pro-Spread V2.0 at Cal."
     },
     "@CalFootball": {
@@ -109,7 +109,7 @@
       "color": "#1E3A8A",
       "verified": false,
       "group": "Cal",
-      "pfp": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%231c1917'/><ellipse cx='50' cy='52' rx='34' ry='22' transform='rotate(-25 50 52)' fill='%2378350f' stroke='%23d6d3d1' stroke-width='2'/><path d='M38 45 L62 59 M44 43 L41 49 M50 47 L47 53 M56 51 L53 57' stroke='%23f5f5f4' stroke-width='2.5' stroke-linecap='round'/><text x='50' y='88' font-family='Georgia,serif' font-size='11' fill='%23a8a29e' text-anchor='middle' font-weight='bold'>EST. 2004</text></svg>",
+      "pfp": "https://randomuser.me/api/portraits/men/44.jpg",
       "lore": "44-year-old 2000s alumnus with a vintage leather football PFP. Refuses to celebrate anything until Cal beats a ranked FBS front."
     },
     "@OskiAfterDark": {
@@ -120,7 +120,7 @@
       "textColor": "#FDB515",
       "verified": false,
       "group": "Cal",
-      "pfp": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23003262'/><rect x='14' y='14' width='72' height='72' rx='12' fill='%23002347' stroke='%23FDB515' stroke-width='3'/><text x='50' y='30' font-family='Arial,sans-serif' font-size='10' fill='%23FDB515' text-anchor='middle' font-weight='900' letter-spacing='1'>JKS</text><text x='50' y='72' font-family='Georgia,serif' font-size='44' fill='%23FDB515' text-anchor='middle' font-weight='900'>3</text></svg>",
+      "pfp": "https://randomuser.me/api/portraits/men/11.jpg",
       "lore": "20-year-old student section burner rocking a #3 Sagapolutele jersey avatar. Memes, late-night sarcasm, and reckless optimism."
     },
     "@StrawberryCynic": {
@@ -140,7 +140,7 @@
       "color": "#14532D",
       "verified": false,
       "group": "Cal",
-      "pfp": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23064e3b'/><path d='M0 68 Q35 42 70 60 T100 55 L100 100 L0 100 Z' fill='%2315803d'/><circle cx='76' cy='26' r='11' fill='%23FDB515'/><text x='50' y='88' font-family='Georgia,serif' font-size='12' fill='%23fef08a' text-anchor='middle' font-weight='bold'>TIGHTWAD</text></svg>",
+      "pfp": "https://randomuser.me/api/portraits/men/58.jpg",
       "lore": "58-year-old veteran watching from the hill above Memorial Stadium. Wants more downhill run game and hates late kickoffs."
     },
     "@BlueAndGold88": {
@@ -161,7 +161,7 @@
       "color": "#0369A1",
       "verified": false,
       "group": "Cal",
-      "pfp": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23FDB515'/><rect x='12' y='12' width='76' height='76' rx='14' fill='%23003262'/><text x='50' y='30' font-family='Arial,sans-serif' font-size='9' fill='%23FFFFFF' text-anchor='middle' font-weight='800' letter-spacing='1'>MOHAMMED</text><text x='50' y='71' font-family='Georgia,serif' font-size='38' fill='%23FDB515' text-anchor='middle' font-weight='900'>24</text></svg>",
+      "pfp": "https://randomuser.me/api/portraits/men/22.jpg",
       "lore": "22-year-old senior and recruiting junkie rocking an Adam Mohammed #24 avatar. Argues with rival fans in every reply thread."
     },
     "@ShattuckSpirits": {
@@ -216,7 +216,7 @@
       "color": "#1E1B4B",
       "verified": false,
       "group": "Pac-12",
-      "pfp": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230f172a'/><line x1='10' y1='65' x2='90' y2='65' stroke='%2338bdf8' stroke-width='2' stroke-dasharray='4 3'/><circle cx='50' cy='73' r='5' fill='%23facc15'/><text x='32' y='76' font-family='monospace' font-size='11' fill='%23e2e8f0' font-weight='bold'>X</text><text x='65' y='76' font-family='monospace' font-size='11' fill='%23e2e8f0' font-weight='bold'>Z</text><path d='M34 62 Q42 35 62 32' fill='none' stroke='%23f43f5e' stroke-width='2.5'/><path d='M66 62 L66 28' fill='none' stroke='%2334d399' stroke-width='2.5'/><text x='50' y='18' font-family='monospace' font-size='10' fill='%2394a3b8' text-anchor='middle'>ALL-22</text></svg>",
+      "pfp": "https://randomuser.me/api/portraits/men/29.jpg",
       "lore": "29-year-old All-22 playbook sicko covering Fifita at Arizona, Utah's front seven, and Mercer's TE sets."
     },
     "@FarmFaithful": {
@@ -226,7 +226,7 @@
       "color": "#8C1515",
       "verified": false,
       "group": "Rivals",
-      "pfp": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%238C1515'/><polygon points='50,16 66,48 56,48 70,74 30,74 44,48 34,48' fill='%23166534' stroke='%23ffffff' stroke-width='2'/><rect x='46' y='74' width='8' height='14' fill='%23fef3c7'/></svg>",
+      "pfp": "https://randomuser.me/api/portraits/men/35.jpg",
       "lore": "Stanford rival with a Cardinal Tree avatar. Snobby academic jokes and constant Big Game Axe reminders."
     },
     "@WestwoodHoopsAndFB": {
@@ -248,7 +248,7 @@
       "textColor": "#FFC72C",
       "verified": false,
       "group": "Rivals",
-      "pfp": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23990000'/><circle cx='50' cy='50' r='36' fill='none' stroke='%23FFC72C' stroke-width='4'/><text x='50' y='59' font-family='Georgia,serif' font-size='28' fill='%23FFC72C' text-anchor='middle' font-weight='900'>USC</text></svg>",
+      "pfp": "https://randomuser.me/api/portraits/men/36.jpg",
       "lore": "USC blue-blood energy dismissing Cal until Week 10 at the Coliseum."
     },
     "@ZonaZooRed": {
@@ -258,7 +258,7 @@
       "color": "#CC0033",
       "verified": false,
       "group": "Rivals",
-      "pfp": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23003366'/><text x='50' y='28' font-family='Arial,sans-serif' font-size='10' fill='%23CC0033' text-anchor='middle' font-weight='900'>FIFITA</text><text x='50' y='72' font-family='Georgia,serif' font-size='42' fill='%23FFFFFF' text-anchor='middle' font-weight='900'>11</text></svg>",
+      "pfp": "https://randomuser.me/api/portraits/men/18.jpg",
       "lore": "Arizona student hyped for Week 3 in Berkeley and spamming Noah Fifita #11 highlights."
     },
     "@ProvoBlueNation": {
@@ -279,7 +279,7 @@
       "textColor": "#FEE123",
       "verified": false,
       "group": "Rivals",
-      "pfp": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23154733'/><circle cx='50' cy='50' r='34' fill='%23FEE123'/><text x='50' y='58' font-family='Arial,sans-serif' font-size='24' fill='%23154733' text-anchor='middle' font-weight='900'>0-3</text></svg>",
+      "pfp": "https://randomuser.me/api/portraits/men/25.jpg",
       "lore": "Oregon fan in full 0–3 meltdown mode taking stray shots at everyone."
     },
     "@UteDefenseFirst": {
@@ -300,7 +300,7 @@
       "verified": true,
       "badge": "blue",
       "group": "National",
-      "pfp": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23090d16'/><rect x='20' y='54' width='12' height='26' fill='%2338bdf8'/><rect x='38' y='38' width='12' height='42' fill='%23818cf8'/><rect x='56' y='24' width='12' height='56' fill='%2334d399'/><rect x='74' y='44' width='12' height='36' fill='%23fbbf24'/></svg>",
+      "pfp": "https://picsum.photos/id/1/200/200",
       "lore": "Cold analytics account dropping EPA/play and YPA percentiles."
     },
     "@SEC_Skeptic": {
@@ -337,10 +337,26 @@
         "position": "QB",
         "number": "3",
         "stats": [
-          { "label": "CMP / ATT", "value": "23 / 34", "note": "67.6% completion" },
-          { "label": "PASS YDS", "value": "377", "note": "11.1 yards / attempt" },
-          { "label": "TD / INT", "value": "5 / 0", "note": "Zero turnovers" },
-          { "label": "PASSER RTG", "value": "209.3", "note": "Collegiate rating" }
+          {
+            "label": "CMP / ATT",
+            "value": "23 / 34",
+            "note": "67.6% completion"
+          },
+          {
+            "label": "PASS YDS",
+            "value": "377",
+            "note": "11.1 yards / attempt"
+          },
+          {
+            "label": "TD / INT",
+            "value": "5 / 0",
+            "note": "Zero turnovers"
+          },
+          {
+            "label": "PASSER RTG",
+            "value": "209.3",
+            "note": "Collegiate rating"
+          }
         ]
       },
       "pullQuote": "Make the complex simple for our players and the simple complex for our opponents.",
@@ -351,10 +367,26 @@
         "Next comes Arizona in Week 3 as Pac-12 play ramps up in Berkeley."
       ],
       "trending": [
-        { "cat": "Sports · Trending", "topic": "#GoBears", "vol": "14.2K posts" },
-        { "cat": "Pac-12 · Trending", "topic": "Oregon 0-3", "vol": "28.9K posts" },
-        { "cat": "College Football", "topic": "Sagapolutele", "vol": "6,410 posts" },
-        { "cat": "Recruiting", "topic": "Manu Raines", "vol": "3,180 posts" }
+        {
+          "cat": "Sports · Trending",
+          "topic": "#GoBears",
+          "vol": "14.2K posts"
+        },
+        {
+          "cat": "Pac-12 · Trending",
+          "topic": "Oregon 0-3",
+          "vol": "28.9K posts"
+        },
+        {
+          "cat": "College Football",
+          "topic": "Sagapolutele",
+          "vol": "6,410 posts"
+        },
+        {
+          "cat": "Recruiting",
+          "topic": "Manu Raines",
+          "vol": "3,180 posts"
+        }
       ],
       "socialPosts": [
         {
@@ -372,10 +404,26 @@
             "sub": "J. Sagapolutele: 23/34, 377 YDS, 5 TD, 0 INT"
           },
           "replies": [
-            { "handle": "@OskiAfterDark", "time": "2h", "text": "Somebody check if @CoachMercer_Cal left the playbook on rookie mode. 58 points and zero picks!!" },
-            { "handle": "@BerkeleyBlues", "time": "1h", "text": "Clean game. Now show me that exact same pocket poise next week against Arizona." },
-            { "handle": "@WestwoodHoopsAndFB", "time": "1h", "text": "Cool win against an FCS school. Still 14-20 last week though ✌️" },
-            { "handle": "@BancroftBear", "time": "45m", "text": "Rent free in Westwood. Worry about holding onto a lead in Week 3." }
+            {
+              "handle": "@OskiAfterDark",
+              "time": "2h",
+              "text": "Somebody check if @CoachMercer_Cal left the playbook on rookie mode. 58 points and zero picks!!"
+            },
+            {
+              "handle": "@BerkeleyBlues",
+              "time": "1h",
+              "text": "Clean game. Now show me that exact same pocket poise next week against Arizona."
+            },
+            {
+              "handle": "@WestwoodHoopsAndFB",
+              "time": "1h",
+              "text": "Cool win against an FCS school. Still 14-20 last week though ✌️"
+            },
+            {
+              "handle": "@BancroftBear",
+              "time": "45m",
+              "text": "Rent free in Westwood. Worry about holding onto a lead in Week 3."
+            }
           ]
         },
         {
@@ -390,13 +438,27 @@
           "poll": {
             "votes": "12,418 votes · Final results",
             "options": [
-              { "label": "Yes — panic button hit", "pct": 74 },
-              { "label": "No — they'll rebound", "pct": 26 }
+              {
+                "label": "Yes — panic button hit",
+                "pct": 74
+              },
+              {
+                "label": "No — they'll rebound",
+                "pct": 26
+              }
             ]
           },
           "replies": [
-            { "handle": "@DuckTrackPanic", "time": "2h", "text": "I don't even want to talk about football anymore. Delete the whole sport." },
-            { "handle": "@ProvoBlueNation", "time": "2h", "text": "Just glad we're handling business in the new Pac-12. See Cal in Week 8." }
+            {
+              "handle": "@DuckTrackPanic",
+              "time": "2h",
+              "text": "I don't even want to talk about football anymore. Delete the whole sport."
+            },
+            {
+              "handle": "@ProvoBlueNation",
+              "time": "2h",
+              "text": "Just glad we're handling business in the new Pac-12. See Cal in Week 8."
+            }
           ]
         },
         {
@@ -413,8 +475,16 @@
             "text": "Cal's 11.1 YPA in Week 2 ranks top 5 nationally. Multiple Pro-Spread efficiency jumped sharply after Week 1."
           },
           "replies": [
-            { "handle": "@SEC_Skeptic", "time": "3h", "text": "Try throwing those condensed routes against a real SEC front in November lol." },
-            { "handle": "@StrawberryCynic", "time": "2h", "text": "Hate agreeing with an SEC troll, but let's see the rushing YPC excluding one 78-yard breakout." }
+            {
+              "handle": "@SEC_Skeptic",
+              "time": "3h",
+              "text": "Try throwing those condensed routes against a real SEC front in November lol."
+            },
+            {
+              "handle": "@StrawberryCynic",
+              "time": "2h",
+              "text": "Hate agreeing with an SEC troll, but let's see the rushing YPC excluding one 78-yard breakout."
+            }
           ]
         },
         {
@@ -427,8 +497,16 @@
           "reposts": 33,
           "views": "6.2K",
           "replies": [
-            { "handle": "@TightwadHill1897", "time": "4h", "text": "Tell your boy to hold onto the ball first. 5 picks already? Good luck." },
-            { "handle": "@FarmFaithful", "time": "3h", "text": "Just here to remind everyone the Axe still lives on the Farm." }
+            {
+              "handle": "@TightwadHill1897",
+              "time": "4h",
+              "text": "Tell your boy to hold onto the ball first. 5 picks already? Good luck."
+            },
+            {
+              "handle": "@FarmFaithful",
+              "time": "3h",
+              "text": "Just here to remind everyone the Axe still lives on the Farm."
+            }
           ]
         }
       ]
