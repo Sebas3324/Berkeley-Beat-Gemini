@@ -4,6 +4,53 @@
     "season": 2026,
     "coach": "Adrian Mercer (OC)"
   },
+  "teamProfile": {
+    "school": "California Golden Bears",
+    "conference": "Pac-12",
+    "record": "1–2 (0–1 Pac-12)",
+    "rank": "Unranked",
+    "prestige": "3-Star",
+    "ratings": {
+      "OVR": 84,
+      "OFF": 84,
+      "DEF": 84
+    },
+    "headCoach": "Adrian Mercer (OC, 34)",
+    "scheme": "Multiple Pro-Spread V2.0",
+    "stadium": "California Memorial Stadium • Berkeley, CA",
+    "seasonStats": [
+      {
+        "label": "Points / Game",
+        "value": "31.0",
+        "note": "93 PF • 70 PA (23.3/G)"
+      },
+      {
+        "label": "Total Offense",
+        "value": "440.0",
+        "note": "1,320 yds in 3 games"
+      },
+      {
+        "label": "Passing YPG",
+        "value": "316.7",
+        "note": "950 yds • 7 TD / 4 INT"
+      },
+      {
+        "label": "Rushing YPG",
+        "value": "123.3",
+        "note": "370 yds • 3.7 YPC (1.61 FBS)"
+      },
+      {
+        "label": "Red-Zone TD%",
+        "value": "61.7%",
+        "note": "W0 75% • W1 25% • W2 85%"
+      },
+      {
+        "label": "Turnovers (W0–W1)",
+        "value": "5–3",
+        "note": "-2 margin vs FBS (0 INT W2)"
+      }
+    ]
+  },
   "schedule": [
     {
       "week": 0,
@@ -125,29 +172,33 @@
       "cls": "SO",
       "num": "3",
       "ovr": 84,
-      "key": "92 THP • 91 MAC • 88 SAC",
-      "role": "QB1 • Pocket Passer",
-      "stats": "80/123, 950 YDS, 7 TD, 4 INT"
-    },
-    {
-      "name": "Jackson Brousseau",
-      "pos": "QB",
-      "cls": "JR(RS)",
-      "num": "11",
-      "ovr": 77,
-      "key": "88 THP • 88 MAC",
-      "role": "QB2 • Backup",
-      "stats": "—"
-    },
-    {
-      "name": "Caminong",
-      "pos": "QB",
-      "cls": "SO(RS)",
-      "num": "—",
-      "ovr": 66,
-      "key": "85 THP • 77 SAC",
-      "role": "QB3 • Depth",
-      "stats": "—"
+      "height": "6'3\"",
+      "weight": "225 lbs",
+      "hometown": "Ewa Beach, HI",
+      "archetype": "Left-Handed Pocket Passer",
+      "stars": "Returning Starter (2025: 3,454 YDS, 18 TD)",
+      "key": "92 THP • 91 MAC • 88 SAC • 87 DAC • 81 AWR",
+      "role": "QB1 • Mercer Lineage Watch",
+      "bio": "Sophomore lefty with live arm talent and touch on intermediate throws. First quarterback monitored in Adrian Mercer's Multiple Pro-Spread V2.0.",
+      "seasonTotals": "80/123 (65.0%) • 950 YDS • 7 TD • 4 INT",
+      "advanced": "YPA: 7.72 (FBS: 6.44, FCS: 11.1) • Comp% trend: 58.5% → 68.8% → 67.6%",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "24/41, 297 yds, 0 TD, 2 INT • 3 sacks (109.6 rtg)"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "33/48, 276 yds, 2 TD, 2 INT • long 50 (122.4 rtg)"
+        },
+        {
+          "wk": "W2",
+          "opp": "vs FCS West",
+          "line": "23/34, 377 yds, 5 TD, 0 INT • 11.1 YPA (209.3 rtg)"
+        }
+      ]
     },
     {
       "name": "Adam Mohammed",
@@ -155,29 +206,33 @@
       "cls": "JR",
       "num": "24",
       "ovr": 83,
-      "key": "89 SPD • 93 ACC • 86 CAR",
-      "role": "RB1 • W0 Pac-12 POTW (Foot Pain)",
-      "stats": "W0–W1: 46 car/119 yds/3 TD, 13 rec/93 yds/1 TD"
-    },
-    {
-      "name": "Ashten Emory",
-      "pos": "HB",
-      "cls": "SO(RS)",
-      "num": "20",
-      "ovr": 75,
-      "key": "88 SPD • 90 ACC • 76 BTK",
-      "role": "RB2 • Change of Pace",
-      "stats": "W0–W1: 4 car/11 yds, 2 rec/0 yds"
-    },
-    {
-      "name": "Carter Vargas",
-      "pos": "HB",
-      "cls": "SO(RS)",
-      "num": "—",
-      "ovr": 74,
-      "key": "86 SPD • 88 ACC • 79 CAR",
-      "role": "RB3 • 78-yd TD vs FCS West",
-      "stats": "W1: 2 car/-4 yds • W2: 78-yd run"
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Workhorse RB",
+      "stars": "W0 Pac-12 Offensive POTW",
+      "key": "89 SPD • 93 ACC • 86 CAR • 86 AGI",
+      "role": "RB1 • Managing Foot Pain (W3)",
+      "bio": "Physical junior back who earned Week 0 Pac-12 Offensive Player of the Week honors at Virginia with 130 scrimmage yards and three rushing scores.",
+      "seasonTotals": "W0–W1: 46 car, 119 yds, 3 TD • 13 rec, 93 yds, 1 TD",
+      "advanced": "W0–W1: 59 touches, 212 scrimmage yds, 4 TD • 10 broken tackles",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "19 car / 62 yds / 3 TD • 8 rec / 68 yds (130 scrim)"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "27 car / 57 yds / 0 TD • 5 rec / 25 yds / 1 TD"
+        },
+        {
+          "wk": "W2",
+          "opp": "vs FCS West",
+          "line": "Limited/stats not itemized (foot pain noted)"
+        }
+      ]
     },
     {
       "name": "Ian Strong",
@@ -185,9 +240,33 @@
       "cls": "SR",
       "num": "9",
       "ovr": 89,
-      "key": "95 CIT • 94 RLS • 93 JMP",
-      "role": "WR1 (X) • Contested Specialist",
-      "stats": "26 rec, 405 yds, 2 TD (42.6% share)"
+      "height": "6'3\"",
+      "weight": "210 lbs",
+      "hometown": "Coram, NY",
+      "archetype": "Contested Specialist (X)",
+      "stars": "Senior WR1 • NFL Upside Watch",
+      "key": "95 CIT • 94 RLS • 93 JMP • 92 AWR • 90 SPC",
+      "role": "WR1 • Primary Target",
+      "bio": "Physical boundary receiver commanding the highest target share in Mercer's offense. Exploded for 176 yards at UCLA and 186 against FCS West.",
+      "seasonTotals": "26 rec • 405 yds • 2 TD (15.6 avg)",
+      "advanced": "42.6% of Cal's total passing yards • 63.8% share at UCLA • 0 drops W0–W1",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "4 rec / 43 yds / 0 TD (long 17)"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "13 rec / 176 yds / 1 TD (long 50, 63 RAC)"
+        },
+        {
+          "wk": "W2",
+          "opp": "vs FCS West",
+          "line": "9 rec / 186 yds / 1 TD"
+        }
+      ]
     },
     {
       "name": "Chase Hendricks",
@@ -195,49 +274,28 @@
       "cls": "SR",
       "num": "7",
       "ovr": 87,
-      "key": "91 SRR • 90 MRR • 92 SPC",
-      "role": "WR2 (Slot) • Speedster",
-      "stats": "W0–W1: 7 rec, 67 yds"
-    },
-    {
-      "name": "Cooper Perry",
-      "pos": "WR",
-      "cls": "SO",
-      "num": "10",
-      "ovr": 81,
-      "key": "91 SPD • 92 ACC • 82 SRR",
-      "role": "WR3/4 Battle • Route Runner",
-      "stats": "—"
-    },
-    {
-      "name": "Kyion Grayes",
-      "pos": "WR",
-      "cls": "JR(RS)",
-      "num": "6",
-      "ovr": 79,
-      "key": "92 SPD • 94 ACC • Elusive",
-      "role": "WR3 Provisional • PR/KR",
-      "stats": "W0–W1: 6 rec, 40 yds"
-    },
-    {
-      "name": "Jordan King",
-      "pos": "WR",
-      "cls": "SR(RS)",
-      "num": "4",
-      "ovr": 76,
-      "key": "87 SPD • 80 SRR",
-      "role": "WR Depth",
-      "stats": "—"
-    },
-    {
-      "name": "Mark Hamper",
-      "pos": "WR",
-      "cls": "JR(RS)",
-      "num": "15",
-      "ovr": 75,
-      "key": "87 SPD • 89 JMP",
-      "role": "WR5 • Red Zone / Blocking",
-      "stats": "—"
+      "height": "6'0\"",
+      "weight": "200 lbs",
+      "hometown": "—",
+      "archetype": "Speedster / Slot",
+      "stars": "Senior WR2",
+      "key": "91 SRR • 90 MRR • 92 SPC • 90 SPD",
+      "role": "WR2 • Smooth Route Runner",
+      "bio": "Complementary senior target operating underneath and across the middle to open intermediate windows.",
+      "seasonTotals": "W0–W1: 7 rec, 67 yds",
+      "advanced": "9.6 yds/rec in W0–W1 • 17 RAC",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "4 rec / 50 yds (long 26)"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "3 rec / 17 yds • 1 rush / -1 yd"
+        }
+      ]
     },
     {
       "name": "Mason Mini",
@@ -245,9 +303,28 @@
       "cls": "JR(RS)",
       "num": "85",
       "ovr": 83,
-      "key": "84 SPD • 85 CTH • 82 SRR",
-      "role": "TE1 • Vertical Threat",
-      "stats": "W0–W1: 5 rec, 79 yds"
+      "height": "6'4\"",
+      "weight": "240 lbs",
+      "hometown": "—",
+      "archetype": "Vertical Threat TE",
+      "stars": "TE1",
+      "key": "84 SPD • 85 CTH • 82 SRR • 65 RBK",
+      "role": "TE1 • Receiving Threat",
+      "bio": "Athletic seam-stretcher paired with Dorian Thomas in Mercer's frequent 12-personnel packages.",
+      "seasonTotals": "W0–W1: 5 rec, 79 yds",
+      "advanced": "15.8 yds/rec • 28.5 avg at Virginia",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "2 rec / 57 yds (long 29, 33 RAC)"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "3 rec / 22 yds • 1 pancake"
+        }
+      ]
     },
     {
       "name": "Dorian Thomas",
@@ -255,69 +332,75 @@
       "cls": "JR(RS)",
       "num": "0",
       "ovr": 77,
-      "key": "75 RBK • 70 PBK • 83 SPD",
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Physical Route Runner",
+      "stars": "TE2",
+      "key": "75 RBK • 70 PBK • 83 SPD • 77 CTH",
       "role": "TE2 • Blocking / 12-Pers",
-      "stats": "W0–W1: 7 rec, 75 yds"
+      "bio": "Better run-blocking profile than Mini with untapped athletic upside as a checkdown option.",
+      "seasonTotals": "W0–W1: 7 rec, 75 yds",
+      "advanced": "10.7 yds/rec across W0–W1",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "5 rec / 57 yds (long 17)"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "2 rec / 18 yds (long 10)"
+        }
+      ]
     },
     {
-      "name": "Taimane Purcell",
-      "pos": "TE",
-      "cls": "FR",
-      "num": "22",
-      "ovr": 77,
-      "key": "80 CTH • 81 SPD",
-      "role": "TE3 • Receiving Complement",
-      "stats": "—"
-    },
-    {
-      "name": "Frederick Williams III",
-      "pos": "LT",
-      "cls": "JR(RS)",
-      "num": "54",
-      "ovr": 77,
-      "key": "83 PBK • 86 PBP • 80 RBK",
-      "role": "LT1 • 6'5\" 325",
-      "stats": "W1: 1 pancake"
-    },
-    {
-      "name": "Tyson Ruffins",
-      "pos": "LG",
-      "cls": "JR(RS)",
-      "num": "56",
-      "ovr": 86,
-      "key": "89 PBK • 90 STR • 90 AWR",
-      "role": "LG1 • Pass-Pro Anchor",
-      "stats": "W0: 1 pancake"
-    },
-    {
-      "name": "Swinney",
-      "pos": "C",
-      "cls": "SR(RS)",
-      "num": "76",
-      "ovr": 79,
-      "key": "83 PBK • 88 PBF • 85 STR",
-      "role": "C1 • Veteran",
-      "stats": "W1: 1 sack allowed"
-    },
-    {
-      "name": "S. Vatikani",
-      "pos": "RG",
-      "cls": "SR(RS)",
-      "num": "71",
+      "name": "Cooper Perry",
+      "pos": "WR",
+      "cls": "SO",
+      "num": "10",
       "ovr": 81,
-      "key": "92 STR • 89 AWR • 82 PBK",
-      "role": "RG1 • Mauler",
-      "stats": "W0: 1 pancake • W1: 1 sack"
+      "height": "6'1\"",
+      "weight": "195 lbs",
+      "hometown": "—",
+      "archetype": "Elusive Route Runner",
+      "stars": "WR3/4 Battle",
+      "key": "91 SPD • 92 ACC • 82 SRR • 90 JMP",
+      "role": "WR3/4 • Splitting Reps",
+      "bio": "Polished route-runner competing with Kyion Grayes for the WR3 role behind Strong and Hendricks.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
     },
     {
-      "name": "Jacob Arop",
-      "pos": "RT",
-      "cls": "SO(RS)",
-      "num": "75",
-      "ovr": 76,
-      "key": "82 PBK • 85 STR • 6'6\" 320",
-      "role": "RT1 • Out W1 (Quad Strain)",
-      "stats": "—"
+      "name": "Kyion Grayes",
+      "pos": "WR",
+      "cls": "JR(RS)",
+      "num": "6",
+      "ovr": 79,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Elusive / Gadget",
+      "stars": "WR3 Provisional",
+      "key": "92 SPD • 94 ACC • 92 AGI",
+      "role": "WR3 • PR / KR",
+      "bio": "Burst and explosive return threat sharing WR3 snaps with Cooper Perry.",
+      "seasonTotals": "W0–W1: 6 rec, 40 yds",
+      "advanced": "W0: 1 KR/18 yds, 2 PR/17 yds",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "1 rec / 22 yds • 1 KR/18, 2 PR/17"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "5 rec / 18 yds • 1 tackle"
+        }
+      ]
     },
     {
       "name": "Daniel McMorris",
@@ -325,29 +408,208 @@
       "cls": "FR",
       "num": "55",
       "ovr": 74,
-      "key": "76 SPD • 82 ACC • 81 PBK",
+      "height": "6'6\"",
+      "weight": "260 lbs",
+      "hometown": "Norman, OK",
+      "archetype": "Athletic Swing Tackle",
+      "stars": "True Freshman",
+      "key": "76 SPD • 82 ACC • 81 PBK • 81 RBK",
       "role": "RT2 • Started W1 @ UCLA",
-      "stats": "W1: 1 pancake, 0 sacks"
+      "bio": "Long-armed true freshman who stepped into the lineup at Pasadena when Jacob Arop strained his quad.",
+      "seasonTotals": "W1: 1 pancake, 0 sacks allowed",
+      "advanced": "Redshirt status undecided",
+      "gameLog": [
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "1st start • 1 pancake, 0 sacks, 1 ast tkl"
+        }
+      ]
     },
     {
-      "name": "Derek Wilkins",
-      "pos": "DT",
+      "name": "Tyson Ruffins",
+      "pos": "LG",
+      "cls": "JR(RS)",
+      "num": "56",
+      "ovr": 86,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Pass-Pro Anchor",
+      "stars": "Team Leader",
+      "key": "89 PBK • 90 STR • 90 AWR • 91 TGH",
+      "role": "LG1 • Highest-Rated OL",
+      "bio": "Technical pass protector anchored on the interior line tasked with keeping Sagapolutele clean.",
+      "seasonTotals": "W0: 1 pancake, 0 sacks",
+      "advanced": "0 individually attributed sacks (W0–W1)",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "1 pancake, 0 sacks"
+        }
+      ]
+    },
+    {
+      "name": "Frederick Williams III",
+      "pos": "LT",
+      "cls": "JR(RS)",
+      "num": "54",
+      "ovr": 77,
+      "height": "6'5\"",
+      "weight": "325 lbs",
+      "hometown": "Los Angeles, CA",
+      "archetype": "Agile Tackle",
+      "stars": "LT1",
+      "key": "83 PBK • 86 PBP • 80 RBK",
+      "role": "LT1 • Steady Starter",
+      "bio": "Dependable Los Angeles native protecting the front side for left-handed QB JKS.",
+      "seasonTotals": "W1: 1 pancake",
+      "advanced": "—",
+      "gameLog": [
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "1 pancake, 0 sacks"
+        }
+      ]
+    },
+    {
+      "name": "S. Vatikani",
+      "pos": "RG",
       "cls": "SR(RS)",
-      "num": "—",
-      "ovr": 82,
-      "key": "88 STR • 80 AWR",
-      "role": "DT • Interior Starter",
-      "stats": "W0–W1: 8 tkl, 1 TFL, 0.5 sack"
+      "num": "71",
+      "ovr": 81,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Interior Mauler",
+      "stars": "Veteran RG1",
+      "key": "92 STR • 89 AWR • 82 PBK",
+      "role": "RG1 • Starter",
+      "bio": "Veteran interior blocker pairing with Ruffins and Swinney.",
+      "seasonTotals": "W0: 1 pancake • W1: 1 sack allowed",
+      "advanced": "—",
+      "gameLog": []
     },
     {
-      "name": "J. Johnson",
-      "pos": "DT",
+      "name": "Swinney",
+      "pos": "C",
+      "cls": "SR(RS)",
+      "num": "76",
+      "ovr": 79,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Veteran Center",
+      "stars": "C1",
+      "key": "83 PBK • 88 PBF • 85 STR",
+      "role": "C1 • Starter",
+      "bio": "Veteran pivot making protection calls up front.",
+      "seasonTotals": "W1: 1 sack allowed",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "name": "Jacob Arop",
+      "pos": "RT",
+      "cls": "SO(RS)",
+      "num": "75",
+      "ovr": 76,
+      "height": "6'6\"",
+      "weight": "320 lbs",
+      "hometown": "South Omaha, NE",
+      "archetype": "Blindside Protector",
+      "stars": "RT1",
+      "key": "82 PBK • 85 STR • 88 STA",
+      "role": "RT1 • Out W1 (Quad Strain)",
+      "bio": "Natural LT playing RT1 to guard left-handed JKS's blind side. Missed Week 1 with a quad strain.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "name": "Jackson Brousseau",
+      "pos": "QB",
+      "cls": "JR(RS)",
+      "num": "11",
+      "ovr": 77,
+      "height": "6'4\"",
+      "weight": "225 lbs",
+      "hometown": "Lehi, UT",
+      "archetype": "Pocket Passer",
+      "stars": "QB2",
+      "key": "88 THP • 88 MAC • 85 SAC",
+      "role": "QB2 • Backup",
+      "bio": "Capable backup arm developing behind Sagapolutele.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "name": "Ashten Emory",
+      "pos": "HB",
+      "cls": "SO(RS)",
+      "num": "20",
+      "ovr": 75,
+      "height": "5'11\"",
+      "weight": "205 lbs",
+      "hometown": "Dallas, TX",
+      "archetype": "East/West Playmaker",
+      "stars": "RB2",
+      "key": "88 SPD • 90 ACC • 76 BTK",
+      "role": "RB2 • Change of Pace",
+      "bio": "Shifty change-of-pace option competing with Carter Vargas for snaps behind Mohammed.",
+      "seasonTotals": "W0–W1: 4 car, 11 yds • 2 rec, 0 yds",
+      "advanced": "—",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "2 car / 3 yds"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "2 car / 8 yds • 2 rec / 0 yds"
+        }
+      ]
+    },
+    {
+      "name": "Carter Vargas",
+      "pos": "HB",
       "cls": "SO(RS)",
       "num": "—",
-      "ovr": 82,
-      "key": "95 STR • 76 AWR",
-      "role": "DT • Nose",
-      "stats": "W0–W1: 7 tkl, 1 TFL, 1 sack"
+      "ovr": 74,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "RB3",
+      "stars": "W2 Breakout",
+      "key": "86 SPD • 88 ACC • 79 CAR",
+      "role": "RB3 • 78-yd TD vs FCS West",
+      "bio": "Broke a 78-yard run against FCS West in Week 2 that spiked Cal's single-game YPC.",
+      "seasonTotals": "W1: 2 car / -4 yds • W2: 78-yd run",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "name": "Taimane Purcell",
+      "pos": "TE",
+      "cls": "FR",
+      "num": "22",
+      "ovr": 77,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Physical Route Runner",
+      "stars": "Freshman TE3",
+      "key": "80 CTH • 81 SPD • 66 RBK",
+      "role": "TE3 • Receiving Complement",
+      "bio": "Promising freshman pass-catcher behind Mini and Thomas.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
     },
     {
       "name": "Kamar Mothudi",
@@ -355,9 +617,28 @@
       "cls": "SO(RS)",
       "num": "—",
       "ovr": 78,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "MLB",
+      "stars": "Team Tackles Leader",
       "key": "84 SPD • 90 ACC • 83 PRC",
-      "role": "MLB • Team Tackles Leader",
-      "stats": "W0–W1: 14 tkl, 1 TFL, 0.5 sack, 1 PD"
+      "role": "MIKE • Defensive Signal-Caller",
+      "bio": "Active sideline-to-sideline linebacker tied for the team lead in tackles through Week 1.",
+      "seasonTotals": "W0–W1: 14 tkl • 1 TFL • 0.5 sack • 1 PD",
+      "advanced": "13 solo / 1 ast in W0–W1",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "8 solo tkl, 1 PD"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "6 tkl (5 solo), 1 TFL, 0.5 sack"
+        }
+      ]
     },
     {
       "name": "Jayden Wayne",
@@ -365,9 +646,64 @@
       "cls": "SR",
       "num": "—",
       "ovr": 73,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Edge / LB",
+      "stars": "Senior Defender",
       "key": "83 SPD • 84 PRC",
-      "role": "Edge / LB",
-      "stats": "W0–W1: 14 tkl, 1 PD"
+      "role": "SAM • Edge/LB",
+      "bio": "Consistent senior defender tied with Mothudi for 14 tackles through Weeks 0–1.",
+      "seasonTotals": "W0–W1: 14 tkl • 1 PD",
+      "advanced": "—",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "7 tkl (6 solo), 1 PD"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "7 tkl (4 solo)"
+        }
+      ]
+    },
+    {
+      "name": "Derek Wilkins",
+      "pos": "DT",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 82,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Interior DL",
+      "stars": "DT1",
+      "key": "88 STR • 80 AWR",
+      "role": "DT • Interior Starter",
+      "bio": "Anchor on the interior defensive line.",
+      "seasonTotals": "W0–W1: 8 tkl • 1 TFL • 0.5 sack",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "name": "J. Johnson",
+      "pos": "DT",
+      "cls": "SO(RS)",
+      "num": "—",
+      "ovr": 82,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Nose / Power DT",
+      "stars": "DT2",
+      "key": "95 STR • 76 AWR",
+      "role": "DT • 95 Strength",
+      "bio": "Physical interior presence clogging run lanes.",
+      "seasonTotals": "W0–W1: 7 tkl • 1 TFL • 1 sack",
+      "advanced": "—",
+      "gameLog": []
     },
     {
       "name": "Kingston Lopa",
@@ -375,9 +711,28 @@
       "cls": "—",
       "num": "—",
       "ovr": 0,
-      "key": "Playmaker",
-      "role": "DB • 1 Sack, 1 INT",
-      "stats": "W0–W1: 9 tkl, 1 TFL, 1 sack, 1 INT"
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Playmaking DB",
+      "stars": "W0 Sack / W1 INT",
+      "key": "1 Sack • 1 INT • 1 TFL",
+      "role": "DB • Turnover Maker",
+      "bio": "Made splash plays in both Week 0 (sack, TFL) and Week 1 (interception returned 11 yards).",
+      "seasonTotals": "W0–W1: 9 tkl • 1 TFL • 1 sack • 1 INT",
+      "advanced": "—",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "6 tkl, 1 TFL, 1 sack, 1 PD"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "3 tkl, 1 INT (11 yds)"
+        }
+      ]
     },
     {
       "name": "Ricky Fletcher",
@@ -385,9 +740,28 @@
       "cls": "—",
       "num": "—",
       "ovr": 0,
-      "key": "Ballhawk",
-      "role": "CB/S",
-      "stats": "W0–W1: 12 tkl, 1 INT"
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Ballhawk DB",
+      "stars": "W0 INT",
+      "key": "12 tkl • 1 INT",
+      "role": "CB/S • Secondary",
+      "bio": "Recorded Cal's first interception of the 2026 season at Virginia.",
+      "seasonTotals": "W0–W1: 12 tkl • 1 INT",
+      "advanced": "—",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "7 tkl, 1 INT (5 yds)"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "5 tkl (1 solo, 4 ast)"
+        }
+      ]
     }
   ],
   "recruitingBoard": [
@@ -701,6 +1075,26 @@
       "pfp": "https://randomuser.me/api/portraits/men/22.jpg",
       "lore": "22-year-old senior and recruiting junkie."
     },
+    "@ShattuckSpirits": {
+      "name": "Shattuck Spirits",
+      "handle": "@ShattuckSpirits",
+      "initials": "SS",
+      "color": "#9A3412",
+      "verified": false,
+      "group": "Cal",
+      "pfp": "https://randomuser.me/api/portraits/women/24.jpg",
+      "lore": "27-year-old young alumna posting tailgate vibes, Memorial Stadium sunsets, and postgame pours."
+    },
+    "@CalBandDad": {
+      "name": "Cal Band Dad",
+      "handle": "@CalBandDad",
+      "initials": "BD",
+      "color": "#1E293B",
+      "verified": false,
+      "group": "Cal",
+      "pfp": "https://randomuser.me/api/portraits/men/68.jpg",
+      "lore": "54-year-old proud dad. Focused on halftime shows, student GPA, and safe drives home."
+    },
     "@Pac12Saturday": {
       "name": "Pac-12 Saturday",
       "handle": "@Pac12Saturday",
@@ -713,6 +1107,28 @@
       "outlet": "Conference Studio",
       "pfp": "public/images/IMG_4331.jpeg",
       "lore": "Scores, standings, and weekly honors across the realigned 12-team Pac-12."
+    },
+    "@WestCoastCFB": {
+      "name": "West Coast CFB",
+      "handle": "@WestCoastCFB",
+      "initials": "WC",
+      "color": "#0284C7",
+      "verified": true,
+      "badge": "blue",
+      "group": "Pac-12",
+      "outlet": "Regional Observer",
+      "pfp": "https://randomuser.me/api/portraits/men/41.jpg",
+      "lore": "Neutral regional analyst tracking power rankings, BYU vs Oregon, and Manu Raines."
+    },
+    "@Pac12FilmJunkie": {
+      "name": "Pac-12 Film Junkie",
+      "handle": "@Pac12FilmJunkie",
+      "initials": "PF",
+      "color": "#1E1B4B",
+      "verified": false,
+      "group": "Pac-12",
+      "pfp": "https://randomuser.me/api/portraits/men/29.jpg",
+      "lore": "29-year-old All-22 playbook sicko covering Fifita at Arizona, Utah's front seven, and Mercer's TE sets."
     },
     "@FarmFaithful": {
       "name": "Farm Faithful",
@@ -734,6 +1150,17 @@
       "group": "Rivals",
       "pfp": "https://randomuser.me/api/portraits/men/19.jpg",
       "lore": "21-year-old UCLA undergrad still gloating over Week 1."
+    },
+    "@TrojanConquest": {
+      "name": "Trojan Conquest",
+      "handle": "@TrojanConquest",
+      "initials": "SC",
+      "color": "#990000",
+      "textColor": "#FFC72C",
+      "verified": false,
+      "group": "Rivals",
+      "pfp": "https://randomuser.me/api/portraits/men/36.jpg",
+      "lore": "USC blue-blood energy dismissing Cal until Week 10 at the Coliseum."
     },
     "@ZonaZooRed": {
       "name": "Zona Zoo Red",
@@ -765,6 +1192,16 @@
       "group": "Rivals",
       "pfp": "https://randomuser.me/api/portraits/men/25.jpg",
       "lore": "Oregon fan in full 0–3 meltdown mode."
+    },
+    "@UteDefenseFirst": {
+      "name": "Ute Defense First",
+      "handle": "@UteDefenseFirst",
+      "initials": "UT",
+      "color": "#BE0000",
+      "verified": false,
+      "group": "Rivals",
+      "pfp": "https://randomuser.me/api/portraits/men/55.jpg",
+      "lore": "49-year-old physicality purist warning Cal to bring a helmet for Week 7."
     },
     "@CFB_Matrix": {
       "name": "CFB Matrix",
