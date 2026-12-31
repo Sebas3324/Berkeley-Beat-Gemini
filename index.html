@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Berkeley Beat" />
+  <title>The Berkeley Beat</title>
+  <style>
+    :root {
+      --primary: #003262;
+      --secondary: #FDB515;
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding-bottom: 84px;
+      line-height: 1.5;
+    }
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 14px 16px;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 3px solid var(--secondary);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand { display: flex; flex-direction: column; }
+    .brand-title { font-family: Georgia, serif; font-size: 1.15rem; font-weight: 700; letter-spacing: 0.02em; }
+    .brand-sub { font-size: 0.68rem; color: var(--secondary); text-transform: uppercase; letter-spacing: 0.08em; }
+    select.issue-select {
+      background: rgba(255,255,255,0.14);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.28);
+      border-radius: 6px;
+      padding: 5px 8px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    select.issue-select option { color: #111; }
+    main { max-width: 640px; margin: 0 auto; padding: 14px; }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 14px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .card-pad { padding: 16px; }
+    .score-banner {
+      background: linear-gradient(135deg, #002344, var(--primary));
+      color: #fff;
+      padding: 16px;
+    }
+    .score-meta { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--secondary); margin-bottom: 6px; font-weight: 700; }
+    .score-row { display: flex; justify-content: space-between; align-items: center; font-size: 1.35rem; font-weight: 800; }
+    .score-loc { font-size: 0.78rem; color: #d1d5db; margin-top: 6px; }
+    .cover-wrap { position: relative; background: #0f172a; min-height: 220px; display: flex; align-items: center; justify-content: center; }
+    .cover-wrap img { width: 100%; height: auto; display: block; object-fit: cover; }
+    .cover-fallback { color: #cbd5e1; text-align: center; padding: 36px 20px; font-size: 0.85rem; }
+    .kicker { font-size: 0.72rem; font-weight: 700; color: var(--primary); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px; }
+    h1.headline { font-family: Georgia, serif; font-size: 1.65rem; line-height: 1.18; margin-bottom: 8px; }
+    .subheadline { color: var(--muted); font-size: 0.95rem; margin-bottom: 12px; }
+    .byline { font-size: 0.8rem; color: var(--muted); border-top: 1px solid var(--border); padding-top: 10px; margin-bottom: 14px; }
+    .byline strong { color: var(--text); }
+    .article p { font-family: Georgia, serif; font-size: 1rem; margin-bottom: 14px; color: #1f2937; }
+    blockquote.pull-quote {
+      border-left: 4px solid var(--secondary);
+      padding: 10px 14px;
+      margin: 16px 0;
+      background: #f9fafb;
+      font-family: Georgia, serif;
+      font-style: italic;
+      font-size: 1.05rem;
+    }
+    blockquote.pull-quote cite { display: block; font-style: normal; font-family: -apple-system, sans-serif; font-size: 0.78rem; color: var(--muted); margin-top: 6px; }
+    .stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 10px; }
+    .stat-box { background: #f9fafb; border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
+    .stat-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 700; }
+    .stat-val { font-size: 1.35rem; font-weight: 800; color: var(--primary); margin: 2px 0; }
+    .stat-note { font-size: 0.76rem; color: var(--muted); }
+    .tweet { padding: 14px 16px; border-bottom: 1px solid var(--border); }
+    .tweet:last-child { border-bottom: none; }
+    .tweet-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+    .tweet-name { font-weight: 700; font-size: 0.9rem; }
+    .tweet-handle { color: var(--muted); font-size: 0.8rem; margin-left: 4px; }
+    .pill { font-size: 0.68rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: #eff6ff; color: var(--primary); }
+    .tweet-text { font-size: 0.92rem; color: #1f2937; }
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+    nav.bottom-nav {
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      background: #fff;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-around;
+      padding: 8px 0 max(8px, env(safe-area-inset-bottom));
+      z-index: 30;
+    }
+    nav.bottom-nav button {
+      background: none;
+      border: none;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--muted);
+      padding: 6px 12px;
+      cursor: pointer;
+    }
+    nav.bottom-nav button.active { color: var(--primary); border-top: 2px solid var(--secondary); margin-top: -9px; padding-top: 13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span class="brand-title" id="pub-name">The Berkeley Beat</span>
+      <span class="brand-sub" id="pub-sub">2026 Season</span>
+    </div>
+    <select id="issue-select" class="issue-select" aria-label="Select Issue"></select>
+  </header>
+
+  <main>
+    <section id="tab-home" class="tab-panel active"></section>
+    <section id="tab-feature" class="tab-panel"></section>
+    <section id="tab-stats" class="tab-panel"></section>
+    <section id="tab-feed" class="tab-panel"></section>
+  </main>
+
+  <nav class="bottom-nav" role="tablist">
+    <button class="active" data-tab="home">Home</button>
+    <button data-tab="feature">Feature</button>
+    <button data-tab="stats">Stats</button>
+    <button data-tab="feed">Feed</button>
+  </nav>
+
+  <script>
+    let appData = null;
+    let currentIssue = null;
+
+    function switchTab(tab) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      document.getElementById('tab-' + tab).classList.add('active');
+      document.querySelectorAll('nav.bottom-nav button').forEach(b => {
+        b.classList.toggle('active', b.dataset.tab === tab);
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderIssue(issue) {
+      currentIssue = issue;
+      document.getElementById('tab-home').innerHTML = `
+        <div class="card">
+          <div class="score-banner">
+            <div class="score-meta">${issue.week} • Final • ${issue.date}</div>
+            <div class="score-row">
+              <span>${issue.game.homeTeam}</span><span>${issue.game.homeScore}</span>
+            </div>
+            <div class="score-row">
+              <span>${issue.game.opponent}</span><span>${issue.game.awayScore}</span>
+            </div>
+            <div class="score-loc">${issue.game.location}</div>
+          </div>
+          <div class="card-pad">
+            <div class="kicker">${issue.outlet} Special Feature</div>
+            <h1 class="headline">${issue.headline}</h1>
+            <p class="subheadline">${issue.subheadline}</p>
+            <button class="btn" onclick="switchTab('feature')">Read Full Feature</button>
+          </div>
+        </div>
+        <div class="card card-pad">
+          <div class="kicker">Player of the Game</div>
+          <div style="font-weight:800;font-size:1.1rem;">#${issue.featuredPlayer.number} ${issue.featuredPlayer.name} (${issue.featuredPlayer.position})</div>
+          <div class="stat-grid">
+            ${issue.featuredPlayer.stats.map(s => `
+              <div class="stat-box">
+                <div class="stat-label">${s.label}</div>
+                <div class="stat-val">${s.value}</div>
+                <div class="stat-note">${s.note}</div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+
+      document.getElementById('tab-feature').innerHTML = `
+        <div class="card">
+          <div class="cover-wrap">
+            <img src="${issue.coverImage}" alt="${issue.headline} cover"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <div class="cover-fallback" style="display:none;">
+              Drop your approved cover image at:<br /><strong>${issue.coverImage}</strong>
+            </div>
+          </div>
+          <div class="card-pad article">
+            <div class="kicker">${issue.outlet} • ${issue.week}</div>
+            <h1 class="headline">${issue.headline}</h1>
+            <p class="subheadline">${issue.subheadline}</p>
+            <div class="byline">By <strong>${issue.byline}</strong> • ${issue.date}</div>
+            ${issue.articleParagraphs.map((p, idx) =>
+              idx === 1
+                ? `<p>${p}</p><blockquote class="pull-quote">“${issue.pullQuote}”<cite>— ${issue.pullQuoteAttribution}</cite></blockquote>`
+                : `<p>${p}</p>`
+            ).join('')}
+          </div>
+        </div>
+      `;
+
+      document.getElementById('tab-stats').innerHTML = `
+        <div class="card card-pad">
+          <div class="kicker">${issue.week} Box Score Snapshot</div>
+          <h2 style="font-family:Georgia,serif;margin-bottom:4px;">${issue.featuredPlayer.name}</h2>
+          <p class="subheadline" style="margin-bottom:10px;">${issue.game.homeTeam} ${issue.game.homeScore}, ${issue.game.opponent} ${issue.game.awayScore}</p>
+          <div class="stat-grid">
+            ${issue.featuredPlayer.stats.map(s => `
+              <div class="stat-box">
+                <div class="stat-label">${s.label}</div>
+                <div class="stat-val">${s.value}</div>
+                <div class="stat-note">${s.note}</div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+
+      document.getElementById('tab-feed').innerHTML = `
+        <div class="card">
+          <div class="card-pad" style="border-bottom:1px solid var(--border);">
+            <div class="kicker" style="margin-bottom:0;">Social & Beat Reactions • ${issue.week}</div>
+          </div>
+          ${issue.feed.map(post => `
+            <div class="tweet">
+              <div class="tweet-head">
+                <div><span class="tweet-name">${post.name}</span><span class="tweet-handle">${post.handle}</span></div>
+                <span class="pill">${post.tag}</span>
+              </div>
+              <div class="tweet-text">${post.text}</div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    async function init() {
+      const res = await fetch('data/issues.json');
+      appData = await res.json();
+      document.getElementById('pub-name').textContent = appData.publication.name;
+      document.getElementById('pub-sub').textContent = `${appData.publication.season} Season • ${appData.publication.coach}`;
+      const sel = document.getElementById('issue-select');
+      appData.issues.forEach((iss, i) => {
+        const opt = document.createElement('option');
+        opt.value = i;
+        opt.textContent = `${iss.week}: ${iss.game.opponent}`;
+        sel.appendChild(opt);
+      });
+      sel.addEventListener('change', e => renderIssue(appData.issues[e.target.value]));
+      renderIssue(appData.issues[0]);
+    }
+
+    document.querySelectorAll('nav.bottom-nav button').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    init();
+  </script>
+</body>
+</html>
