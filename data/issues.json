@@ -2525,7 +2525,7 @@
       "badge": "blue",
       "group": "Media",
       "outlet": "On3 Recruits",
-      "pfp": "",
+      "pfp": "public/images/B975EDF3-2FFE-430A-BE75-10E484B2A5CE.jpeg",
       "lore": "Commitment graphics and breaking recruiting news across college football. 'BREAKING: ...'",
       "style": "Beat/reporting — clean sentences, cites stats and quotes."
     },
@@ -2539,7 +2539,7 @@
       "badge": "blue",
       "group": "National",
       "outlet": "The Athletic / FOX",
-      "pfp": "",
+      "pfp": "public/images/5E2DABD9-1594-40D3-BB4A-8095980697BD.jpeg",
       "lore": "Senior CFB insider. Freaks List, coaching buzz, and West Coast sources.",
       "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
@@ -2553,7 +2553,7 @@
       "badge": "blue",
       "group": "National",
       "outlet": "ESPN",
-      "pfp": "",
+      "pfp": "public/images/88C87FC5-0FF3-4207-BFF8-696A4921AFC1.jpeg",
       "lore": "ESPN senior college football writer. Injury reports, coaching moves, and league intel.",
       "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
@@ -2567,7 +2567,7 @@
       "badge": "blue",
       "group": "National",
       "outlet": "Action Network / On3",
-      "pfp": "",
+      "pfp": "public/images/1A4B46AD-64BB-4727-9538-FA1E26D2D213.jpeg",
       "lore": "College football insider tracking bowl projections, rankings, and realignment.",
       "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
@@ -2581,7 +2581,7 @@
       "badge": "blue",
       "group": "National",
       "outlet": "On3",
-      "pfp": "",
+      "pfp": "public/images/6BCABDDA-AF47-43C5-A39F-D54514BF09B0.jpeg",
       "lore": "Recruiting-focused national analyst obsessed with star counts and blue-chip ratios.",
       "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
@@ -2595,7 +2595,7 @@
       "badge": "blue",
       "group": "Media",
       "outlet": "On3 Recruits",
-      "pfp": "",
+      "pfp": "public/images/33DE450A-D1AB-4754-BDF3-87B53A836BD0.jpeg",
       "lore": "VP of Recruiting at On3. Prediction Machine (RPM) picks and Top 5 intel.",
       "style": "Beat/reporting — clean sentences, cites stats and quotes."
     },
@@ -2609,7 +2609,7 @@
       "badge": "blue",
       "group": "Pac-12",
       "outlet": "247Sports West",
-      "pfp": "",
+      "pfp": "public/images/9FF4B117-76B1-4CAF-BC6D-84CEDA59BD42.jpeg",
       "lore": "Longtime West Coast recruiting analyst covering California, Arizona, and the Pac-12.",
       "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
@@ -2623,7 +2623,7 @@
       "badge": "blue",
       "group": "Pac-12",
       "outlet": "247Sports West",
-      "pfp": "",
+      "pfp": "public/images/C177A12C-4186-4036-846D-8C23EA2B2631.jpeg",
       "lore": "National recruiting editor focused on West Coast trenches and QB pipelines.",
       "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
@@ -2637,7 +2637,7 @@
       "badge": "blue",
       "group": "National",
       "outlet": "Josh Pate's CFB Show",
-      "pfp": "",
+      "pfp": "public/images/BA60A906-5053-47A7-98FA-AA939EEA9BE6.jpeg",
       "lore": "Late-night CFB truth-teller. 'We don't deal in box scores around here, we deal in reality.'",
       "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
@@ -2651,7 +2651,7 @@
       "badge": "blue",
       "group": "National",
       "outlet": "FOX Sports",
-      "pfp": "",
+      "pfp": "public/images/76907555-AD4E-461C-815F-9312A00187B2.jpeg",
       "lore": "FOX lead CFB analyst and host of The Joel Klatt Show. Big on QB development and scheme.",
       "style": "Conversational CFB Twitter — reacts to game flow, coaching calls, and recruiting."
     },
@@ -2665,7 +2665,7 @@
       "badge": "gold",
       "group": "Media",
       "outlet": "On3 Network",
-      "pfp": "",
+      "pfp": "public/images/1FD24B08-B219-442B-999C-80431E221BF1.jpeg",
       "lore": "Official recruiting news, Top 5 cuts, RPM predictions, and official visit buzz.",
       "style": "Beat/reporting — clean sentences, cites stats and quotes."
     },
