@@ -3,17 +3,74 @@
     "name": "The Berkeley Beat",
     "tagline": "Independent Coverage of California Golden Bears Football",
     "season": 2026,
-    "coach": "Adrian Mercer (OC)",
-    "colors": {
-      "primary": "#003262",
-      "secondary": "#FDB515"
-    }
+    "coach": "Adrian Mercer (OC)"
   },
+  "writers": [
+    {
+      "name": "Nina Torres",
+      "initials": "NT",
+      "outlet": "The Berkeley Beat",
+      "handle": "@NinaTorresCFB",
+      "desk": "Game Recaps",
+      "lore": "Lead Cal beat writer since 2022. Known for sharp postgame prose and asking Mercer tough red-zone questions when the offense stalls."
+    },
+    {
+      "name": "Evan Cross",
+      "initials": "EC",
+      "outlet": "Cal Film Room",
+      "handle": "@CalFilmRoom",
+      "desk": "Scheme & Film",
+      "lore": "Former Pac-12 graduate assistant turned All-22 breakdown writer. Obsessed with condensed formations, play-action spacing, and QB timing."
+    },
+    {
+      "name": "Marcus Bell",
+      "initials": "MB",
+      "outlet": "Fourth & Field",
+      "handle": "@MarcusBellCFB",
+      "desk": "National Beat",
+      "lore": "West Coast college football insider tracking Mercer's coaching trajectory and quarterback lineage."
+    },
+    {
+      "name": "Elena Park",
+      "initials": "EP",
+      "outlet": "Golden Bear Recruiting",
+      "handle": "@ElenaParkRecruits",
+      "desk": "Recruiting",
+      "lore": "Covers California high school pipelines, NIL movement, and 2027 offensive line commitments."
+    }
+  ],
+  "desksContent": [
+    {
+      "desk": "Scheme & Film",
+      "week": "Week 2",
+      "title": "Why Mercer's Condensed Sets Unlocked 11.1 YPA",
+      "author": "Evan Cross",
+      "outlet": "Cal Film Room",
+      "excerpt": "FCS West couldn't match the intermediate window spacing. Sagapolutele took what the defense gave him and avoided hero ball all afternoon."
+    },
+    {
+      "desk": "National Beat",
+      "week": "Week 2",
+      "title": "Mercer QB Lineage Check: Turnover-Free Progress",
+      "author": "Marcus Bell",
+      "outlet": "Fourth & Field",
+      "excerpt": "Five touchdowns, zero interceptions, and a 209.3 rating. The bigger test arrives when conference pass rushes force quick answers."
+    },
+    {
+      "desk": "Recruiting",
+      "week": "Week 2",
+      "title": "Weekend Visitors React to 58-Point Showing",
+      "author": "Elena Park",
+      "outlet": "Golden Bear Recruiting",
+      "excerpt": "Several 2027 offensive prospects noticed the tempo and vertical freedom. Expect Cal to push harder on tackle depth this fall."
+    }
+  ],
   "issues": [
     {
       "id": "CAL26-W02",
       "week": "Week 2",
       "date": "September 2026",
+      "section": "Cover Story",
       "headline": "Finding His Rhythm",
       "subheadline": "Jaron-Keawe Sagapolutele commands Adrian Mercer's Multiple Pro-Spread in a 58–17 statement win over FCS West.",
       "byline": "Nina Torres",
@@ -45,34 +102,77 @@
         "Sagapolutele finished 23-of-34 passing for 377 yards, five touchdowns, and zero interceptions—posting a 209.3 collegiate passer rating and averaging 11.1 yards per attempt. More important than the raw box score was the tempo: quick answers against light boxes, layered play-action concepts off motion, and clean decision-making whenever the first read was capped.",
         "Next comes the real test as conference play ramps up. Putting up 58 points on an FCS opponent doesn't settle the Pac-12 race, but after Saturday in Berkeley, there is tangible proof that Mercer's Multiple Pro-Spread V2.0 fits his quarterback's arm talent."
       ],
-      "feed": [
+      "socialPosts": [
         {
-          "handle": "@BerkeleyBlues",
-          "name": "Berkeley Blues",
-          "role": "Fan",
-          "tag": "Skeptical",
-          "text": "Good bounce-back win and JKS looked sharp (5 TD, 0 INT). Still want to see this exact protection and timing against a real conference front before I buy the hype."
+          "id": "w02-team-final",
+          "category": "Team",
+          "isTeam": true,
+          "verified": true,
+          "initials": "CAL",
+          "name": "Cal Football",
+          "handle": "@CalFootball",
+          "tag": "Official",
+          "text": "FINAL from California Memorial Stadium. Bears roll. #GoBears",
+          "likes": 1842,
+          "reposts": 312,
+          "graphic": {
+            "kicker": "FINAL • WEEK 2 • BERKELEY, CA",
+            "headline": "CAL 58 — FCS WEST 17",
+            "sub": "J. Sagapolutele: 23/34, 377 YDS, 5 TD, 0 INT"
+          },
+          "replies": [
+            {
+              "name": "Berkeley Blues",
+              "handle": "@BerkeleyBlues",
+              "tag": "Skeptical",
+              "text": "Great numbers. Now show me that exact same efficiency and pocket poise against an FBS conference front."
+            },
+            {
+              "name": "Oski After Dark",
+              "handle": "@OskiAfterDark",
+              "tag": "Memes",
+              "text": "Five TDs, zero picks, 58 points. Somebody check if Adrian Mercer left the playbook on rookie mode."
+            },
+            {
+              "name": "BayAreaBears99",
+              "handle": "@BayAreaBears99",
+              "tag": "Fan",
+              "text": "Doesn't matter who we played—we haven't looked this crisp on offense in years. Let's keep it rolling."
+            }
+          ]
         },
         {
-          "handle": "@OskiAfterDark",
-          "name": "Oski After Dark",
-          "role": "Fan",
-          "tag": "Memes",
-          "text": "209.3 passer rating? 58 points? Somebody check if Adrian Mercer accidentally left the playbook on rookie mode."
-        },
-        {
-          "handle": "@CalFilmRoom",
+          "id": "w02-filmroom",
+          "category": "Media",
+          "verified": true,
+          "initials": "EC",
           "name": "Cal Film Room",
-          "role": "Analysis",
+          "handle": "@CalFilmRoom",
           "tag": "Scheme",
-          "text": "11.1 yards per attempt with zero interceptions tells the story. Mercer used condensed formations to give Sagapolutele clean intermediate windows all afternoon."
+          "text": "11.1 yards per attempt with zero interceptions. Mercer used condensed sets to give Sagapolutele clean intermediate windows all afternoon.",
+          "likes": 428,
+          "reposts": 94,
+          "replies": [
+            {
+              "name": "WestCoastSpread",
+              "handle": "@WestCoastSpread",
+              "tag": "X's & O's",
+              "text": "That motion-to-play-action concept is going to give safeties nightmares all season."
+            }
+          ]
         },
         {
-          "handle": "@MarcusBellCFB",
+          "id": "w02-marcus",
+          "category": "Media",
+          "verified": true,
+          "initials": "MB",
           "name": "Marcus Bell",
-          "role": "Fourth & Field",
+          "handle": "@MarcusBellCFB",
           "tag": "Beat",
-          "text": "Week 2 check-in on the Mercer QB Lineage: Sagapolutele delivered the clean, turnover-free game California needed to see. Real test is still ahead."
+          "text": "Week 2 check-in on the Mercer QB Lineage: Sagapolutele delivered the clean, turnover-free game California needed to see. Tougher tests are right around the corner.",
+          "likes": 315,
+          "reposts": 41,
+          "replies": []
         }
       ]
     }
