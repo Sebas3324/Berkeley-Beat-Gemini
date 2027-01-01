@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "3.0",
+  "schemaVersion": "3.1",
   "publication": {
     "name": "The Berkeley Beat",
     "season": 2026,
@@ -4040,6 +4040,144 @@
             "CAL26-011"
           ],
           "recruitIds": []
+        },
+        {
+          "id": "CAL26-W02-3b-a-quarterback-coming-into-focus",
+          "kicker": "QUARTERBACK NOTEBOOK",
+          "headline": "A Quarterback Coming Into Focus",
+          "author": "@MarcusBellCFB",
+          "deck": "Three games, 950 yards and seven touchdowns: the breakout changes the trend, not the evaluation standard.",
+          "tag": "Week 2 editorial",
+          "date": "September 12, 2026",
+          "body": [
+            "The most important part of Jaron-Keawe Sagapolutele's line against FCS West might be the zero. Before Saturday, the sophomore had thrown four interceptions in two games. In Cal's 58–17 win, he went 23-of-34 for 377 yards, five touchdowns and no interceptions. His recorded passer rating was 209.3.",
+            "His first two games produced 573 passing yards on 89 attempts, two touchdowns and four interceptions. The third game brought the season line to 80 completions in 123 attempts, 950 yards, seven touchdowns and four interceptions. That is 65.0% completions and 7.72 yards per attempt. The obvious jump is in scoring production: five of his seven touchdown passes came in one afternoon.",
+            "There is room to credit the quarterback without ignoring the context. The opponent was an FCS team, and the margin was materially different from the first two games. California's rushing offense also produced 270 net yards. That is an entirely different offensive environment from the one in which JKS operated in Charlottesville or Pasadena.",
+            "Mercer's preseason goal was to help the young quarterback develop processing and leadership while maintaining a balanced offense. The result fits the broad direction of that vision, but the box score does not show whether every progression improved or how many difficult reads he was asked to make.",
+            "The next checkpoint is a return to FBS competition. Can the quarterback retain the efficient decisions and explosive production when the rushing attack is less dominant? That would tell us more about the trajectory than assigning a new ceiling on the strength of one game."
+          ],
+          "contentStatus": "full",
+          "readTime": "2 min read",
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "outlet": "Fourth & Field",
+          "heroImage": "public/images/12DD9463-F107-4EBE-829B-95E77AD38091.jpeg",
+          "playerIds": [
+            "CAL26-001"
+          ],
+          "recruitIds": []
+        },
+        {
+          "id": "CAL26-W02-3b-the-strong-connection",
+          "kicker": "PLAYER FEATURE",
+          "headline": "The Strong Connection",
+          "author": "@NinaTorresCFB",
+          "deck": "Ian Strong follows his Pasadena breakout with 186 yards and a touchdown in Cal's first victory.",
+          "tag": "Week 2 editorial",
+          "date": "September 12, 2026",
+          "body": [
+            "BERKELEY — Ian Strong now has consecutive games of at least 176 receiving yards. After his 13 receptions in Pasadena, the senior followed with nine catches for 186 yards and a touchdown against FCS West. He has 26 receptions for 405 yards and two touchdowns through three games.",
+            "That amounts to 42.6% of Sagapolutele's 950 passing yards. The phrase matters: this is a share of recorded passing yardage, not a share of targets. The available data does not include the number of passes intended for each receiver. Strong's output nonetheless makes him the most evident individual weapon in the passing game.",
+            "The contrast with UCLA is that the offense found other meaningful contributors. Chase Hendricks caught three passes for 62 yards and two touchdowns against FCS West. Mason Mini caught five for 54 yards and a score. Kyion Grayes added two catches for 29 yards and a touchdown. Five passing touchdowns came from four different receivers.",
+            "Strong's own numbers are particularly striking because the volume did not require another 13-catch performance. He averaged 20.7 yards per catch on Saturday, compared with 13.5 at UCLA. That can reflect different opportunities, opponent quality or yards after the catch; the receiving totals cannot isolate the cause.",
+            "The senior's demonstrated production will be a key part of the Arizona preview, and so will the distribution around him. The ideal outcome for California is not to take opportunities away from Strong. It is to make his continued success coexist with a passing offense that can move through its other options as well."
+          ],
+          "contentStatus": "full",
+          "readTime": "2 min read",
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "outlet": "The Berkeley Beat",
+          "heroImage": "public/images/bb3b-w02-strong.svg",
+          "playerIds": [
+            "CAL26-010",
+            "CAL26-001",
+            "CAL26-011"
+          ],
+          "recruitIds": []
+        },
+        {
+          "id": "CAL26-W02-3b-how-much-can-we-take-from-this",
+          "kicker": "STATISTICAL ANALYSIS",
+          "headline": "How Much Can We Take From This?",
+          "author": "@CalFilmRoom",
+          "deck": "The FCS win produced 647 yards. Two very different samples deserve to be kept separate.",
+          "tag": "Week 2 editorial",
+          "date": "September 12, 2026",
+          "body": [
+            "The first two games were against FBS opposition. Cal averaged 336.5 total yards, 50 net rushing yards and 17.5 points in those contests, both losses. Against FCS West, the Bears scored 58 points with 647 total yards, including 270 on the ground. That is a meaningful difference in production and also a meaningful difference in opponent classification.",
+            "A single combined season average of 440 offensive yards would hide much of that contrast. The FBS sample was built largely on the passing game (573 of 673 total yards). In the FCS game, rushing accounted for 41.7% of Cal's offense. The quarterback had his best touchdown-to-interception line while the run game was also at its most productive.",
+            "There are two reasonable readings. First, the offense demonstrated that it can use both phases and turn yardage into points. That matters after the two opening defeats. Second, the quality and depth of the opposition may explain part of the change. The data are too limited to assign a percentage of the improvement to the opponent or to any adjustment made by Cal.",
+            "This is why we should retain the individual game lines alongside the season averages. A zero-interception, five-touchdown afternoon is positive evidence for JKS. It cannot erase the four interceptions in the preceding FBS games. The same holds for the rushing numbers.",
+            "The next useful comparison is Arizona, not a projection based on a 41-point margin. A stronger performance against FBS opposition would carry considerable weight. For now, Saturday supplied a much-needed win and a different offensive profile, not a definitive proof that the early problems have disappeared."
+          ],
+          "contentStatus": "full",
+          "readTime": "2 min read",
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "outlet": "Balance Sheet / Film",
+          "heroImage": "public/images/bb3b-w02-split.svg",
+          "playerIds": [
+            "CAL26-001",
+            "CAL26-004",
+            "CAL26-010"
+          ],
+          "recruitIds": []
+        },
+        {
+          "id": "CAL26-W02-3b-the-other-half-of-the-offense",
+          "kicker": "POSITION-GROUP ANALYSIS",
+          "headline": "The Other Half of the Offense",
+          "author": "@CalFilmRoom",
+          "deck": "Cal's 270 net rushing yards finally give the passing offense a complementary ground game.",
+          "tag": "Week 2 editorial",
+          "date": "September 12, 2026",
+          "body": [
+            "California had 100 net rushing yards in its first two games combined. It had 270 against FCS West. Adam Mohammed led the backfield with 104 yards on 20 carries, a 5.2-yard average. Ashten Emory rushed 13 times for 63 yards and two scores. Carter Vargas added 94 yards on four carries, including a 78-yard touchdown.",
+            "That distribution complicates a simple efficiency reading. Vargas's long touchdown accounted for 28.9% of the entire team rushing total. Remove only that play from the total for a descriptive sensitivity check and Cal still has 192 net rushing yards. That figure is not an adjusted rating or a statement that the play should be discounted. It merely shows how much one explosive run contributed.",
+            "Mohammed's individual season line is 66 carries for 223 yards and three rushing touchdowns. His 15 catches for 115 yards and a score bring him to 338 yards from scrimmage. Cal has gotten meaningful two-phase production from its lead back even while the team rushing totals have varied substantially.",
+            "The best part of this result for the offense is that it did not require Sagapolutele to generate every positive play. A productive backfield can change down-and-distance, protection demands and the way an opposing defense has to allocate its personnel.",
+            "Opponent quality is a major caveat. Cal's backs and offensive front have to show that they can reproduce more manageable rushing outcomes in conference play. It need not mean another 270-yard game. A reliable complement to the passing attack would represent progress in its own right."
+          ],
+          "contentStatus": "full",
+          "readTime": "2 min read",
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "outlet": "Balance Sheet / Film",
+          "heroImage": "public/images/bb3b-w02-split.svg",
+          "playerIds": [
+            "CAL26-004",
+            "CAL26-005",
+            "CAL26-006"
+          ],
+          "recruitIds": []
+        },
+        {
+          "id": "CAL26-W02-3b-now-comes-the-test",
+          "kicker": "MATCHUP PREVIEW",
+          "headline": "Now Comes the Test",
+          "author": "@NinaTorresCFB",
+          "deck": "Cal returns to conference play after its first win, with Arizona next on the published schedule.",
+          "tag": "Week 2 editorial",
+          "date": "September 12, 2026",
+          "body": [
+            "BERKELEY — California's first victory arrived with a 58-point performance, five passing touchdowns and a running game that had been missing from the first two Saturdays. At 1–2 overall and 0–1 in the Pac-12, the Bears now have an opportunity to find out what travels from that result into conference competition at home against Arizona.",
+            "Three areas will be worth watching. The first is rushing efficiency. California's FBS rushing output entering the FCS game amounted to 100 yards in two contests. Producing useful early-down gains against Arizona would make it easier for Adrian Mercer to retain both phases of the offense.",
+            "The second is ball security. Sagapolutele went without an interception against FCS West after throwing two in each of the opening games. He has 950 passing yards and seven touchdowns for the season. Avoiding expensive mistakes will be as important as adding to that production.",
+            "Finally, watch the passing-game distribution. Strong has 405 receiving yards, while Hendricks and Mini were among the multiple touchdown contributors in the first win. A defense that must account for several receiving options presents a more favorable situation for the quarterback than one that can devote its attention to a single threat.",
+            "This is a lookahead from the Week 2 edition, not a scouting report containing personnel or statistics gathered in the following week. Arizona's specific approach remains to be evaluated. The Bears have shown a different version of their offense against FCS competition. Their next assignment is to find out how much of it can hold up in Pac-12 play."
+          ],
+          "contentStatus": "full",
+          "readTime": "2 min read",
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "outlet": "The Berkeley Beat",
+          "heroImage": "public/images/bb3b-w02-preview.svg",
+          "playerIds": [
+            "CAL26-001",
+            "CAL26-004",
+            "CAL26-010"
+          ],
+          "recruitIds": []
         }
       ],
       "socialPosts": [
@@ -4075,6 +4213,310 @@
             "headline": "CAL 58 — FCS WEST 17",
             "sub": "J. Sagapolutele: 23/34, 377 YDS, 5 TD, 0 INT"
           },
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "image": null
+        },
+        {
+          "id": "w02-3b-01",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@NinaTorresCFB",
+          "time": "Sep 12",
+          "text": "BERKELEY — Cal gets its first win, 58–17 over FCS West. JKS throws five TDs without a pick. The Bears finish with 647 total yards.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [
+            {
+              "handle": "@GoldenBearFaithful",
+              "text": "Finally. Nice to enjoy a Saturday.",
+              "time": "Sep 12",
+              "simulated": true
+            },
+            {
+              "handle": "@BerkeleyBlues",
+              "text": "Glad it's a win. Arizona will tell us more.",
+              "time": "Sep 12",
+              "simulated": true
+            }
+          ],
+          "replyCount": 2,
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "image": null
+        },
+        {
+          "id": "w02-3b-02",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@CalFilmRoom",
+          "time": "Sep 12",
+          "text": "JKS game line: 23/34, 377 yds, 5 TD, 0 INT. Season: 80/123, 950 yds, 7 TD, 4 INT. Keeping the FCS and FBS splits separate.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [
+            {
+              "handle": "@Pac12FilmJunkie",
+              "text": "Good approach. Not all 950 came in equivalent situations.",
+              "time": "Sep 12",
+              "simulated": true
+            }
+          ],
+          "replyCount": 1,
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "image": null
+        },
+        {
+          "id": "w02-3b-03",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@MarcusBellCFB",
+          "time": "Sep 12",
+          "text": "Strong: 9/186/1. Hendricks: 3/62/2. Mini and Grayes also had TD catches. Important that the offense scored through multiple receivers.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [
+            {
+              "handle": "@BancroftBear",
+              "text": "Hendricks getting two is a nice change. Keep finding him.",
+              "time": "Sep 12",
+              "simulated": true
+            }
+          ],
+          "replyCount": 1,
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "image": null
+        },
+        {
+          "id": "w02-3b-04",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@GoldenBearWire",
+          "time": "Sep 12",
+          "text": "Ground game: Mohammed 20/104, Emory 13/63/2 TD, Vargas 4/94/1 TD. Cal records 270 net rushing yards in the win.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "image": null
+        },
+        {
+          "id": "w02-3b-05",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@OskiAfterDark",
+          "time": "Sep 12",
+          "text": "OSKI SMILES AGAIN. Please allow me my 24 hours of completely irresponsible optimism.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [
+            {
+              "handle": "@StrawberryCynic",
+              "text": "24 hours granted. Clock starts now.",
+              "time": "Sep 12",
+              "simulated": true
+            }
+          ],
+          "replyCount": 1,
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "image": null
+        },
+        {
+          "id": "w02-3b-06",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@BerkeleyBlues",
+          "time": "Sep 12",
+          "text": "58 is 58. Happy they got it done. Not using the FCS game to declare all the problems solved.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "image": null
+        },
+        {
+          "id": "w02-3b-07",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@GoldenBearFaithful",
+          "time": "Sep 12",
+          "text": "This is the version of Cal's offense I wanted to see. Not asking JKS to throw every down, still letting him take his shots.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "image": null
+        },
+        {
+          "id": "w02-3b-08",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@CalTrenchWatch",
+          "time": "Sep 12",
+          "text": "270 net rushing yards, including Vargas' 78-yard TD. Still 192 without that one play. Need to see more of this against a conference front.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [
+            {
+              "handle": "@TightwadHill1897",
+              "text": "Just give me manageable third downs next week.",
+              "time": "Sep 12",
+              "simulated": true
+            }
+          ],
+          "replyCount": 1,
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "image": null
+        },
+        {
+          "id": "w02-3b-09",
+          "group": "Pac-12",
+          "category": "Pac-12",
+          "handle": "@WestCoastCFB",
+          "time": "Sep 12",
+          "text": "Cal's first two games averaged 336.5 offensive yards. FCS West game: 647. Arizona is the next scheduled test. Don't confuse a sample split with an opponent adjustment.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "image": null
+        },
+        {
+          "id": "w02-3b-10",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@StrawberrySection",
+          "time": "Sep 12",
+          "text": "walking out of memorial after a WIN feels pretty good actually",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "image": null
+        },
+        {
+          "id": "w02-3b-11",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@EastBayBear",
+          "time": "Sep 12",
+          "text": "Strong is at 405 receiving yards already. 176 last week, 186 today. Give that man his flowers.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "image": null
+        },
+        {
+          "id": "w02-3b-12",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@CalFilmRoom",
+          "time": "Sep 12",
+          "text": "FBS: 35 points across two games. FCS: 58 today. Descriptive only — no reason to pretend that's an opponent-adjusted model.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "image": null
+        },
+        {
+          "id": "w02-3b-13",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@BayAreaSportsGuy",
+          "time": "Sep 12",
+          "text": "Enjoy the win, then the question for Arizona is whether the offense can stay ahead of the chains without a huge explosive rushing play.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "image": null
+        },
+        {
+          "id": "w02-3b-14",
+          "group": "Pac-12",
+          "category": "Pac-12",
+          "handle": "@SickoCommittee",
+          "time": "Sep 12",
+          "text": "California finally decided to distribute the points across more than one quarter. Good for the Bears.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "image": null
+        },
+        {
+          "id": "w02-3b-15",
+          "group": "Rivals",
+          "category": "Rivals",
+          "handle": "@ZonaZooRed",
+          "time": "Sep 12",
+          "text": "Coming to Berkeley next week. Saw the 58 today, but I want to see them against our guys.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [
+            {
+              "handle": "@MemorialManiac",
+              "text": "See you at Memorial. Should be a good one.",
+              "time": "Sep 12",
+              "simulated": true
+            }
+          ],
+          "replyCount": 1,
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "image": null
+        },
+        {
+          "id": "w02-3b-16",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@CalBandDad",
+          "time": "Sep 12",
+          "text": "Kids deserved to enjoy the band and the win tonight. Go Bears!",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
           "issueId": "CAL26-W02",
           "gameId": "game-5303d072cbf06b45",
           "image": null
@@ -4146,7 +4588,7 @@
       "asOfWeek": 1,
       "phase": "postgame",
       "gameId": "game-325b0e0d4474849f",
-      "coverImage": null,
+      "coverImage": "public/images/bb3b-w01-score.svg",
       "articles": [
         {
           "id": "CAL26-W01-cover",
@@ -4166,10 +4608,152 @@
           "issueId": "CAL26-W01",
           "gameId": "game-325b0e0d4474849f",
           "outlet": "The Berkeley Beat",
-          "heroImage": null,
+          "heroImage": "public/images/bb3b-w01-score.svg",
           "playerIds": [
             "CAL26-010",
             "CAL26-033"
+          ],
+          "recruitIds": []
+        },
+        {
+          "id": "CAL26-W01-3b-the-offense-between-the-twenties",
+          "kicker": "STATISTICAL ANALYSIS",
+          "headline": "The Offense Between the Twenties",
+          "author": "@CalFilmRoom",
+          "deck": "Cal won yards, possession and first downs in Pasadena. It lost the game by six.",
+          "tag": "Week 1 editorial",
+          "date": "September 5, 2026",
+          "body": [
+            "CAL 329, UCLA 212. That is the total-yardage line from the Rose Bowl. California also led 17–10 in first downs and controlled the ball for 33:07 to UCLA's 14:53. Yet the only two Cal touchdowns came in the first quarter.",
+            "The most useful way to read this result is to separate possession from possession value. California ran 83 offensive plays to UCLA's 51, giving it 3.96 yards per play compared with 4.16 for the Bruins. More opportunities produced a larger volume of offense, not a clear advantage in efficiency per snap. The turnover margin was minus-two (three giveaways against one takeaway).",
+            "The conversion numbers add detail: 8-for-21 on third down and 4-for-7 on fourth down. Cal could extend some drives, but the reported 25% red-zone scoring figure shows the difficulty of translating field position into points. The source's red-zone percentage is presented as recorded rather than recast into an unverified touchdown rate.",
+            "The sequence of quarter scoring is equally instructive. A 14–0 lead became a 17–14 halftime deficit and eventually a 20–14 final. The aggregate box score cannot isolate every stall. It does establish that the Bears played three full quarters without scoring.",
+            "Through two games, the offense has 673 yards and 35 points. The running game represents only 100 net yards of that total. More rushing productivity, fewer turnovers and better finishing are more urgent than increasing possession time. The numbers that matter in the next contest will be whether drives end with points and whether Cal can do so without requiring extra fourth-down attempts."
+          ],
+          "contentStatus": "full",
+          "readTime": "2 min read",
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "outlet": "Balance Sheet / Film",
+          "heroImage": "public/images/bb3b-w01-eff.svg",
+          "playerIds": [
+            "CAL26-001",
+            "CAL26-004",
+            "CAL26-010"
+          ],
+          "recruitIds": []
+        },
+        {
+          "id": "CAL26-W01-3b-finding-answers-before-the-snap",
+          "kicker": "SCHEMATIC ANALYSIS",
+          "headline": "Finding Answers Before the Snap",
+          "author": "@MarcusBellCFB",
+          "deck": "What a quicker, more complementary passing menu could offer a young quarterback; a schematic interpretation, not charted film.",
+          "tag": "Week 1 editorial",
+          "date": "September 5, 2026",
+          "body": [
+            "The Bears threw the ball 48 times at UCLA. Sagapolutele completed 33 of those attempts for 276 yards and two touchdowns. The completion rate was respectable, but the average gain was 5.75 yards per attempt, and he threw two interceptions.",
+            "One way to interpret the problem is to ask how much work the quarterback has to perform after the snap. Motion, shifts and defined quick-game options can help an offense gather information or create an easier initial read. In principle, moving a receiver across the formation can give clues about how defenders travel with eligible receivers. It can also alter a run fit. These are general schematic tools, not claims that a particular UCLA snap unfolded in a specific way.",
+            "A quicker pass does not automatically mean a more efficient pass. If the offense consistently throws short of the sticks, the receiver must still create yards or the team has to convert another down. Nor does pre-snap motion guarantee the quarterback will identify coverage correctly. The concepts need to be tied together so that each action presents a credible alternative to the previous one.",
+            "Cal has players who could fit a complementary structure. Strong is producing as the primary outside target, Hendricks offers another receiving option and the tight ends demonstrated their value against Virginia. Mohammed can help in both phases. The recorded production supports their involvement; actual alignment and route frequencies are unavailable.",
+            "The broader objective is an offense that gives JKS repeatable answers without removing his ability to attack downfield. That is a more meaningful target than simply lowering the number of passes he attempts."
+          ],
+          "contentStatus": "full",
+          "readTime": "2 min read",
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "outlet": "Fourth & Field",
+          "heroImage": "public/images/bb3b-w01-scheme.svg",
+          "playerIds": [
+            "CAL26-001",
+            "CAL26-010",
+            "CAL26-011"
+          ],
+          "recruitIds": []
+        },
+        {
+          "id": "CAL26-W01-3b-finding-ian-strong",
+          "kicker": "PLAYER FEATURE",
+          "headline": "Finding Ian Strong",
+          "author": "@NinaTorresCFB",
+          "deck": "A 13-catch, 176-yard performance in Pasadena gives the senior receiver a clear role in the offense.",
+          "tag": "Week 1 editorial",
+          "date": "September 5, 2026",
+          "body": [
+            "PASADENA — Ian Strong went from four catches for 43 yards in the season opener to 13 receptions, 176 yards and a touchdown against UCLA. California lost both games, but its senior receiver took a considerable step toward becoming the clear focal point of the passing offense.",
+            "Strong accounted for 63.8% of the Bears' passing yardage on Saturday. His 50-yard long reception was an example of the explosive production Cal needs. Over two games, he has 17 catches for 219 yards and a touchdown. At that volume, his role is already more than a preseason projection.",
+            "The preseason discussion around Strong centered on a wider route tree and development toward the professional game. A big receiving total does not prove that expansion has occurred. We would need route-level evidence to know how he produced the catches, whether he was creating separation consistently, and how he handled different coverages. What can be said is that Sagapolutele and Strong generated a large portion of the team's offense together.",
+            "That prominence also raises an offensive question. Other receivers and tight ends need opportunities to make defenses account for the entire formation. Cal's offense cannot be judged solely by the performance of its top receiver, particularly after a game in which the team scored only 14 points.",
+            "Strong's individual showing deserves its own headline. He gave California a genuine bright spot in Pasadena. The challenge now is to keep his production from becoming an isolated success amid another stalled offense."
+          ],
+          "contentStatus": "full",
+          "readTime": "2 min read",
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "outlet": "The Berkeley Beat",
+          "heroImage": "public/images/bb3b-w01-strong.svg",
+          "playerIds": [
+            "CAL26-010",
+            "CAL26-001"
+          ],
+          "recruitIds": []
+        },
+        {
+          "id": "CAL26-W01-3b-the-problem-up-front",
+          "kicker": "POSITION-GROUP ANALYSIS",
+          "headline": "The Problem Up Front",
+          "author": "@CalFilmRoom",
+          "deck": "With only 100 net rushing yards through two games, the Bears must address their blocking and run-game efficiency.",
+          "tag": "Week 1 editorial",
+          "date": "September 5, 2026",
+          "body": [
+            "California averaged 1.61 net yards per rushing attempt across the opening two games: 100 yards on 62 attempts. At UCLA the team had 53 yards on 35 carries. Adam Mohammed himself managed 57 on 27 carries. Those are uncomfortable numbers regardless of the amount of yardage produced through the air.",
+            "The offensive line is part of the evaluation, but the team figures cannot isolate its responsibility. Run design, defensive alignment, blocking assignments, quarterback decisions and the runner's reads all affect a rushing play. A team net rushing total also incorporates losses that are not conventional running-back carries.",
+            "One personnel note is concrete. True freshman Daniel McMorris made his first documented start at right tackle in place of Jacob Arop. The recorded line credits McMorris with a pancake and no sacks allowed. That is an encouraging result in the available statistics, not proof that the freshman surrendered zero pressures or won every individual matchup. A decision about his future eligibility or a permanent starting role has not been established.",
+            "The Bears' offensive problems also show up when they have to sustain protection over long drives. Sagapolutele attempted 89 passes in two games. His four interceptions are not all assignable to the protection. No pressure chart is available to support such a claim.",
+            "The next useful evidence will come from more sustainable early-down gains and a smaller share of possessions requiring difficult conversions. If that starts to change, the evaluation of the front will have a firmer basis than either the final rushing total or a single player's stat line."
+          ],
+          "contentStatus": "full",
+          "readTime": "2 min read",
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "outlet": "Balance Sheet / Film",
+          "heroImage": "public/images/bb3b-w01-line.svg",
+          "playerIds": [
+            "CAL26-020",
+            "CAL26-021",
+            "CAL26-022",
+            "CAL26-023",
+            "CAL26-024",
+            "CAL26-033"
+          ],
+          "recruitIds": []
+        },
+        {
+          "id": "CAL26-W01-3b-how-long-does-it-take",
+          "kicker": "OPINION",
+          "headline": "How Long Does It Take?",
+          "author": "@BayAreaSportsGuy",
+          "deck": "After two losses, patience is no longer the same as ignoring the scoreboard.",
+          "tag": "Week 1 editorial",
+          "date": "September 5, 2026",
+          "body": [
+            "Two weeks in, the question has changed a little. After Virginia it was reasonable to ask for patience with a new offense. After Pasadena, Cal has lost two games in which there were legitimate reasons to think it could have been more competitive late.",
+            "There are 673 offensive yards to point to, and just 35 points. There is a quarterback who completed 57 passes for 573 yards, but threw four interceptions. A senior receiver caught 13 balls at UCLA, and that performance still wasn't enough to get the second-half offense on the board. This isn't a talent-free unit. It is a unit with problems converting its talent into consistent results.",
+            "I'm not interested in a deadline for an offensive coordinator based on two games. A system takes time to install. But I am interested in how much of the problem carries over from week to week. Against Virginia, the run game and down-and-distance management were the public points of emphasis. Against UCLA, the rushing output remained very low and Cal lost the turnover margin. Some of the same concerns remain.",
+            "There is a difference between being patient with Sagapolutele's development and asking him to shoulder nearly all of the offense. The second thing can work against the first. Better execution on routine downs may make a bigger difference than another impressive passing line.",
+            "Give Mercer credit when the results improve, and ask about the continuing problems until they do. The Bears don't need an argument about whether two games are enough to judge a career. They need a way to turn a useful first quarter into a useful whole game."
+          ],
+          "contentStatus": "full",
+          "readTime": "2 min read",
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "outlet": "Local Radio",
+          "heroImage": "public/images/IMG_4410.webp",
+          "playerIds": [
+            "CAL26-001",
+            "CAL26-004",
+            "CAL26-010"
           ],
           "recruitIds": []
         }
@@ -4207,6 +4791,315 @@
             "headline": "UCLA 20 — CAL 14",
             "sub": "Cal 14/0/0/0 • UCLA 0/17/3/0 • 3 Turnovers"
           },
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "image": null
+        },
+        {
+          "id": "w01-3b-01",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@NinaTorresCFB",
+          "time": "Sep 5",
+          "text": "PASADENA — UCLA 20, Cal 14. Bears led 14–0 after one, then did not score again. Cal falls to 0–2, 0–1 in conference.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [
+            {
+              "handle": "@WestwoodHoopsAndFB",
+              "text": "We'll take it. Enjoyed the first quarter a lot less than the other three.",
+              "time": "Sep 5",
+              "simulated": true
+            },
+            {
+              "handle": "@BerkeleyBlues",
+              "text": "A 14 point lead and nothing after that. Brutal.",
+              "time": "Sep 5",
+              "simulated": true
+            }
+          ],
+          "replyCount": 2,
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "image": null
+        },
+        {
+          "id": "w01-3b-02",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@CalFilmRoom",
+          "time": "Sep 5",
+          "text": "83 plays to 51. 33:07 to 14:53 possession. 329–212 yards. 3–1 giveaways. Plenty of chances to win the game, considerably fewer points.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [
+            {
+              "handle": "@Pac12FilmJunkie",
+              "text": "Turnover margin usually explains quite a bit of these weird box scores.",
+              "time": "Sep 5",
+              "simulated": true
+            },
+            {
+              "handle": "@CalTrenchWatch",
+              "text": "1.5 a carry for the TEAM is a really hard baseline.",
+              "time": "Sep 5",
+              "simulated": true
+            }
+          ],
+          "replyCount": 2,
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "image": null
+        },
+        {
+          "id": "w01-3b-03",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@MarcusBellCFB",
+          "time": "Sep 5",
+          "text": "Ian Strong's 13 catches, 176 yards and a TD in a loss deserve their own discussion. 63.8% of Cal's pass yards. Who can capitalize when the defense adjusts?",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [
+            {
+              "handle": "@BancroftBear",
+              "text": "Thirteen?! Get the other guys going too.",
+              "time": "Sep 5",
+              "simulated": true
+            },
+            {
+              "handle": "@GoldenBearFaithful",
+              "text": "At least we know we've got a legit WR1.",
+              "time": "Sep 5",
+              "simulated": true
+            }
+          ],
+          "replyCount": 2,
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "image": null
+        },
+        {
+          "id": "w01-3b-04",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@OskiAfterDark",
+          "time": "Sep 5",
+          "text": "33 minutes of possession. did the other team charge us rent for the end zone",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "image": null
+        },
+        {
+          "id": "w01-3b-05",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@BerkeleyBlues",
+          "time": "Sep 5",
+          "text": "Not the kind of loss you can chalk up to a new staff and move on from. Had the lead. Had the ball. Finish drives.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "image": null
+        },
+        {
+          "id": "w01-3b-06",
+          "group": "Pac-12",
+          "category": "Pac-12",
+          "handle": "@WestCoastCFB",
+          "time": "Sep 5",
+          "text": "Cal-UCLA is one of those games where the final score tells you more than possession. Bruins 2–0, Bears 0–2. Cal had 21 third-down attempts.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "image": null
+        },
+        {
+          "id": "w01-3b-07",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@CalTrenchWatch",
+          "time": "Sep 5",
+          "text": "McMorris gets his first documented start at RT. 1 pancake, zero sacks credited. Encouraging. That's NOT the same as no pressures allowed.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [
+            {
+              "handle": "@NorthsideBear26",
+              "text": "Let the freshman develop. Don't turn one stat into an official depth chart.",
+              "time": "Sep 5",
+              "simulated": true
+            }
+          ],
+          "replyCount": 1,
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "image": null
+        },
+        {
+          "id": "w01-3b-08",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@StrawberryCynic",
+          "time": "Sep 5",
+          "text": "cal football: dominate the time of possession and let absolutely nobody enjoy it",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "image": null
+        },
+        {
+          "id": "w01-3b-09",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@GoldenBearFaithful",
+          "time": "Sep 5",
+          "text": "Strong was excellent. We aren't short of guys who can play. The offense can't go quiet for 45 minutes though.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "image": null
+        },
+        {
+          "id": "w01-3b-10",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@BayAreaSportsGuy",
+          "time": "Sep 5",
+          "text": "Today's radio question: what matters more going forward, finishing possessions or calling a more balanced game? They may be connected. Cal needs answers to both.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "image": null
+        },
+        {
+          "id": "w01-3b-11",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@TightwadHill1897",
+          "time": "Sep 5",
+          "text": "100 net rushing yards through TWO games. This isn't about wanting 40 carries. Just get something out of the carries we do call.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "image": null
+        },
+        {
+          "id": "w01-3b-12",
+          "group": "Rivals",
+          "category": "Rivals",
+          "handle": "@WestwoodHoopsAndFB",
+          "time": "Sep 5",
+          "text": "2-0. Conference win. Rose Bowl feels a little better tonight.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [
+            {
+              "handle": "@EastBayBear",
+              "text": "Congrats. I'll be thinking about the wasted second half all week.",
+              "time": "Sep 5",
+              "simulated": true
+            }
+          ],
+          "replyCount": 1,
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "image": null
+        },
+        {
+          "id": "w01-3b-13",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@CalFilmRoom",
+          "time": "Sep 5",
+          "text": "JKS through two: 57/89, 573 yards, 2 TD, 4 INT. 64% completion isn't bad, but the drive-killing stats need context and improvement.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "image": null
+        },
+        {
+          "id": "w01-3b-14",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@CalAlumni94",
+          "time": "Sep 5",
+          "text": "Been watching this rivalry a long time. A loss when you had the ball that much always stings.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "image": null
+        },
+        {
+          "id": "w01-3b-15",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@HearstAveRowdy",
+          "time": "Sep 5",
+          "text": "ian strong couldn't have done much more today man",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "image": null
+        },
+        {
+          "id": "w01-3b-16",
+          "group": "Pac-12",
+          "category": "Pac-12",
+          "handle": "@Pac12Saturday",
+          "time": "Sep 5",
+          "text": "Conference opener in the books: UCLA 20, California 14. The Bruins erase a first-quarter 14-point deficit and keep Cal off the board thereafter.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
           "issueId": "CAL26-W01",
           "gameId": "game-325b0e0d4474849f",
           "image": null
@@ -4278,7 +5171,7 @@
       "asOfWeek": 0,
       "phase": "postgame",
       "gameId": "game-6db23d09ab0cfbc5",
-      "coverImage": null,
+      "coverImage": "public/images/ASSET-MERCER-REF-001_Adrian_Mercer_Likeness.jpeg",
       "articles": [
         {
           "id": "CAL26-W00-cover",
@@ -4298,13 +5191,207 @@
           "issueId": "CAL26-W00",
           "gameId": "game-6db23d09ab0cfbc5",
           "outlet": "The Berkeley Beat",
-          "heroImage": null,
+          "heroImage": "public/images/ASSET-MERCER-REF-001_Adrian_Mercer_Likeness.jpeg",
           "playerIds": [
             "CAL26-004",
             "CAL26-016",
             "CAL26-017"
           ],
           "recruitIds": []
+        },
+        {
+          "id": "CAL26-W00-3b-three-touchdowns-one-defeat",
+          "kicker": "PLAYER FEATURE",
+          "headline": "Three Touchdowns, One Defeat",
+          "author": "@NinaTorresCFB",
+          "deck": "Adam Mohammed's 130 scrimmage yards earn a conference honor in an otherwise difficult opener.",
+          "tag": "Week 0 editorial",
+          "date": "August 29, 2026",
+          "body": [
+            "CHARLOTTESVILLE — California did not leave Virginia with a win, but Adam Mohammed left with a distinction: Pac-12 Offensive Player of the Week. The junior running back accounted for all three of Cal's rushing touchdowns in a 33–21 defeat, carried 19 times for 62 yards and caught eight passes for 68 more.",
+            "The receiving line matters almost as much as the touchdowns. Mohammed handled 27 touches and accumulated 130 yards from scrimmage while the Bears' team rushing total was only 47. Individual rushing totals and team net rushing totals are different measures, particularly when sacks are included. His contribution was substantial even when the ground game was not producing a reliable down-to-down advantage.",
+            "Adrian Mercer, Cal's offensive coordinator, expressed confidence in Mohammed's ability to be an every-down back in his postgame interview. He also accepted responsibility for improving the run design and blocking assignments. The award is evidence of a player taking advantage of his opportunities, not evidence that the underlying rushing problems have been solved.",
+            "What California needs from this backfield is more than red-zone production. A useful gain on first down can narrow the playbook problem on third down; a receiving threat can give a young quarterback another outlet. Mohammed has already demonstrated that he can contribute in both areas. The question for the next game is whether the offense can create more favorable situations for him without asking him to carry so much of the workload."
+          ],
+          "contentStatus": "full",
+          "readTime": "2 min read",
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "outlet": "The Berkeley Beat",
+          "heroImage": "public/images/ART-CAL-2026-W00-001-Adam-Mohammed.png",
+          "playerIds": [
+            "CAL26-004"
+          ],
+          "recruitIds": []
+        },
+        {
+          "id": "CAL26-W00-3b-nowhere-to-run",
+          "kicker": "STATISTICAL ANALYSIS",
+          "headline": "Nowhere to Run",
+          "author": "@CalFilmRoom",
+          "deck": "A 47-yard team rushing total and three third-down conversions explain why passing yards weren't enough.",
+          "tag": "Week 0 editorial",
+          "date": "August 29, 2026",
+          "body": [
+            "The first number to examine from Charlottesville is 47. That was California's net rushing yardage, compared with 203 for Virginia. The Bears threw for 297 of their 344 total offensive yards. That is an 86.3% passing-yard share, which describes the output rather than the intent of the play calls.",
+            "A second number is 3-for-12. California moved the chains on just 25% of its third downs. Those figures fit together: inefficient rushing can leave a quarterback facing longer conversion situations, while failed conversions can reduce the opportunity to get the running game established. The box score alone does not show how many particular first-down runs were stuffed or how much of the problem was attributable to blocking versus the call.",
+            "Mohammed's 62 yards on 19 carries (3.26 per carry) were better than the net team figure suggests. He also scored three times. The separation between his output and the team total cautions against treating the result as a simple referendum on the running back.",
+            "From a schematic standpoint, the useful question is whether Cal can make its early-down menu more complementary: a credible run, a quick completion and a way to punish defenders who overplay either option. These are analytical possibilities, not a chart of specific Virginia snaps. Mercer acknowledged the need to improve down-and-distance management afterward.",
+            "Next week's report card should begin with early-down yardage and third-down distance, not just the final rushing total. More manageable situations would let Cal protect its quarterback and retain more of the offense on the call sheet."
+          ],
+          "contentStatus": "full",
+          "readTime": "2 min read",
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "outlet": "Balance Sheet / Film",
+          "heroImage": "public/images/bb3b-w00-balance.svg",
+          "playerIds": [
+            "CAL26-004",
+            "CAL26-001",
+            "CAL26-024"
+          ],
+          "recruitIds": []
+        },
+        {
+          "id": "CAL26-W00-3b-what-jks-showed-in-charlottesville",
+          "kicker": "QUARTERBACK NOTEBOOK",
+          "headline": "What JKS Showed in Charlottesville",
+          "author": "@MarcusBellCFB",
+          "deck": "The sophomore's 297 passing yards reveal promise, but two interceptions and a difficult down-and-distance environment remain.",
+          "tag": "Week 0 editorial",
+          "date": "August 29, 2026",
+          "body": [
+            "Jaron-Keawe Sagapolutele finished his first game under Adrian Mercer 24-of-41 for 297 yards. No passing touchdowns, two interceptions and three sacks. That is not a clean quarterback line. It also isn't a case for dismissing the young passer's performance outright.",
+            "The useful distinction is between moving the offense and finishing possessions. Sagapolutele averaged 7.24 yards per attempt, enough to show that the passing game produced more than a series of empty short completions. California's three third-down conversions in 12 attempts and its 47 net rushing yards made sustaining those possessions considerably harder.",
+            "There were complementary pieces. Dorian Thomas and Mason Mini combined for 114 receiving yards; Mohammed added 68. Those are reliable production facts, but we do not have charted targets or coverage assignments. No claim can be made about exactly which reads were missed or how often Virginia disguised its coverage.",
+            "Mercer publicly backed his sophomore after the game, noting the challenge of learning a new offense and his own responsibility for the run game. That is consistent with his preseason discussion of processing, progression reads and leadership on Inside the Headset. It was never a promise that mistakes would vanish in August.",
+            "The next developmental marker is decision quality as much as yardage. Can Cal stay on schedule often enough to make the quarterback's job less difficult? Can he keep the positive plays while cutting out the giveaways? One game provides some evidence, not a final evaluation."
+          ],
+          "contentStatus": "full",
+          "readTime": "2 min read",
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "outlet": "Fourth & Field",
+          "heroImage": "public/images/bb3b-w00-qb.svg",
+          "playerIds": [
+            "CAL26-001"
+          ],
+          "recruitIds": []
+        },
+        {
+          "id": "CAL26-W00-3b-making-room-for-the-tight-ends",
+          "kicker": "SCHEMATIC ANALYSIS",
+          "headline": "Making Room for the Tight Ends",
+          "author": "@CalFilmRoom",
+          "deck": "Thomas and Mini combine for 114 yards, lending substance to Cal's preseason personnel vision.",
+          "tag": "Week 0 editorial",
+          "date": "August 29, 2026",
+          "body": [
+            "Dorian Thomas caught five passes for 57 yards in Charlottesville. Mason Mini caught two for the same yardage. Together, the tight ends supplied 114 of California's 297 passing yards, or 38.4%. The numbers deserve attention in their own right.",
+            "In his public postgame answer on receiver usage, Mercer said that getting two tight ends onto the field through heavier personnel was a preseason focal point. That is an explanation of the intended approach, not a verified count of the formations used against Virginia. The receiving production shows that both players can contribute.",
+            "A two-tight-end grouping can present interesting problems for a defense. It can threaten a conventional run surface while retaining multiple receiving options and potentially change the matchup at the second level. It also gives a coordinator a choice between keeping an eligible receiver in protection or releasing him into a route. Which of these options California actually used on each snap cannot be established from the box score.",
+            "Thomas and Mini need not do identical jobs. A varied room lets a staff match its personnel to the situation without making every pass concept dependent on the outside receivers. It is equally important not to mistake one productive night for a permanent change in the pecking order. Ian Strong and Chase Hendricks remain part of Mercer's stated plans.",
+            "Watch the distribution as the schedule progresses. If the tight ends continue to produce while the outside receivers find consistency, the passing game should be less dependent on any single matchup. That would be a useful development for Sagapolutele and a young offense."
+          ],
+          "contentStatus": "full",
+          "readTime": "2 min read",
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "outlet": "Balance Sheet / Film",
+          "heroImage": "public/images/bb3b-w00-te.svg",
+          "playerIds": [
+            "CAL26-016",
+            "CAL26-017",
+            "CAL26-001"
+          ],
+          "recruitIds": []
+        },
+        {
+          "id": "CAL26-W00-3b-one-game-isn-t-a-verdict",
+          "kicker": "OPINION",
+          "headline": "One Game Isn’t a Verdict",
+          "author": "@BayAreaSportsGuy",
+          "deck": "No one should excuse the mistakes, but one road game cannot settle the entire season.",
+          "tag": "Week 0 editorial",
+          "date": "August 29, 2026",
+          "body": [
+            "I understand the frustration. California had a competitive game entering the fourth quarter and still lost by 12. Three conversions on third down will not win many Saturdays. The run game has to be better, and the two interceptions count just as much as the 297 passing yards.",
+            "What I don't understand is the desire to decide after one outing whether Adrian Mercer is the right offensive coordinator. There is a fairly large difference between criticizing a call, assessing a game plan and concluding that an entire approach cannot work. We have enough information to do the first two carefully. The third takes longer.",
+            "There were bright spots that matter beyond the score. Mohammed produced three touchdowns. The tight ends accounted for more than a third of the passing yards. Sagapolutele was able to generate yardage even without a productive team rushing attack. Those facts don't erase the result. They make it reasonable to expect the staff to have some things worth keeping.",
+            "Mercer's public willingness to accept responsibility is welcome. It isn't a substitute for correcting the problems, either. At UCLA, I want to see fewer situations where the quarterback has to make a difficult play merely to keep a possession alive. I want to see running lanes and a more coherent answer after a negative play.",
+            "The standard should be improvement that shows up in the football, not a better speech afterward. Give the new coordinator room to make that improvement. Be prepared to ask harder questions if it doesn't arrive."
+          ],
+          "contentStatus": "full",
+          "readTime": "2 min read",
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "outlet": "Local Radio",
+          "heroImage": "public/images/IMG_4410.webp",
+          "playerIds": [
+            "CAL26-001",
+            "CAL26-004"
+          ],
+          "recruitIds": []
+        },
+        {
+          "id": "CAL26-W00-archive-a-loss-but-not-a-lost-cause",
+          "kicker": "ARCHIVE • EDITORIAL",
+          "headline": "A loss, but not a lost cause",
+          "author": "@NinaTorresCFB",
+          "deck": "Recovered from the original Week 0 public creative-edition archive.",
+          "date": "August 29, 2026",
+          "tag": "Original archived publication",
+          "body": [
+            "Adrian Mercer's first game as California's offensive coordinator offered a glimpse of the offense he hopes to build and a reminder of how much work remains.",
+            "In a 33–21 loss at Virginia, the Golden Bears produced 297 passing yards but converted only three of twelve third downs. Their running game generated just 47 net yards.",
+            "The exception was Adam Mohammed, whose three rushing touchdowns and 130 scrimmage yards earned him Pac-12 Offensive Player of the Week.",
+            "Perhaps the most telling moment came afterward. Mercer publicly supported his sophomore quarterback while accepting responsibility for putting the offense in difficult situations.",
+            "> I have to do better scheming  the run game and putting our guys in better position to execute",
+            "California has identified some promising offensive pieces. Its next challenge is making those pieces work together consistently."
+          ],
+          "contentStatus": "full",
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "outlet": "The Berkeley Beat",
+          "playerIds": [
+            "CAL26-001",
+            "CAL26-004"
+          ],
+          "recruitIds": [],
+          "heroImage": "public/images/ASSET-MERCER-REF-001_Adrian_Mercer_Likeness.jpeg"
+        },
+        {
+          "id": "CAL26-W00-archive-the-first-lesson",
+          "kicker": "ARCHIVE • EDITORIAL",
+          "headline": "The First Lesson",
+          "author": "@NinaTorresCFB",
+          "deck": "Recovered from the original Week 0 public creative-edition archive.",
+          "date": "August 29, 2026",
+          "tag": "Original archived publication",
+          "body": [
+            "There is a particular vulnerability in being a first-time playcaller. Every decision that once existed on a whiteboard suddenly has consequences.",
+            "Adrian Mercer experienced that reality in Charlottesville.",
+            "California's new offensive coordinator spent much of his first postgame press conference discussing what he could have done differently. Not what his quarterback should have done differently. Not what his offensive line failed to execute. Himself.",
+            "His admission that he occasionally found himself thinking several plays ahead was perhaps the most revealing moment of the evening.",
+            "Football rewards anticipation. But it also punishes coaches who become so invested in what they want to call next that they neglect what the current situation demands.",
+            "California's three third-down conversions on twelve attempts serve as a numerical reminder of that lesson.",
+            "> I need to be better prioritizing the down and distance",
+            "There were moments worth celebrating. Adam Mohammed emerged as a legitimate offensive centerpiece. The tight end room demonstrated its potential. Sagapolutele moved the football through the air despite the offense's struggles.",
+            "But Mercer understands that promising individual performances cannot substitute for a functioning collective.",
+            "What we learned tonight wasn't necessarily that California has the wrong offensive philosophy. We learned that its coordinator is still discovering how to implement it under pressure.",
+            "The first chapter of this career will be remembered as a loss.",
+            "What Mercer does with the lessons from it will determine how important that loss ultimately becomes."
+          ],
+          "contentStatus": "full",
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "outlet": "The Berkeley Beat",
+          "playerIds": [
+            "CAL26-001",
+            "CAL26-004"
+          ],
+          "recruitIds": [],
+          "heroImage": "public/images/bb3b-w00-balance.svg"
         }
       ],
       "socialPosts": [
@@ -4335,6 +5422,329 @@
             "homeTeam": "VIRGINIA",
             "homeScore": 33
           },
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "image": null
+        },
+        {
+          "id": "w00-3b-01",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@NinaTorresCFB",
+          "time": "Aug 29",
+          "text": "Final in Charlottesville: Virginia 33, Cal 21. Cal was within three entering the fourth. The Bears finish 3/12 on third down and 0–1.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [
+            {
+              "handle": "@BerkeleyBlues",
+              "text": "The third-down number is what worries me. Four quarters of that won't work.",
+              "time": "Aug 29",
+              "simulated": true
+            },
+            {
+              "handle": "@GoldenBearFaithful",
+              "text": "Still in it going to the fourth on the road. Clean up the mistakes.",
+              "time": "Aug 29",
+              "simulated": true
+            }
+          ],
+          "replyCount": 2,
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "image": null
+        },
+        {
+          "id": "w00-3b-02",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@CalFilmRoom",
+          "time": "Aug 29",
+          "text": "Passing yards: 297. Net rushing yards: 47. Third down: 3/12. Hard to build a repeatable offense when you're constantly asking the pass game to bail out the rest.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [
+            {
+              "handle": "@CalTrenchWatch",
+              "text": "Would love the actual early-down split, not just the overall number.",
+              "time": "Aug 29",
+              "simulated": true
+            },
+            {
+              "handle": "@Pac12FilmJunkie",
+              "text": "Yep. Can't assign those 47 entirely to the backs or OL.",
+              "time": "Aug 29",
+              "simulated": true
+            }
+          ],
+          "replyCount": 2,
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "image": null
+        },
+        {
+          "id": "w00-3b-03",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@GoldenBearWire",
+          "time": "Aug 29",
+          "text": "Adam Mohammed earns Pac-12 Offensive Player of the Week honors after 62 rushing yards, 68 receiving yards and three rushing TDs in the opener.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [
+            {
+              "handle": "@BlueGoldMom",
+              "text": "Congratulations Adam! Lots to be proud of even after a loss.",
+              "time": "Aug 29",
+              "simulated": true
+            }
+          ],
+          "replyCount": 1,
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "image": null
+        },
+        {
+          "id": "w00-3b-04",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@MarcusBellCFB",
+          "time": "Aug 29",
+          "text": "JKS: 24/41, 297, 0 TD, 2 INT. There's a difference between an inconsistent game and a quarterback lacking the tools. Cal needs to get him more favorable downs.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [
+            {
+              "handle": "@BerkeleyBlues",
+              "text": "Four quarters isn't enough to judge him. Two picks still can't happen.",
+              "time": "Aug 29",
+              "simulated": true
+            },
+            {
+              "handle": "@NorthsideBear26",
+              "text": "I want an actual run game before we start making this about 3.",
+              "time": "Aug 29",
+              "simulated": true
+            }
+          ],
+          "replyCount": 2,
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "image": null
+        },
+        {
+          "id": "w00-3b-05",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@StrawberrySection",
+          "time": "Aug 29",
+          "text": "up late for a road loss. gonna be a long semester if every game feels like that.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [
+            {
+              "handle": "@HearstAveRowdy",
+              "text": "See you at the next one anyway lol",
+              "time": "Aug 29",
+              "simulated": true
+            }
+          ],
+          "replyCount": 1,
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "image": null
+        },
+        {
+          "id": "w00-3b-06",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@OskiAfterDark",
+          "time": "Aug 29",
+          "text": "47 net rushing yards. that is one very long walk from my apartment to class.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [
+            {
+              "handle": "@CalMemeLab",
+              "text": "The sidewalks had better blocking",
+              "time": "Aug 29",
+              "simulated": true
+            }
+          ],
+          "replyCount": 1,
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "image": null
+        },
+        {
+          "id": "w00-3b-07",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@BerkeleyBlues",
+          "time": "Aug 29",
+          "text": "Mercer taking responsibility is good. But I need to see what changes when we get into 3rd and long next week. Don't want the same conversation in September.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "image": null
+        },
+        {
+          "id": "w00-3b-08",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@GoldenBearFaithful",
+          "time": "Aug 29",
+          "text": "Mohammed was giving us something every time he touched it. There's a foundation here. Week zero, not week twelve.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "image": null
+        },
+        {
+          "id": "w00-3b-09",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@CalTrenchWatch",
+          "time": "Aug 29",
+          "text": "Not blaming 33 on the offense, but 47 net on the ground makes those 41 QB attempts feel pretty predictable. Need the carry splits.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "image": null
+        },
+        {
+          "id": "w00-3b-10",
+          "group": "Pac-12",
+          "category": "Pac-12",
+          "handle": "@WestCoastCFB",
+          "time": "Aug 29",
+          "text": "Cal's first game in the Mercer era: 344 yards and 21 points. Virginia ran for 203 and was 10-of-15 on third down. That's the other side of this result.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "image": null
+        },
+        {
+          "id": "w00-3b-11",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@TightwadHill1897",
+          "time": "Aug 29",
+          "text": "Three third-down conversions. Same old feeling leaving the TV on too long after a Cal game.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "image": null
+        },
+        {
+          "id": "w00-3b-12",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@ElenaParkRecruits",
+          "time": "Aug 29",
+          "text": "Worth revisiting our preseason Inside the Headset episode: Mercer talked about QB development and not making JKS responsible for every play. Week 0 puts that question in context.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "image": null
+        },
+        {
+          "id": "w00-3b-13",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@CalFilmRoom",
+          "time": "Aug 29",
+          "text": "Thomas 5/57, Mini 2/57. 114 combined yards, 38.4% of Cal's pass output. That's a useful personnel story regardless of the score.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "image": null
+        },
+        {
+          "id": "w00-3b-14",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@BancroftBear",
+          "time": "Aug 29",
+          "text": "27 touches for 130 from scrimmage is a hell of a day. Glad Mo got the award.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "image": null
+        },
+        {
+          "id": "w00-3b-15",
+          "group": "Rivals",
+          "category": "Rivals",
+          "handle": "@FarmFaithful",
+          "time": "Aug 29",
+          "text": "Cal football already doing its part to make the fall semester stressful.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [
+            {
+              "handle": "@EastBayBear",
+              "text": "Come back during Big Game week.",
+              "time": "Aug 29",
+              "simulated": true
+            }
+          ],
+          "replyCount": 1,
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "image": null
+        },
+        {
+          "id": "w00-3b-16",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@CalBandDad",
+          "time": "Aug 29",
+          "text": "Disappointed but not writing off August. Hope the kids get a good week of practice before Pasadena.",
+          "likes": 0,
+          "reposts": 0,
+          "views": "—",
+          "replies": [],
+          "replyCount": 0,
           "issueId": "CAL26-W00",
           "gameId": "game-6db23d09ab0cfbc5",
           "image": null
@@ -4467,7 +5877,10 @@
       "owners": [
         "@CoachMercer_Cal",
         "CAL26-PRE",
-        "CAL26-PRE-cover"
+        "CAL26-PRE-cover",
+        "CAL26-W00-cover",
+        "CAL26-W00-archive-a-loss-but-not-a-lost-cause",
+        "CAL26-W00"
       ]
     },
     {
@@ -4720,7 +6133,9 @@
       "path": "public/images/IMG_4410.webp",
       "owners": [
         "@GoCA_StudentSec",
-        "heritage"
+        "heritage",
+        "CAL26-W00-3b-one-game-isn-t-a-verdict",
+        "CAL26-W01-3b-how-long-does-it-take"
       ],
       "caption": "Cal fan section"
     },
@@ -4922,7 +6337,95 @@
       "path": "public/images/12DD9463-F107-4EBE-829B-95E77AD38091.jpeg",
       "owners": [
         "CAL26-W02",
-        "CAL26-W02-cover"
+        "CAL26-W02-cover",
+        "CAL26-W02-3b-a-quarterback-coming-into-focus"
+      ]
+    },
+    {
+      "id": "asset-29b092eb20487010",
+      "path": "public/images/bb3b-w01-score.svg",
+      "owners": [
+        "CAL26-W01-cover",
+        "CAL26-W01"
+      ]
+    },
+    {
+      "id": "asset-b0da30afed5ced41",
+      "path": "public/images/ART-CAL-2026-W00-001-Adam-Mohammed.png",
+      "owners": [
+        "CAL26-W00-3b-three-touchdowns-one-defeat"
+      ]
+    },
+    {
+      "id": "asset-93074fd03701de58",
+      "path": "public/images/bb3b-w00-balance.svg",
+      "owners": [
+        "CAL26-W00-3b-nowhere-to-run",
+        "CAL26-W00-archive-the-first-lesson"
+      ]
+    },
+    {
+      "id": "asset-00c82f9d9b88cb35",
+      "path": "public/images/bb3b-w00-qb.svg",
+      "owners": [
+        "CAL26-W00-3b-what-jks-showed-in-charlottesville"
+      ]
+    },
+    {
+      "id": "asset-8286a53d14902955",
+      "path": "public/images/bb3b-w00-te.svg",
+      "owners": [
+        "CAL26-W00-3b-making-room-for-the-tight-ends"
+      ]
+    },
+    {
+      "id": "asset-270d2cb120fcca63",
+      "path": "public/images/bb3b-w01-eff.svg",
+      "owners": [
+        "CAL26-W01-3b-the-offense-between-the-twenties"
+      ]
+    },
+    {
+      "id": "asset-ec950bc77b69c0a3",
+      "path": "public/images/bb3b-w01-scheme.svg",
+      "owners": [
+        "CAL26-W01-3b-finding-answers-before-the-snap"
+      ]
+    },
+    {
+      "id": "asset-066623126b92d23a",
+      "path": "public/images/bb3b-w01-strong.svg",
+      "owners": [
+        "CAL26-W01-3b-finding-ian-strong"
+      ]
+    },
+    {
+      "id": "asset-a139a52affc240f5",
+      "path": "public/images/bb3b-w01-line.svg",
+      "owners": [
+        "CAL26-W01-3b-the-problem-up-front"
+      ]
+    },
+    {
+      "id": "asset-5179deb6a3293d21",
+      "path": "public/images/bb3b-w02-strong.svg",
+      "owners": [
+        "CAL26-W02-3b-the-strong-connection"
+      ]
+    },
+    {
+      "id": "asset-c029f36a0fb67eb2",
+      "path": "public/images/bb3b-w02-split.svg",
+      "owners": [
+        "CAL26-W02-3b-how-much-can-we-take-from-this",
+        "CAL26-W02-3b-the-other-half-of-the-offense"
+      ]
+    },
+    {
+      "id": "asset-116c681ba1a5487e",
+      "path": "public/images/bb3b-w02-preview.svg",
+      "owners": [
+        "CAL26-W02-3b-now-comes-the-test"
       ]
     }
   ],
@@ -18030,6 +19533,1394 @@
         "sourceId": "cal-guide-2026",
         "subject": "Series record for Stanford",
         "note": "Official table 51–66–11 used; accompanying guide note about win streak appears inconsistent with 2025 final. Only aggregates imported."
+      }
+    ]
+  },
+  "editorial": {
+    "version": 1,
+    "topics": [
+      {
+        "id": "mercer",
+        "title": "The Mercer Era"
+      },
+      {
+        "id": "jks",
+        "title": "JKS Development"
+      },
+      {
+        "id": "run-game",
+        "title": "The Running Game"
+      },
+      {
+        "id": "protection",
+        "title": "Offensive Line Development"
+      },
+      {
+        "id": "strong",
+        "title": "Ian Strong’s Season"
+      },
+      {
+        "id": "mohammed",
+        "title": "Adam Mohammed"
+      },
+      {
+        "id": "tight-ends",
+        "title": "Tight End Room"
+      },
+      {
+        "id": "efficiency",
+        "title": "Finishing Drives"
+      },
+      {
+        "id": "virginia",
+        "title": "Virginia • Week 0"
+      },
+      {
+        "id": "ucla",
+        "title": "UCLA • Week 1"
+      },
+      {
+        "id": "fcs-west",
+        "title": "FCS West • Week 2"
+      },
+      {
+        "id": "arizona",
+        "title": "Arizona • Week 3"
+      },
+      {
+        "id": "recruiting",
+        "title": "Recruiting the Trenches"
+      },
+      {
+        "id": "conference",
+        "title": "Pac-12 Watch"
+      },
+      {
+        "id": "heritage",
+        "title": "California Football History"
+      }
+    ],
+    "articles": [
+      {
+        "articleId": "CAL26-W03-MID-cover",
+        "issueId": "CAL26-W03-MID",
+        "format": "Cover story",
+        "classification": "original archive",
+        "topicIds": [
+          "mercer",
+          "arizona",
+          "jks"
+        ],
+        "principal": false
+      },
+      {
+        "articleId": "CAL26-A06",
+        "issueId": "CAL26-W03-MID",
+        "format": "Recruiting report",
+        "classification": "original archive",
+        "topicIds": [
+          "recruiting"
+        ],
+        "principal": false
+      },
+      {
+        "articleId": "CAL26-A03",
+        "issueId": "CAL26-W03-MID",
+        "format": "Film notebook",
+        "classification": "original archive",
+        "topicIds": [
+          "strong",
+          "jks",
+          "protection"
+        ],
+        "principal": false
+      },
+      {
+        "articleId": "CAL26-W02-cover",
+        "issueId": "CAL26-W02",
+        "format": "Cover story",
+        "classification": "original archive",
+        "topicIds": [
+          "fcs-west",
+          "jks",
+          "strong"
+        ],
+        "principal": true,
+        "assetId": "asset-04a8725907a7e4b4"
+      },
+      {
+        "articleId": "CAL26-W01-cover",
+        "issueId": "CAL26-W01",
+        "format": "Cover story",
+        "classification": "original archive",
+        "topicIds": [
+          "ucla",
+          "mercer",
+          "efficiency",
+          "strong"
+        ],
+        "principal": true,
+        "assetId": "asset-29b092eb20487010"
+      },
+      {
+        "articleId": "CAL26-W00-cover",
+        "issueId": "CAL26-W00",
+        "format": "Cover story",
+        "classification": "original archive",
+        "topicIds": [
+          "mercer",
+          "virginia",
+          "run-game",
+          "jks"
+        ],
+        "principal": true,
+        "assetId": "asset-a18b889e16ca893f",
+        "archiveVersion": [
+          "### A Blueprint Under Pressure\n**By Nina Torres — The Berkeley Beat**",
+          "*CHARLOTTESVILLE —* Three points separated California and Virginia entering the fourth quarter. Fifteen minutes remained for Adrian Mercer to turn his coaching debut into a memorable road victory.",
+          "Instead, Virginia scored 16 fourth-quarter points, handing California a 33–21 defeat and leaving its new offensive coordinator with his first major examination.",
+          "There were encouraging signs. California produced 297 passing yards, its tight ends emerged as legitimate receiving threats, and Adam Mohammed delivered a conference award-winning performance.",
+          "But the Golden Bears converted only three third downs. Jaron-Keawe Sagapolutele threw two interceptions. The team finished with just 47 rushing yards.",
+          "Before kickoff, Mercer told The Saturday Report:",
+          "> Confidence, playing with poise and direction mistakes will happen its first game of the season but trust the process trust theirselves and trust us",
+          "Those words carry considerably more weight now.",
+          "Mercer's first week as a California coordinator ends not with celebration, but with a question about how quickly his offense can translate its potential into consistent execution."
+        ],
+        "archiveSource": "The Saturday Report, Issue 002 • original lead feature, recovered from Week 0 public creative-edition archive"
+      },
+      {
+        "articleId": "CAL26-PRE-cover",
+        "issueId": "CAL26-PRE",
+        "format": "Cover story",
+        "classification": "original archive",
+        "topicIds": [
+          "mercer",
+          "jks",
+          "recruiting"
+        ],
+        "principal": false,
+        "assetId": "asset-a18b889e16ca893f"
+      },
+      {
+        "articleId": "CAL26-W00-3b-three-touchdowns-one-defeat",
+        "issueId": "CAL26-W00",
+        "format": "Player feature",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "mohammed",
+          "run-game",
+          "virginia"
+        ],
+        "principal": true,
+        "assetId": "asset-b0da30afed5ced41"
+      },
+      {
+        "articleId": "CAL26-W00-3b-nowhere-to-run",
+        "issueId": "CAL26-W00",
+        "format": "Statistical analysis",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "run-game",
+          "mercer",
+          "virginia"
+        ],
+        "principal": true,
+        "assetId": "asset-93074fd03701de58"
+      },
+      {
+        "articleId": "CAL26-W00-3b-what-jks-showed-in-charlottesville",
+        "issueId": "CAL26-W00",
+        "format": "Quarterback notebook",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "jks",
+          "mercer",
+          "virginia"
+        ],
+        "principal": true,
+        "assetId": "asset-00c82f9d9b88cb35"
+      },
+      {
+        "articleId": "CAL26-W00-3b-making-room-for-the-tight-ends",
+        "issueId": "CAL26-W00",
+        "format": "Schematic analysis",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "tight-ends",
+          "mercer",
+          "virginia"
+        ],
+        "principal": true,
+        "assetId": "asset-8286a53d14902955"
+      },
+      {
+        "articleId": "CAL26-W00-3b-one-game-isn-t-a-verdict",
+        "issueId": "CAL26-W00",
+        "format": "Opinion",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "mercer",
+          "run-game",
+          "jks",
+          "virginia"
+        ],
+        "principal": true,
+        "assetId": "asset-7ab7b989f89b88c7"
+      },
+      {
+        "articleId": "CAL26-W01-3b-the-offense-between-the-twenties",
+        "issueId": "CAL26-W01",
+        "format": "Statistical analysis",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "efficiency",
+          "run-game",
+          "ucla"
+        ],
+        "principal": true,
+        "assetId": "asset-270d2cb120fcca63"
+      },
+      {
+        "articleId": "CAL26-W01-3b-finding-answers-before-the-snap",
+        "issueId": "CAL26-W01",
+        "format": "Schematic analysis",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "mercer",
+          "efficiency",
+          "jks",
+          "ucla"
+        ],
+        "principal": true,
+        "assetId": "asset-ec950bc77b69c0a3"
+      },
+      {
+        "articleId": "CAL26-W01-3b-finding-ian-strong",
+        "issueId": "CAL26-W01",
+        "format": "Player feature",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "strong",
+          "jks",
+          "ucla"
+        ],
+        "principal": true,
+        "assetId": "asset-066623126b92d23a"
+      },
+      {
+        "articleId": "CAL26-W01-3b-the-problem-up-front",
+        "issueId": "CAL26-W01",
+        "format": "Position-group analysis",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "protection",
+          "run-game",
+          "ucla"
+        ],
+        "principal": true,
+        "assetId": "asset-a139a52affc240f5"
+      },
+      {
+        "articleId": "CAL26-W01-3b-how-long-does-it-take",
+        "issueId": "CAL26-W01",
+        "format": "Opinion",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "mercer",
+          "efficiency",
+          "ucla"
+        ],
+        "principal": true,
+        "assetId": "asset-7ab7b989f89b88c7"
+      },
+      {
+        "articleId": "CAL26-W02-3b-a-quarterback-coming-into-focus",
+        "issueId": "CAL26-W02",
+        "format": "Quarterback notebook",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "jks",
+          "mercer",
+          "fcs-west"
+        ],
+        "principal": true,
+        "assetId": "asset-04a8725907a7e4b4"
+      },
+      {
+        "articleId": "CAL26-W02-3b-the-strong-connection",
+        "issueId": "CAL26-W02",
+        "format": "Player feature",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "strong",
+          "jks",
+          "fcs-west"
+        ],
+        "principal": true,
+        "assetId": "asset-5179deb6a3293d21"
+      },
+      {
+        "articleId": "CAL26-W02-3b-how-much-can-we-take-from-this",
+        "issueId": "CAL26-W02",
+        "format": "Statistical analysis",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "efficiency",
+          "run-game",
+          "fcs-west"
+        ],
+        "principal": true,
+        "assetId": "asset-c029f36a0fb67eb2"
+      },
+      {
+        "articleId": "CAL26-W02-3b-the-other-half-of-the-offense",
+        "issueId": "CAL26-W02",
+        "format": "Position-group analysis",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "run-game",
+          "mohammed",
+          "fcs-west"
+        ],
+        "principal": true,
+        "assetId": "asset-c029f36a0fb67eb2"
+      },
+      {
+        "articleId": "CAL26-W02-3b-now-comes-the-test",
+        "issueId": "CAL26-W02",
+        "format": "Matchup preview",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "arizona",
+          "mercer",
+          "efficiency",
+          "jks"
+        ],
+        "principal": true,
+        "assetId": "asset-116c681ba1a5487e"
+      },
+      {
+        "articleId": "CAL26-W00-archive-a-loss-but-not-a-lost-cause",
+        "issueId": "CAL26-W00",
+        "format": "Editorial",
+        "classification": "original archive",
+        "topicIds": [
+          "mercer",
+          "virginia"
+        ],
+        "principal": false,
+        "assetId": "asset-a18b889e16ca893f"
+      },
+      {
+        "articleId": "CAL26-W00-archive-the-first-lesson",
+        "issueId": "CAL26-W00",
+        "format": "Editorial",
+        "classification": "original archive",
+        "topicIds": [
+          "mercer",
+          "efficiency",
+          "virginia"
+        ],
+        "principal": false,
+        "assetId": "asset-93074fd03701de58"
+      }
+    ],
+    "posts": [
+      {
+        "postId": "w03-meme-oregon",
+        "issueId": "CAL26-W03-MID",
+        "classification": "original archive",
+        "topicIds": [
+          "conference",
+          "recruiting"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w03-meme-hotseat",
+        "issueId": "CAL26-W03-MID",
+        "classification": "original archive",
+        "topicIds": [
+          "mercer"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w03-hayes-davis",
+        "issueId": "CAL26-W03-MID",
+        "classification": "original archive",
+        "topicIds": [
+          "recruiting"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w03-pff-strong",
+        "issueId": "CAL26-W03-MID",
+        "classification": "original archive",
+        "topicIds": [
+          "strong",
+          "arizona"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w03-josh-pate-oregon",
+        "issueId": "CAL26-W03-MID",
+        "classification": "original archive",
+        "topicIds": [
+          "conference",
+          "arizona"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w03-bruce-feldman-jks",
+        "issueId": "CAL26-W03-MID",
+        "classification": "original archive",
+        "topicIds": [
+          "jks",
+          "arizona"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w03-raines-top5",
+        "issueId": "CAL26-W03-MID",
+        "classification": "original archive",
+        "topicIds": [
+          "recruiting"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w03-rushing-context",
+        "issueId": "CAL26-W03-MID",
+        "classification": "original archive",
+        "topicIds": [
+          "run-game"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w03-pac12-snapshot",
+        "issueId": "CAL26-W03-MID",
+        "classification": "original archive",
+        "topicIds": [
+          "conference"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w03-matchup-card",
+        "issueId": "CAL26-W03-MID",
+        "classification": "original archive",
+        "topicIds": [
+          "arizona",
+          "jks"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w03-quote-card",
+        "issueId": "CAL26-W03-MID",
+        "classification": "original archive",
+        "topicIds": [
+          "mercer",
+          "efficiency"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w03-national-card",
+        "issueId": "CAL26-W03-MID",
+        "classification": "original archive",
+        "topicIds": [
+          "conference"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w02-team-final",
+        "issueId": "CAL26-W02",
+        "classification": "original archive",
+        "topicIds": [
+          "fcs-west",
+          "jks"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w01-final",
+        "issueId": "CAL26-W01",
+        "classification": "original archive",
+        "topicIds": [
+          "ucla",
+          "efficiency"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w00-ova-comp",
+        "issueId": "CAL26-W00",
+        "classification": "original archive",
+        "topicIds": [
+          "virginia",
+          "mohammed"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "pre-headset",
+        "issueId": "CAL26-PRE",
+        "classification": "original archive",
+        "topicIds": [
+          "mercer",
+          "jks"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w00-3b-01",
+        "issueId": "CAL26-W00",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "virginia",
+          "mercer"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w00-3b-02",
+        "issueId": "CAL26-W00",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "run-game",
+          "efficiency",
+          "virginia"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w00-3b-03",
+        "issueId": "CAL26-W00",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "mohammed",
+          "virginia"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w00-3b-04",
+        "issueId": "CAL26-W00",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "jks",
+          "virginia"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w00-3b-05",
+        "issueId": "CAL26-W00",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "virginia"
+        ],
+        "sentiment": "negative",
+        "fan": true
+      },
+      {
+        "postId": "w00-3b-06",
+        "issueId": "CAL26-W00",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "run-game"
+        ],
+        "sentiment": "humorous",
+        "fan": true
+      },
+      {
+        "postId": "w00-3b-07",
+        "issueId": "CAL26-W00",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "mercer",
+          "efficiency"
+        ],
+        "sentiment": "negative",
+        "fan": true
+      },
+      {
+        "postId": "w00-3b-08",
+        "issueId": "CAL26-W00",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "jks",
+          "mohammed"
+        ],
+        "sentiment": "positive",
+        "fan": true
+      },
+      {
+        "postId": "w00-3b-09",
+        "issueId": "CAL26-W00",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "protection",
+          "run-game"
+        ],
+        "sentiment": "mixed",
+        "fan": true
+      },
+      {
+        "postId": "w00-3b-10",
+        "issueId": "CAL26-W00",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "virginia",
+          "efficiency"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w00-3b-11",
+        "issueId": "CAL26-W00",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "run-game",
+          "mercer"
+        ],
+        "sentiment": "negative",
+        "fan": true
+      },
+      {
+        "postId": "w00-3b-12",
+        "issueId": "CAL26-W00",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "jks",
+          "mercer"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w00-3b-13",
+        "issueId": "CAL26-W00",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "tight-ends",
+          "virginia"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w00-3b-14",
+        "issueId": "CAL26-W00",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "mohammed"
+        ],
+        "sentiment": "positive",
+        "fan": true
+      },
+      {
+        "postId": "w00-3b-15",
+        "issueId": "CAL26-W00",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "virginia"
+        ],
+        "sentiment": "humorous",
+        "fan": true
+      },
+      {
+        "postId": "w00-3b-16",
+        "issueId": "CAL26-W00",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "mercer",
+          "virginia"
+        ],
+        "sentiment": "mixed",
+        "fan": true
+      },
+      {
+        "postId": "w01-3b-01",
+        "issueId": "CAL26-W01",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "ucla",
+          "efficiency"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w01-3b-02",
+        "issueId": "CAL26-W01",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "efficiency",
+          "ucla"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w01-3b-03",
+        "issueId": "CAL26-W01",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "strong",
+          "ucla"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w01-3b-04",
+        "issueId": "CAL26-W01",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "efficiency",
+          "ucla"
+        ],
+        "sentiment": "humorous",
+        "fan": true
+      },
+      {
+        "postId": "w01-3b-05",
+        "issueId": "CAL26-W01",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "mercer",
+          "ucla"
+        ],
+        "sentiment": "negative",
+        "fan": true
+      },
+      {
+        "postId": "w01-3b-06",
+        "issueId": "CAL26-W01",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "ucla",
+          "efficiency"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w01-3b-07",
+        "issueId": "CAL26-W01",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "protection",
+          "run-game"
+        ],
+        "sentiment": "mixed",
+        "fan": true
+      },
+      {
+        "postId": "w01-3b-08",
+        "issueId": "CAL26-W01",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "efficiency",
+          "ucla"
+        ],
+        "sentiment": "negative",
+        "fan": true
+      },
+      {
+        "postId": "w01-3b-09",
+        "issueId": "CAL26-W01",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "strong",
+          "mercer"
+        ],
+        "sentiment": "mixed",
+        "fan": true
+      },
+      {
+        "postId": "w01-3b-10",
+        "issueId": "CAL26-W01",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "mercer",
+          "efficiency"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w01-3b-11",
+        "issueId": "CAL26-W01",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "run-game"
+        ],
+        "sentiment": "negative",
+        "fan": true
+      },
+      {
+        "postId": "w01-3b-12",
+        "issueId": "CAL26-W01",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "ucla"
+        ],
+        "sentiment": "positive",
+        "fan": true
+      },
+      {
+        "postId": "w01-3b-13",
+        "issueId": "CAL26-W01",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "jks",
+          "efficiency"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w01-3b-14",
+        "issueId": "CAL26-W01",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "ucla"
+        ],
+        "sentiment": "negative",
+        "fan": true
+      },
+      {
+        "postId": "w01-3b-15",
+        "issueId": "CAL26-W01",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "ucla",
+          "strong"
+        ],
+        "sentiment": "mixed",
+        "fan": true
+      },
+      {
+        "postId": "w01-3b-16",
+        "issueId": "CAL26-W01",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "ucla"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w02-3b-01",
+        "issueId": "CAL26-W02",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "fcs-west",
+          "jks"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w02-3b-02",
+        "issueId": "CAL26-W02",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "jks",
+          "fcs-west"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w02-3b-03",
+        "issueId": "CAL26-W02",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "strong",
+          "jks"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w02-3b-04",
+        "issueId": "CAL26-W02",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "fcs-west",
+          "run-game"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w02-3b-05",
+        "issueId": "CAL26-W02",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "fcs-west"
+        ],
+        "sentiment": "humorous",
+        "fan": true
+      },
+      {
+        "postId": "w02-3b-06",
+        "issueId": "CAL26-W02",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "fcs-west",
+          "efficiency"
+        ],
+        "sentiment": "mixed",
+        "fan": true
+      },
+      {
+        "postId": "w02-3b-07",
+        "issueId": "CAL26-W02",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "jks",
+          "run-game"
+        ],
+        "sentiment": "positive",
+        "fan": true
+      },
+      {
+        "postId": "w02-3b-08",
+        "issueId": "CAL26-W02",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "run-game"
+        ],
+        "sentiment": "mixed",
+        "fan": true
+      },
+      {
+        "postId": "w02-3b-09",
+        "issueId": "CAL26-W02",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "fcs-west",
+          "arizona"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w02-3b-10",
+        "issueId": "CAL26-W02",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "fcs-west"
+        ],
+        "sentiment": "positive",
+        "fan": true
+      },
+      {
+        "postId": "w02-3b-11",
+        "issueId": "CAL26-W02",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "strong"
+        ],
+        "sentiment": "positive",
+        "fan": true
+      },
+      {
+        "postId": "w02-3b-12",
+        "issueId": "CAL26-W02",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "efficiency",
+          "fcs-west"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w02-3b-13",
+        "issueId": "CAL26-W02",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "arizona",
+          "mercer"
+        ],
+        "sentiment": "unclassified",
+        "fan": false
+      },
+      {
+        "postId": "w02-3b-14",
+        "issueId": "CAL26-W02",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "fcs-west"
+        ],
+        "sentiment": "humorous",
+        "fan": true
+      },
+      {
+        "postId": "w02-3b-15",
+        "issueId": "CAL26-W02",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "arizona"
+        ],
+        "sentiment": "mixed",
+        "fan": true
+      },
+      {
+        "postId": "w02-3b-16",
+        "issueId": "CAL26-W02",
+        "classification": "retrospective fictional",
+        "topicIds": [
+          "fcs-west"
+        ],
+        "sentiment": "positive",
+        "fan": true
+      }
+    ],
+    "artwork": [
+      {
+        "assetId": "asset-04a8725907a7e4b4",
+        "caption": "Finding His Rhythm — original approved Week 2 magazine cover.",
+        "source": "Existing V3A approved artwork",
+        "classification": "Approved illustrative magazine cover",
+        "attribution": "Existing approved CFB Universe artwork",
+        "license": "User-provided or approved archived illustration; external license not asserted."
+      },
+      {
+        "assetId": "asset-29b092eb20487010",
+        "caption": "Fourteen and then silence — CAL AT UCLA • QUARTER SCORING",
+        "source": "Verified public Week 1 data; Rose Bowl • Pasadena • September 5, 2026",
+        "classification": "Original deterministic editorial illustration",
+        "attribution": "The Berkeley Beat • original deterministic illustration",
+        "license": "Original project artwork; no third-party press image."
+      },
+      {
+        "assetId": "asset-a18b889e16ca893f",
+        "caption": "Approved fictional Adrian Mercer likeness, not a photograph of the Virginia game.",
+        "source": "Existing V3A approved artwork",
+        "classification": "Approved illustrative portrait",
+        "attribution": "Existing approved CFB Universe artwork",
+        "license": "User-provided or approved archived illustration; external license not asserted."
+      },
+      {
+        "assetId": "asset-b0da30afed5ced41",
+        "caption": "Adam Mohammed, Pac-12 Offensive Player of Week 0. Original illustrative award artwork.",
+        "source": "Approved public Week 0 editorial archive; ART-CAL-2026-W00-001",
+        "classification": "Approved generated award artwork",
+        "attribution": "Existing approved CFB Universe artwork",
+        "license": "User-provided or approved archived illustration; external license not asserted."
+      },
+      {
+        "assetId": "asset-93074fd03701de58",
+        "caption": "The run-game problem — CAL AT VIRGINIA • OFFENSIVE OUTPUT",
+        "source": "Verified public Week 0 data; Cal: 3 of 12 on third down • total offense 344 yards",
+        "classification": "Original deterministic editorial illustration",
+        "attribution": "The Berkeley Beat • original deterministic illustration",
+        "license": "Original project artwork; no third-party press image."
+      },
+      {
+        "assetId": "asset-00c82f9d9b88cb35",
+        "caption": "JKS | first look — SAGAPOLUTELE AT VIRGINIA",
+        "source": "Verified public Week 0 data; Season opener • single-game sample",
+        "classification": "Original deterministic editorial illustration",
+        "attribution": "The Berkeley Beat • original deterministic illustration",
+        "license": "Original project artwork; no third-party press image."
+      },
+      {
+        "assetId": "asset-8286a53d14902955",
+        "caption": "Two tight ends — RECEIVING YARDS • VIRGINIA",
+        "source": "Verified public Week 0 data; 114 combined yards • 38.4% of Cal passing output",
+        "classification": "Original deterministic editorial illustration",
+        "attribution": "The Berkeley Beat • original deterministic illustration",
+        "license": "Original project artwork; no third-party press image."
+      },
+      {
+        "assetId": "asset-7ab7b989f89b88c7",
+        "caption": "Illustrative California student-section culture; not a photograph of the simulated road game.",
+        "source": "Existing V3A approved artwork",
+        "classification": "Approved illustrative program imagery",
+        "attribution": "Existing approved CFB Universe artwork",
+        "license": "User-provided or approved archived illustration; external license not asserted."
+      },
+      {
+        "assetId": "asset-270d2cb120fcca63",
+        "caption": "Possession is not points — CAL VS UCLA • BOX-SCORE CONTEXT",
+        "source": "Verified public Week 1 data; Final: UCLA 20, Cal 14 • Cal recorded 25% red-zone scoring",
+        "classification": "Original deterministic editorial illustration",
+        "attribution": "The Berkeley Beat • original deterministic illustration",
+        "license": "Original project artwork; no third-party press image."
+      },
+      {
+        "assetId": "asset-ec950bc77b69c0a3",
+        "caption": "Answers before the snap — CONCEPT BOARD • NOT CHARTED GAME FILM",
+        "source": "Verified public Week 1 data; Illustrative alignment and routes only; no actual play claimed",
+        "classification": "Original deterministic editorial illustration",
+        "attribution": "The Berkeley Beat • original deterministic illustration",
+        "license": "Original project artwork; no third-party press image."
+      },
+      {
+        "assetId": "asset-066623126b92d23a",
+        "caption": "Ian Strong | Pasadena — WEEK-BY-WEEK RECEIVING PRODUCTION",
+        "source": "Verified public Week 1 data; 219 receiving yards through two games • 1 TD at UCLA",
+        "classification": "Original deterministic editorial illustration",
+        "attribution": "The Berkeley Beat • original deterministic illustration",
+        "license": "Original project artwork; no third-party press image."
+      },
+      {
+        "assetId": "asset-a139a52affc240f5",
+        "caption": "The front | two games — CAL NET RUSHING PRODUCTION",
+        "source": "Verified public Week 1 data; 100 total net rush yards on 62 attempts • 1.61 YPC",
+        "classification": "Original deterministic editorial illustration",
+        "attribution": "The Berkeley Beat • original deterministic illustration",
+        "license": "Original project artwork; no third-party press image."
+      },
+      {
+        "assetId": "asset-5179deb6a3293d21",
+        "caption": "The Strong connection — IAN STRONG • RECEIVING YARDS BY GAME",
+        "source": "Verified public Week 2 data; 405 yards • 26 receptions • 2 TD • 42.6% of JKS pass yards",
+        "classification": "Original deterministic editorial illustration",
+        "attribution": "The Berkeley Beat • original deterministic illustration",
+        "license": "Original project artwork; no third-party press image."
+      },
+      {
+        "assetId": "asset-c029f36a0fb67eb2",
+        "caption": "Two different samples — TEAM OFFENSIVE YARDS PER GAME",
+        "source": "Verified public Week 2 data; Descriptive comparison • no opponent adjustment or projection",
+        "classification": "Original deterministic editorial illustration",
+        "attribution": "The Berkeley Beat • original deterministic illustration",
+        "license": "Original project artwork; no third-party press image."
+      },
+      {
+        "assetId": "asset-116c681ba1a5487e",
+        "caption": "Next: Arizona — WEEK 3 LOOKAHEAD • BERKELEY",
+        "source": "Verified public Week 2 data; Upcoming matchup • no later-game result or scouting claims",
+        "classification": "Original deterministic editorial illustration",
+        "attribution": "The Berkeley Beat • original deterministic illustration",
+        "license": "Original project artwork; no third-party press image."
+      }
+    ],
+    "press": [
+      {
+        "id": "press-pre-headset",
+        "issueId": "CAL26-PRE",
+        "phase": "preseason",
+        "title": "Inside the Headset • Building an Offense",
+        "speaker": "Adrian Mercer",
+        "source": "Original public episode 01, The Saturday Report Originals",
+        "items": [
+          {
+            "id": "press-pre-q1",
+            "question": "When you evaluated JKS during camp, what did you see that convinced you he was the right quarterback for your offense? And beyond what he already does well, what's the biggest thing you personally want to develop in him this season?",
+            "questioner": "Elena Park",
+            "topic": "JKS in camp and his next step",
+            "answer": "I think just the raw talent his arm is live , he can put great touch on the intermediate levels given his age, the next step again is between the ears fixing some of the mental lapses being able to progress through reads and read the game better, I think growing as a leader for him as well I’m excited to see his growth this year "
+          },
+          {
+            "id": "press-pre-q2",
+            "question": "Coach, how much freedom are you planning to give Jaron at the line of scrimmage? Do you want to simplify things early and gradually give him more control, or do you believe the best way for him to develop is to challenge him with those responsibilities from day one?",
+            "questioner": "Marcus Bell",
+            "topic": "Freedom versus structure",
+            "answer": "It’s hard to say specifically really I think for the scheme we’re running it’s set to have multiple options and checks to try to not simplify but allow for the processing to happen from the QB which is why it’s important for them to learn the progression the coverages the disguises etc, he’s done well in camp so I think it’s something we’ll see as the season goes  early on it’ll probably be a healthy mix of challenging him to make mistakes and figure things out he’s still only a sophomore but at the same time we don’t want him to feel the need to make a play every down "
+          },
+          {
+            "id": "press-pre-q3",
+            "question": "When you envision this offense at its best, do you see Adam Mohammed and the running game setting the foundation for Jaron, or do you see the passing game being the engine that opens everything else up?",
+            "questioner": "Elena Park",
+            "topic": "Offensive identity",
+            "answer": "I think the best offenses find a balance being able to run the ball sets up the pass and being a threat downfield opens up the run so I don’t want to have to rely on jaron to pass for 300+ every game but he is super talented and we have some great receiving talent at wr and TE and I like mo’s receiving chops so there could be games J goes off and I wouldn’t be mad at that but I definitely want to maintain a healthy balance so again I don’t want it to essentially be J go win us the game you’re our only hope that’s not far to him and the guys putting in work day in day out on both sides "
+          },
+          {
+            "id": "press-pre-q4",
+            "question": "Coach, with a young player like McMorris who is talented enough to contribute immediately but still needs physical development, how do you weigh the value of preserving a year of eligibility against getting him meaningful experience on Saturdays? What's your plan for him?",
+            "questioner": "Elena Park",
+            "topic": "Player development",
+            "answer": "Yea we love morris he’s an athlete and looks the part as a T fits our scheme well he just need to fill out and add strength to fill out he’s only a true freshman we just got him in but the talent is there. We spoke with him about redshirting to reserve his eligibility bc we feel it’s in best decision to do so with the player rather than us just selfishly deciding as of now we’re gonna stick with him in active roster for first two weeks again Jacob is the starter so he should present eligibility this far and he will let us know if he wants to redhsirt"
+          },
+          {
+            "id": "press-pre-q5",
+            "question": "Coach, when you look at Ian Strong, what separates the player he is today from the NFL receiver you believe he could become? What do you need to see from him this season to convince you he's ready for that next level?",
+            "questioner": "Elena Park",
+            "topic": "Preparing players for Sundays",
+            "answer": "I think he has the tools he’s big long strong and has great movement for his size, he had great production as a contested catch receiver his career I want him to continue polishing his route running we’re gonna try to open that route tree to show his versatility put some more on tape , I want him to get engaged as a run blocker more but he has the prototype profile to get to the next level how high will depend how the year works out but he’s excellent kid locker room guy and athlete I’m excited for him"
+          },
+          {
+            "id": "press-pre-q6",
+            "question": "Adrian, you're 34 years old, you've worked at practically every level of football, and now you're about to call your first game as California's offensive coordinator. When you put that headset on for the first time, what will that moment mean to you personally?",
+            "questioner": "Elena Park",
+            "topic": "The closing question",
+            "answer": "It’s gonna be surreal , all the works and hours put in for this moment pay off will be a great feeling but there is a ton of work to do I have goals for the team and I need to be sharp and on point n to give us the chance to do so I understand my role and my potentials so I will do my best work to reach it go bears"
+          }
+        ]
+      },
+      {
+        "id": "press-w00-pregame",
+        "issueId": "CAL26-W00",
+        "phase": "pregame",
+        "title": "Virginia • pregame sideline",
+        "speaker": "Adrian Mercer",
+        "source": "Original Week 0 public transcript; questions not preserved",
+        "items": [
+          {
+            "id": "press-w00-pre-q1",
+            "topic": "Pregame approach",
+            "answer": "I just want them to be themselves we’ve worked all offseason for this and I want them to establish our culture and identity ",
+            "questioner": "",
+            "question": ""
+          },
+          {
+            "id": "press-w00-pre-q2",
+            "topic": "Pregame approach",
+            "answer": "I just need them to stay engaged trust their teammates trust another and fight for each other to push through so when we come out the other end we’ll be better for it ",
+            "questioner": "",
+            "question": ""
+          },
+          {
+            "id": "press-w00-pre-q3",
+            "topic": "Pregame approach",
+            "answer": "Confidence, playing with poise and direction mistakes will happen its first game of the season but trust the process trust theirselves and trust us ",
+            "questioner": "",
+            "question": ""
+          }
+        ]
+      },
+      {
+        "id": "press-w00-postgame",
+        "issueId": "CAL26-W00",
+        "phase": "postgame",
+        "title": "Virginia • postgame press conference",
+        "speaker": "Adrian Mercer",
+        "source": "Original Week 0 public press transcript; question topics preserved, exact questions unavailable",
+        "items": [
+          {
+            "id": "press-w00-post-q1",
+            "questioner": "Nina Torres",
+            "topic": "opening assessment",
+            "question": "",
+            "answer": "Yea we were competitive we had some sustained successful drives that got stalled by bad play calling on my end, I have to do better scheming  the run game and putting our guys in better position to execute and maintain the balance to get more efficient third down looks we had a lot of3rd and long situations which is on me not JKS or any of the team"
+          },
+          {
+            "id": "press-w00-post-q2",
+            "questioner": "Marcus Bell",
+            "topic": "JKS",
+            "question": "",
+            "answer": "He had a solid game it’s not easy learning a whole new offense in your second college year , he’s got a lot to talent he flashed the arm he got to throw a lot and kept us in it when I couldn’t get the run game going. He’s a talented Qb who is also young and will make mistakes . We had 3 red zone trips and Muhammad had 3 TD’s he didn’t complain that we didn’t throw it so he can pad stats he wants to win he wants to be great and I have belief he’ll get there "
+          },
+          {
+            "id": "press-w00-post-q3",
+            "questioner": "Leah Bennett",
+            "topic": "Adam Mohammed",
+            "question": "",
+            "answer": "Yea I had a lot of confidence in mo’s talent and like I mentioned I felt he can be an every down back for us he was able to showcase that tonight I’m really proud of his performance we’re gonna tr to get him involved as much as can for sure he had a big workload today and answered the call. I have to do better scheming the blocking and gap assignments so he can get some lanes to run and show some more what he can do but it’s on me "
+          },
+          {
+            "id": "press-w00-post-q4",
+            "questioner": "Evan Cross",
+            "topic": "receiver utilization",
+            "question": "",
+            "answer": "Yea I liked our TE’s in camp we loved how Thomas was coming along and our focal point was wanting to try to get 22 personnel and get them on the field as much as we can, they both played great today. As far as strong and Hendricks I didn’t do well at getting them in rhythm, we had some deep shots and looks for strong we just couldn’t convert them but we’ll keep targeting him, Hendricks we need to get him involved more as a release too. I have all the belief in them both still going forward they will always be apart of the game plan "
+          },
+          {
+            "id": "press-w00-post-q5",
+            "questioner": "Marcus Bell",
+            "topic": "lessons from defeat",
+            "question": "",
+            "answer": "I think the hardest part is just not getting too ahead of yourself I think sometimes you can be looking next play or two plays or next drive and get caught up in the moment so I need to be better prioritizing the down and distance and not put my guys in bad situations like 3rd and long or going for it on 4th down backed up, I felt we had some things to clean up once we fix the run game and get more efficient 3rd downs I still like the progress we made against a great defense "
+          }
+        ]
+      }
+    ],
+    "predictions": [
+      {
+        "id": "outlook-pre-balance",
+        "issueId": "CAL26-PRE",
+        "pressItemId": "press-pre-q3",
+        "speaker": "Adrian Mercer",
+        "subject": "Offensive balance",
+        "kind": "Stated aim, not a numerical prediction",
+        "status": "inconclusive",
+        "evidence": [
+          {
+            "issueId": "CAL26-W00",
+            "gameId": "game-6db23d09ab0cfbc5",
+            "note": "Cal recorded 297 passing yards and 47 net rushing yards."
+          },
+          {
+            "issueId": "CAL26-W01",
+            "gameId": "game-325b0e0d4474849f",
+            "note": "Cal recorded 276 passing yards and 53 net rushing yards."
+          },
+          {
+            "issueId": "CAL26-W02",
+            "gameId": "game-5303d072cbf06b45",
+            "note": "Cal recorded 377 passing yards and 270 net rushing yards."
+          }
+        ]
+      },
+      {
+        "id": "outlook-pre-mcmorris",
+        "issueId": "CAL26-PRE",
+        "pressItemId": "press-pre-q4",
+        "speaker": "Adrian Mercer",
+        "subject": "McMorris availability and redshirt decision",
+        "kind": "Public personnel plan; not a guaranteed outcome",
+        "status": "inconclusive",
+        "evidence": [
+          {
+            "issueId": "CAL26-W01",
+            "gameId": "game-325b0e0d4474849f",
+            "note": "McMorris made his first documented start at UCLA. A final eligibility decision was not established."
+          }
+        ]
+      },
+      {
+        "id": "outlook-w00-mistakes",
+        "issueId": "CAL26-W00",
+        "pressItemId": "press-w00-pre-q3",
+        "speaker": "Adrian Mercer",
+        "subject": "Opener execution",
+        "kind": "General pregame expectation; not a quantified forecast",
+        "status": "inconclusive",
+        "evidence": [
+          {
+            "issueId": "CAL26-W00",
+            "gameId": "game-6db23d09ab0cfbc5",
+            "note": "Sagapolutele threw two interceptions. The statement did not specify a measurable threshold."
+          }
+        ]
       }
     ]
   }
