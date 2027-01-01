@@ -1,0 +1,4828 @@
+{
+  "schemaVersion": "2.1",
+  "publication": {
+    "name": "The Berkeley Beat",
+    "season": 2026,
+    "coach": "Adrian James Mercer (OC)",
+    "simulationNotice": "Fictional college football dynasty universe."
+  },
+  "teamProfile": {
+    "school": "California Golden Bears",
+    "conference": "Pac-12",
+    "record": "1–2 (0–1 Pac-12)",
+    "rank": "Unranked",
+    "prestige": "3-Star",
+    "ratings": {
+      "OVR": 84,
+      "OFF": 84,
+      "DEF": 84
+    },
+    "stadium": "California Memorial Stadium • Berkeley, CA",
+    "seasonStats": [
+      {
+        "label": "Points / Game",
+        "value": "31.0",
+        "note": "93 PF • 70 PA (23.3/G) • +23 diff"
+      },
+      {
+        "label": "Total Offense",
+        "value": "440.0",
+        "note": "1,320 yds (W0–W1: 336.5/G • W2: 647)"
+      },
+      {
+        "label": "Passing YPG",
+        "value": "316.7",
+        "note": "950 yds (72.0% share) • 7 TD / 4 INT"
+      },
+      {
+        "label": "Rushing YPG",
+        "value": "123.3",
+        "note": "370 yds (28.0%) • 101 att, 3.66 YPC"
+      },
+      {
+        "label": "3rd / 4th Down (3G)",
+        "value": "35.6%",
+        "note": "3rd: 16/45 • 4th: 5/12 (41.7%)"
+      },
+      {
+        "label": "Red-Zone TD%",
+        "value": "66.7%",
+        "note": "10/15 overall (W0 75% • W1 25% • W2 85%)"
+      },
+      {
+        "label": "Turnovers (3G)",
+        "value": "7",
+        "note": "W0–W1: 5 • W2: 2 (FCS West had 3)"
+      },
+      {
+        "label": "W1 vs UCLA Plays / TOP",
+        "value": "83–51",
+        "note": "TOP 33:07–14:53 • Yds 329–212"
+      }
+    ],
+    "offensiveCoordinator": "Adrian James Mercer (OC, 34)",
+    "scheme": "Mercer Multiple Pro-Spread V2.0",
+    "coachBio": {
+      "fullName": "Adrian James Mercer",
+      "age": 34,
+      "hometown": "Sacramento, CA",
+      "almaMater": "Sacramento State",
+      "specialty": "Quarterback Development",
+      "philosophy": "Make the complex simple for our players and the simple complex for our opponents.",
+      "careerHistory": [
+        {
+          "years": "2010–2014",
+          "role": "Sacramento State — Reserve quarterback"
+        },
+        {
+          "years": "2015–2016",
+          "role": "High school football — Quarterbacks coach"
+        },
+        {
+          "years": "2017–2018",
+          "role": "American River College — Junior college coaching experience"
+        },
+        {
+          "years": "2019–2020",
+          "role": "Fresno State — Graduate assistant"
+        },
+        {
+          "years": "2021–2022",
+          "role": "San Francisco 49ers — Quality control"
+        },
+        {
+          "years": "2023–2024",
+          "role": "Sacramento State — Quarterbacks and passing game"
+        },
+        {
+          "years": "2025",
+          "role": "San Jose State — Final coaching stop before Berkeley"
+        },
+        {
+          "years": "2026",
+          "role": "California — Offensive coordinator (age 34)"
+        }
+      ]
+    }
+  },
+  "schedule": [
+    {
+      "week": 0,
+      "opponent": "Virginia",
+      "loc": "Away (Scott Stadium)",
+      "result": "L",
+      "score": "21–33",
+      "record": "0–1 (0–0)",
+      "id": "game-6db23d09ab0cfbc5"
+    },
+    {
+      "week": 1,
+      "opponent": "UCLA",
+      "loc": "Away (Rose Bowl)",
+      "result": "L",
+      "score": "14–20",
+      "record": "0–2 (0–1)",
+      "id": "game-325b0e0d4474849f"
+    },
+    {
+      "week": 2,
+      "opponent": "FCS West",
+      "loc": "Home",
+      "result": "W",
+      "score": "58–17",
+      "record": "1–2 (0–1)",
+      "id": "game-5303d072cbf06b45"
+    },
+    {
+      "week": 3,
+      "opponent": "Arizona",
+      "loc": "Home",
+      "result": "NEXT",
+      "score": "Sat, Sep 19 • 2:15 PM ET",
+      "record": "1–2 (0–1)",
+      "id": "game-99683724f51e7975"
+    },
+    {
+      "week": 4,
+      "opponent": "BYE",
+      "loc": "—",
+      "result": "—",
+      "score": "—",
+      "record": "—",
+      "id": "game-650db245a77b7b87"
+    },
+    {
+      "week": 5,
+      "opponent": "Washington State",
+      "loc": "Home",
+      "result": "—",
+      "score": "TBD",
+      "record": "—",
+      "id": "game-867ff849d94f7026"
+    },
+    {
+      "week": 6,
+      "opponent": "BYE",
+      "loc": "—",
+      "result": "—",
+      "score": "—",
+      "record": "—",
+      "id": "game-06c6c7af9575074a"
+    },
+    {
+      "week": 7,
+      "opponent": "Utah (#19 preseason)",
+      "loc": "Away",
+      "result": "—",
+      "score": "TBD",
+      "record": "—",
+      "id": "game-d9a8867e270f68d1"
+    },
+    {
+      "week": 8,
+      "opponent": "BYU (#5 current)",
+      "loc": "Away",
+      "result": "—",
+      "score": "TBD",
+      "record": "—",
+      "id": "game-8d41061dd2fbc458"
+    },
+    {
+      "week": 9,
+      "opponent": "Oregon State",
+      "loc": "Home",
+      "result": "—",
+      "score": "TBD",
+      "record": "—",
+      "id": "game-568baac33f2230d4"
+    },
+    {
+      "week": 10,
+      "opponent": "USC (#15 preseason)",
+      "loc": "Away",
+      "result": "—",
+      "score": "TBD",
+      "record": "—",
+      "id": "game-ef8de0f394d63c55"
+    },
+    {
+      "week": 11,
+      "opponent": "Arizona State",
+      "loc": "Away",
+      "result": "—",
+      "score": "TBD",
+      "record": "—",
+      "id": "game-205289bb9618cd42"
+    },
+    {
+      "week": 12,
+      "opponent": "Stanford",
+      "loc": "Home",
+      "result": "—",
+      "score": "Big Game",
+      "record": "—",
+      "id": "game-5ab2cd8bf38e4936"
+    },
+    {
+      "week": 13,
+      "opponent": "Pitt",
+      "loc": "Home",
+      "result": "—",
+      "score": "TBD",
+      "record": "—",
+      "id": "game-50c5e8854331f4fb"
+    }
+  ],
+  "roster": [
+    {
+      "id": "CAL26-001",
+      "name": "Jaron-Keawe Sagapolutele",
+      "pos": "QB",
+      "cls": "SO",
+      "num": "3",
+      "ovr": 84,
+      "height": "6'3\"",
+      "weight": "225 lbs",
+      "hometown": "Ewa Beach, HI",
+      "archetype": "Pocket Passer",
+      "stars": "Returning Starter (2025: 3,454 YDS, 18 TD, 9 INT, 178 att no-INT streak) • Mercer QB Lineage #1",
+      "key": "92 THP • 91 MAC • 88 SAC • 87 DAC • 81 AWR • 78 TOR • 78 SPD • 83 ACC",
+      "role": "QB1 • Mercer Lineage Watch",
+      "bio": "Sophomore lefty with live arm talent and touch on intermediate throws. First quarterback monitored in Adrian Mercer's Multiple Pro-Spread V2.0.",
+      "seasonTotals": "80/123 (65.0%) • 950 YDS • 7 TD • 4 INT • 140.4 RTG",
+      "advanced": "Abilities: Resistance, Step Up, Dot, On Time • YPA: 7.72 • Provisional career: 4,404 yds, 25 TD • W2 long: 66 yds • W2 rush: 2/9, 1 fum",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "24/41 (58.5%), 297 yds, 0 TD, 2 INT • 3 sacks (109.6 rtg)",
+          "gameId": "game-6db23d09ab0cfbc5"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "33/48 (68.8%), 276 yds, 2 TD, 2 INT (122.4 rtg)",
+          "gameId": "game-325b0e0d4474849f"
+        },
+        {
+          "wk": "W2",
+          "opp": "vs FCS West",
+          "line": "23/34 (67.6%), 377 yds, 5 TD, 0 INT • long 66 (209.3 rtg)",
+          "gameId": "game-5303d072cbf06b45"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-002",
+      "name": "Jackson Brousseau",
+      "pos": "QB",
+      "cls": "JR(RS)",
+      "num": "11",
+      "ovr": 77,
+      "height": "6'4\"",
+      "weight": "225 lbs",
+      "hometown": "Lehi, UT",
+      "archetype": "Pocket Passer",
+      "stars": "QB2",
+      "key": "88 THP • 88 MAC • 85 SAC • 79 DAC • 79 AWR • 78 TOR • 77 SPD",
+      "role": "QB2 • Backup",
+      "bio": "Capable backup arm developing behind Sagapolutele.",
+      "seasonTotals": "W2: 0/3 passing, 1 INT",
+      "advanced": "—",
+      "gameLog": [
+        {
+          "wk": "W2",
+          "opp": "vs FCS West",
+          "line": "0/3 passing, 1 INT",
+          "gameId": "game-5303d072cbf06b45"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-003",
+      "name": "Caminong",
+      "pos": "QB",
+      "cls": "SO(RS)",
+      "num": "—",
+      "ovr": 66,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "QB3",
+      "stars": "Depth QB",
+      "key": "85 THP • 77 SAC • 77 MAC • 75 DAC • 74 AWR • 74 TOR • 74 SPD",
+      "role": "QB3",
+      "bio": "Backup quarterback from preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-004",
+      "name": "Adam Mohammed",
+      "pos": "HB",
+      "cls": "JR",
+      "num": "24",
+      "ovr": 83,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Workhorse RB",
+      "stars": "W0 Pac-12 Offensive POTW",
+      "key": "89 SPD • 93 ACC • 86 AGI • 85 COD • 86 CAR • 82 AWR • 78 STR",
+      "role": "RB1 • Managing Foot Pain (Rested 2H W2)",
+      "bio": "Physical junior back who earned Week 0 Pac-12 Offensive Player of the Week honors at Virginia with 130 scrimmage yards and three rushing scores. Recorded first 100-yard rushing game of Mercer era in Week 2.",
+      "seasonTotals": "3G: 66 car, 223 yds, 3 TD • 15 rec, 115 yds, 1 TD (338 scrim, 81 touches, 4 TD)",
+      "advanced": "112.7 scrim yds/G • 3.38 YPC • W2 long run: 31 yds • Rested 2H W2 (foot pain)",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "19 car / 62 yds (3.26) / 3 TD • 8 rec / 68 yds (130 scrim)",
+          "gameId": "game-6db23d09ab0cfbc5"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "27 car / 57 yds (2.11) / 0 TD • 5 rec / 25 yds / 1 TD",
+          "gameId": "game-325b0e0d4474849f"
+        },
+        {
+          "wk": "W2",
+          "opp": "vs FCS West",
+          "line": "20 car / 104 yds (5.20) / 0 TD (long 31) • 2 rec / 22 yds (long 14)",
+          "gameId": "game-5303d072cbf06b45"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-005",
+      "name": "Ashten Emory",
+      "pos": "HB",
+      "cls": "SO(RS)",
+      "num": "20",
+      "ovr": 75,
+      "height": "5'11\"",
+      "weight": "205 lbs",
+      "hometown": "Dallas, TX",
+      "archetype": "East/West Playmaker",
+      "stars": "RB2 • W2 2-TD Game",
+      "key": "88 SPD • 90 ACC • 85 AGI • 80 COD • 76 BTK • 75 CAR • 75 AWR",
+      "role": "RB2 • Change of Pace",
+      "bio": "Shifty change-of-pace option who broke out with 63 rushing yards and 2 rushing TDs against FCS West.",
+      "seasonTotals": "W0–W2: 17 car, 74 yds (4.35 YPC), 2 TD • 2 rec, 0 yds",
+      "advanced": "W2: 13 car / 63 yds (4.85 YPC) / 2 TD (long 24)",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "2 car / 3 yds",
+          "gameId": "game-6db23d09ab0cfbc5"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "2 car / 8 yds • 2 rec / 0 yds",
+          "gameId": "game-325b0e0d4474849f"
+        },
+        {
+          "wk": "W2",
+          "opp": "vs FCS West",
+          "line": "13 car / 63 yds (4.85) / 2 TD (long 24)",
+          "gameId": "game-5303d072cbf06b45"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-006",
+      "name": "Carter Vargas",
+      "pos": "HB",
+      "cls": "SO(RS)",
+      "num": "—",
+      "ovr": 74,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "HB3",
+      "stars": "W2 78-yd TD Run",
+      "key": "86 SPD • 88 ACC • 85 AGI • 85 COD • 79 CAR • 74 STR • 73 AWR",
+      "role": "RB3 • Rotational Back",
+      "bio": "Played the final three drives against FCS West, ripping off 94 rushing yards including a 78-yard touchdown run.",
+      "seasonTotals": "W1–W2: 6 car, 90 yds, 1 TD (78-yd long)",
+      "advanced": "W2: 4 car / 94 yds (23.50 YPC) / 1 TD (78-yd TD, final 3 drives)",
+      "gameLog": [
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "2 car / -4 yds",
+          "gameId": "game-325b0e0d4474849f"
+        },
+        {
+          "wk": "W2",
+          "opp": "vs FCS West",
+          "line": "4 car / 94 yds (23.50) / 1 TD (78-yd long)",
+          "gameId": "game-5303d072cbf06b45"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-007",
+      "name": "A. League",
+      "pos": "HB",
+      "cls": "FR(RS)",
+      "num": "—",
+      "ovr": 71,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "HB",
+      "stars": "",
+      "key": "86 SPD • 88 ACC • 82 AGI • 80 COD • 78 STR • 78 CAR • 63 AWR",
+      "role": "HB4 • Depth",
+      "bio": "HB from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-008",
+      "name": "Price",
+      "pos": "FB",
+      "cls": "—",
+      "num": "—",
+      "ovr": 66,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "FB (HB alt 64)",
+      "stars": "Depth FB",
+      "key": "72 SPD • 78 ACC • 75 AGI • 73 COD • 74 CAR • 69 STR • 63 AWR",
+      "role": "FB2",
+      "bio": "Competing fullback option behind converted TE Rico Walker.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-009",
+      "name": "Weaver",
+      "pos": "FB",
+      "cls": "—",
+      "num": "—",
+      "ovr": 63,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "FB (HB alt 60)",
+      "stars": "",
+      "key": "71 SPD • 76 ACC • 72 AGI • 70 COD • 72 CAR • 70 STR • 62 AWR",
+      "role": "FB Depth",
+      "bio": "FB (HB alt 60) from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-010",
+      "name": "Ian Strong",
+      "pos": "WR",
+      "cls": "SR",
+      "num": "9",
+      "ovr": 89,
+      "height": "6'3\"",
+      "weight": "210 lbs",
+      "hometown": "Coram, NY",
+      "archetype": "Contested Specialist (X)",
+      "stars": "Senior WR1 • Highest-Rated Player • NFL Watch",
+      "key": "95 CIT • 94 RLS • 93 JMP • 92 AWR • 90 SPC • 89 MRR • 84 DRR • 88 SPD",
+      "role": "WR1 • Primary Target",
+      "bio": "Physical boundary receiver commanding the a large receiving-yard share in Mercer's offense. Exploded for 362 combined yards across UCLA and FCS West.",
+      "seasonTotals": "26 rec • 405 yds • 2 TD (15.58 avg • 135.0 YPG)",
+      "advanced": "42.6% of Cal's total passing yards • 8.67 rec/G • 63.8% share at UCLA",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "4 rec / 43 yds / 0 TD",
+          "gameId": "game-6db23d09ab0cfbc5"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "13 rec / 176 yds / 1 TD (long 50)",
+          "gameId": "game-325b0e0d4474849f"
+        },
+        {
+          "wk": "W2",
+          "opp": "vs FCS West",
+          "line": "9 rec / 186 yds / 1 TD (long 66)",
+          "gameId": "game-5303d072cbf06b45"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-011",
+      "name": "Chase Hendricks",
+      "pos": "WR",
+      "cls": "SR",
+      "num": "7",
+      "ovr": 87,
+      "height": "6'0\"",
+      "weight": "200 lbs",
+      "hometown": "—",
+      "archetype": "Speedster / Slot",
+      "stars": "Senior WR2",
+      "key": "92 SPC • 91 SRR • 91 AWR • 90 MRR • 90 SPD • 90 ACC • 90 AGI",
+      "role": "WR2 • Primary Slot Target",
+      "bio": "Complementary senior slot receiver who increased scoring involvement in Week 2 with two touchdown catches.",
+      "seasonTotals": "W0–W2: 10 rec, 129 yds, 2 TD",
+      "advanced": "W0–W1: 7 rec / 67 yds • W2: 3 rec / 62 yds / 2 TD",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "4 rec / 50 yds (long 26)",
+          "gameId": "game-6db23d09ab0cfbc5"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "3 rec / 17 yds • 1 rush / -1 yd",
+          "gameId": "game-325b0e0d4474849f"
+        },
+        {
+          "wk": "W2",
+          "opp": "vs FCS West",
+          "line": "3 rec / 62 yds / 2 TD (long 47)",
+          "gameId": "game-5303d072cbf06b45"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-012",
+      "name": "Cooper Perry",
+      "pos": "WR",
+      "cls": "SO",
+      "num": "10",
+      "ovr": 81,
+      "height": "6'1\"",
+      "weight": "195 lbs",
+      "hometown": "—",
+      "archetype": "Elusive Route Runner",
+      "stars": "WR3/4 Battle",
+      "key": "91 SPD • 92 ACC • 91 AGI • 90 COD • 90 JMP • 84 SPC • 82 SRR",
+      "role": "WR3/4",
+      "bio": "Receiver competing with Kyion Grayes.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-013",
+      "name": "Kyion Grayes",
+      "pos": "WR",
+      "cls": "JR(RS)",
+      "num": "6",
+      "ovr": 79,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Elusive / Gadget",
+      "stars": "WR3 Competition",
+      "key": "92 SPD • 94 ACC • 92 AGI • 91 COD • 83 SPC • 81 JMP • 76 CTH",
+      "role": "WR3 • PR / KR",
+      "bio": "Burst and explosive return threat sharing WR3 snaps with Cooper Perry. Scored a receiving TD in Week 2.",
+      "seasonTotals": "W0–W2: 8 rec, 69 yds, 1 TD",
+      "advanced": "W0: 1 KR/18 yds, 2 PR/17 yds",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "1 rec / 22 yds • 1 KR/18, 2 PR/17",
+          "gameId": "game-6db23d09ab0cfbc5"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "5 rec / 18 yds • 1 tackle",
+          "gameId": "game-325b0e0d4474849f"
+        },
+        {
+          "wk": "W2",
+          "opp": "vs FCS West",
+          "line": "2 rec / 29 yds / 1 TD (long 17)",
+          "gameId": "game-5303d072cbf06b45"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-014",
+      "name": "Jordan King",
+      "pos": "WR",
+      "cls": "SR(RS)",
+      "num": "4",
+      "ovr": 76,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Elusive WR",
+      "stars": "Preseason Baseline",
+      "key": "87 SPD • 87 ACC • 88 JMP • 87 SPC • 81 CTH • 80 SRR • 79 AWR",
+      "role": "WR Depth",
+      "bio": "Experienced senior receiver from preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-015",
+      "name": "Mark Hamper",
+      "pos": "WR",
+      "cls": "JR(RS)",
+      "num": "15",
+      "ovr": 75,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Route Artist",
+      "stars": "Depth Receiver",
+      "key": "87 SPD • 89 ACC • 88 AGI • 89 JMP • 81 RLS • 79 SRR • 79 MRR",
+      "role": "WR Depth",
+      "bio": "Depth receiver in California's wide receiver rotation.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-016",
+      "name": "Mason Mini",
+      "pos": "TE",
+      "cls": "JR(RS)",
+      "num": "85",
+      "ovr": 83,
+      "height": "6'4\"",
+      "weight": "240 lbs",
+      "hometown": "—",
+      "archetype": "Vertical Threat TE",
+      "stars": "TE1",
+      "key": "84 SPD • 86 ACC • 85 CTH • 82 SRR • 77 CIT • 65 RBK • 60 PBK",
+      "role": "TE1 • Receiving Threat",
+      "bio": "Athletic seam-stretcher paired with Dorian Thomas in Mercer's frequent 12-personnel packages.",
+      "seasonTotals": "W0–W2: 10 rec, 133 yds, 1 TD",
+      "advanced": "13.3 yds/rec across 3 games",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "2 rec / 57 yds (long 29, 33 RAC)",
+          "gameId": "game-6db23d09ab0cfbc5"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "3 rec / 22 yds • 1 pancake",
+          "gameId": "game-325b0e0d4474849f"
+        },
+        {
+          "wk": "W2",
+          "opp": "vs FCS West",
+          "line": "5 rec / 54 yds / 1 TD (long 25)",
+          "gameId": "game-5303d072cbf06b45"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-017",
+      "name": "Dorian Thomas",
+      "pos": "TE",
+      "cls": "JR(RS)",
+      "num": "0",
+      "ovr": 77,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Physical Route Runner",
+      "stars": "TE2",
+      "key": "83 SPD • 86 ACC • 77 CTH • 76 SRR • 75 RBK • 70 PBK",
+      "role": "TE2 • Blocking / 12-Pers",
+      "bio": "Better run-blocking profile than Mini with athletic upside as a checkdown option.",
+      "seasonTotals": "W0–W2: 9 rec, 99 yds, 0 TD",
+      "advanced": "11.0 yds/rec across 3 games",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "5 rec / 57 yds (long 17)",
+          "gameId": "game-6db23d09ab0cfbc5"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "2 rec / 18 yds (long 10)",
+          "gameId": "game-325b0e0d4474849f"
+        },
+        {
+          "wk": "W2",
+          "opp": "vs FCS West",
+          "line": "2 rec / 24 yds (long 18)",
+          "gameId": "game-5303d072cbf06b45"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-018",
+      "name": "Taimane Purcell",
+      "pos": "TE",
+      "cls": "FR",
+      "num": "22",
+      "ovr": 77,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Physical Route Runner",
+      "stars": "Freshman TE3",
+      "key": "81 SPD • 86 ACC • 80 CTH • 78 SRR • 71 CIT • 66 RBK • 63 PBK",
+      "role": "TE3 • Receiving Complement",
+      "bio": "Promising freshman pass-catcher behind Mini and Thomas.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-019",
+      "name": "Rico Walker",
+      "pos": "TE",
+      "cls": "SR",
+      "num": "—",
+      "ovr": null,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "TE → FB / H-Back",
+      "stars": "Position Convert",
+      "key": "Partial baseline row; converted to FB/H-Back",
+      "role": "FB1 / H-Back",
+      "bio": "Converted from tight end into a fullback/H-back role for Mercer's 12- and 22-personnel packages.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-020",
+      "name": "Frederick Williams III",
+      "pos": "LT",
+      "cls": "JR(RS)",
+      "num": "54",
+      "ovr": 77,
+      "height": "6'5\"",
+      "weight": "325 lbs",
+      "hometown": "Los Angeles, CA",
+      "archetype": "Agile Tackle",
+      "stars": "LT1",
+      "key": "86 STR • 86 PBP • 83 PBK • 82 PBF • 80 RBK • 85 IBL • 89 STA",
+      "role": "LT1 • Steady Starter",
+      "bio": "Dependable Los Angeles native protecting the front side for left-handed QB JKS.",
+      "seasonTotals": "W1: 1 pancake",
+      "advanced": "—",
+      "gameLog": [
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "1 pancake, 0 sacks",
+          "gameId": "game-325b0e0d4474849f"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-021",
+      "name": "Tyson Ruffins",
+      "pos": "LG",
+      "cls": "JR(RS)",
+      "num": "56",
+      "ovr": 86,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Pass-Pro Anchor",
+      "stars": "Highest-Rated OL",
+      "key": "91 TGH • 90 STR • 90 AWR • 90 PBP • 90 IBL • 89 PBK • 81 RBK",
+      "role": "LG1 • Starter",
+      "bio": "Technical pass protector anchored on the interior line tasked with keeping Sagapolutele clean.",
+      "seasonTotals": "W0: 1 pancake, 0 sacks",
+      "advanced": "0 individually attributed sacks (W0–W1)",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "1 pancake, 0 sacks",
+          "gameId": "game-6db23d09ab0cfbc5"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-022",
+      "name": "Swinney",
+      "pos": "C",
+      "cls": "SR(RS)",
+      "num": "76",
+      "ovr": 79,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Veteran Center",
+      "stars": "C1",
+      "key": "90 STA • 88 PBF • 88 TGH • 86 RBF • 85 STR • 83 PBK • 79 RBK",
+      "role": "C1 • Starter",
+      "bio": "Veteran pivot making protection calls up front.",
+      "seasonTotals": "W1: 1 sack allowed",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-023",
+      "name": "S. Vatikani",
+      "pos": "RG",
+      "cls": "SR(RS)",
+      "num": "71",
+      "ovr": 81,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Interior Mauler",
+      "stars": "Veteran RG1",
+      "key": "92 STR • 90 TGH • 89 AWR • 86 IBL • 84 PBP • 82 PBK • 79 RBK",
+      "role": "RG1 • Starter",
+      "bio": "Veteran interior blocker pairing with Ruffins and Swinney.",
+      "seasonTotals": "W0: 1 pancake • W1: 1 sack allowed",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-024",
+      "name": "Jacob Arop",
+      "pos": "RT",
+      "cls": "SO(RS)",
+      "num": "75",
+      "ovr": 76,
+      "height": "6'6\"",
+      "weight": "320 lbs",
+      "hometown": "South Omaha, NE",
+      "archetype": "Blindside Protector (Natural LT)",
+      "stars": "RT1",
+      "key": "88 STA • 87 TGH • 85 STR • 84 PBP • 82 PBK • 73 RBK",
+      "role": "RT1 • Out W1 (Quad Strain)",
+      "bio": "Natural LT playing RT1 to guard left-handed JKS's blind side. Sidelined before Week 1 with a quad strain.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-025",
+      "name": "Lewis",
+      "pos": "LT",
+      "cls": "SO(RS)",
+      "num": "77",
+      "ovr": 75,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Natural RT",
+      "stars": "",
+      "key": "88 STR • 88 TGH • 83 RBF • 80 PBP • 78 PBK • 73 RBK",
+      "role": "LT2",
+      "bio": "Natural RT from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-026",
+      "name": "Killings",
+      "pos": "LT",
+      "cls": "JR",
+      "num": "79",
+      "ovr": 72,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Natural RT",
+      "stars": "",
+      "key": "88 TGH • 87 STA • 84 STR • 82 PBK • 81 PBP • 67 RBK",
+      "role": "LT3",
+      "bio": "Natural RT from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-027",
+      "name": "Tafai",
+      "pos": "LG",
+      "cls": "JR(RS)",
+      "num": "51",
+      "ovr": 74,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Interior Guard",
+      "stars": "",
+      "key": "91 STR • 90 TGH • 85 IBL • 81 RBP • 76 RBK • 71 PBK",
+      "role": "LG2",
+      "bio": "Interior Guard from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-028",
+      "name": "McPherson",
+      "pos": "LG",
+      "cls": "SO",
+      "num": "50",
+      "ovr": 69,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Interior Guard",
+      "stars": "",
+      "key": "86 STR • 86 STA • 82 AWR • 76 PBP • 74 PBK • 66 RBK",
+      "role": "LG3",
+      "bio": "Interior Guard from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-029",
+      "name": "Robinson",
+      "pos": "C",
+      "cls": "SR(RS)",
+      "num": "78",
+      "ovr": 73,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Center",
+      "stars": "",
+      "key": "89 STA • 87 TGH • 86 STR • 86 IBL • 82 PBF • 81 PBK",
+      "role": "C2",
+      "bio": "Center from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-030",
+      "name": "Hasenhuetl",
+      "pos": "C",
+      "cls": "FR(RS)",
+      "num": "65",
+      "ovr": 71,
+      "height": "—",
+      "weight": "—",
+      "hometown": "Cologne, Germany",
+      "archetype": "Center",
+      "stars": "C2",
+      "key": "93 TGH • 89 LBK • 82 RBF • 81 IBL • 79 STR • 78 RBK • 74 PBK",
+      "role": "C2 • Interior Depth",
+      "bio": "Backup center behind starter Swinney.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-031",
+      "name": "Rivera",
+      "pos": "RG",
+      "cls": "JR(RS)",
+      "num": "58",
+      "ovr": 70,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Interior Guard",
+      "stars": "",
+      "key": "87 TGH • 86 STR • 85 IBL • 80 RBP • 75 RBK • 71 PBK",
+      "role": "RG2",
+      "bio": "Interior Guard from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-032",
+      "name": "Fields",
+      "pos": "RG",
+      "cls": "FR(RS)",
+      "num": "63",
+      "ovr": 68,
+      "height": "6'2\"",
+      "weight": "290 lbs",
+      "hometown": "Spring Valley, CA",
+      "archetype": "Interior Guard",
+      "stars": "",
+      "key": "89 STA • 88 TGH • 84 STR • 82 RBF • 77 IBL • 74 PBK",
+      "role": "RG3",
+      "bio": "Interior Guard from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-033",
+      "name": "Daniel McMorris",
+      "pos": "RT",
+      "cls": "FR",
+      "num": "55",
+      "ovr": 74,
+      "height": "6'6\"",
+      "weight": "260 lbs",
+      "hometown": "Norman, OK",
+      "archetype": "Athletic Swing Tackle",
+      "stars": "True Freshman • W1 First Start",
+      "key": "82 ACC • 82 TGH • 81 PBK • 81 RBK • 81 PBF • 81 RBF • 76 SPD",
+      "role": "RT2 • Started W1 @ UCLA",
+      "bio": "Long-armed true freshman who stepped in for injured RT1 Jacob Arop at the Rose Bowl. Redshirt decision remains a key storyline.",
+      "seasonTotals": "W1: 1 pancake, 0 sacks allowed",
+      "advanced": "Redshirt status undecided",
+      "gameLog": [
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "1st start • 1 pancake, 0 sacks credited",
+          "gameId": "game-325b0e0d4474849f"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-034",
+      "name": "Faamatuainu",
+      "pos": "RT",
+      "cls": "FR",
+      "num": "52",
+      "ovr": 70,
+      "height": "6'4\"",
+      "weight": "335 lbs",
+      "hometown": "Murrieta, CA",
+      "archetype": "Natural LT",
+      "stars": "",
+      "key": "88 TGH • 81 STR • 81 IBL • 80 RBP • 79 PBK • 78 RBK",
+      "role": "RT3",
+      "bio": "Natural LT from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-035",
+      "name": "JD McKinley",
+      "pos": "DE",
+      "cls": "FR",
+      "num": "—",
+      "ovr": 81,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "LEDG",
+      "stars": "W0–W1: 10 tkl",
+      "key": "88 ACC • 86 SPD • 83 AGI • 80 COD • 75 AWR • 74 STR • 73 PRC",
+      "role": "DEF",
+      "bio": "Tied for 4th in team tackles through Week 1.",
+      "seasonTotals": "W0–W1: 10 tkl",
+      "advanced": "—",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "4 tkl",
+          "gameId": "game-6db23d09ab0cfbc5"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "6 tkl",
+          "gameId": "game-325b0e0d4474849f"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-036",
+      "name": "Burrell",
+      "pos": "DE",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 77,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "LEDG",
+      "stars": "",
+      "key": "82 STR • 79 AWR • 78 ACC • 77 PRC • 73 SPD • 73 AGI",
+      "role": "LEDG2",
+      "bio": "LEDG from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-037",
+      "name": "Journey",
+      "pos": "DE",
+      "cls": "SO(RS)",
+      "num": "—",
+      "ovr": 74,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "LEDG",
+      "stars": "",
+      "key": "81 ACC • 81 STR • 77 AGI • 75 SPD • 75 PRC • 74 AWR",
+      "role": "LEDG3",
+      "bio": "LEDG from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-038",
+      "name": "Solomon Williams",
+      "pos": "DE",
+      "cls": "SO(RS)",
+      "num": "—",
+      "ovr": 78,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "REDG (Depth 80)",
+      "stars": "W0–W1: 6 tkl",
+      "key": "86 ACC • 81 STR • 80 AWR • 79 PRC • 77 SPD • 76 AGI",
+      "role": "DEF",
+      "bio": "Defensive front contributor through Week 1.",
+      "seasonTotals": "W0–W1: 6 tkl",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-039",
+      "name": "Canady",
+      "pos": "DE",
+      "cls": "SO(RS)",
+      "num": "—",
+      "ovr": 75,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "REDG",
+      "stars": "",
+      "key": "81 ACC • 80 STR • 74 AWR • 73 SPD • 72 AGI • 72 PRC",
+      "role": "REDG2",
+      "bio": "REDG from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-040",
+      "name": "Shepphard",
+      "pos": "DE",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 73,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "REDG",
+      "stars": "",
+      "key": "82 ACC • 81 STR • 79 PRC • 75 AWR • 73 SPD • 73 AGI",
+      "role": "REDG3",
+      "bio": "REDG from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-041",
+      "name": "Derek Wilkins",
+      "pos": "DT",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 82,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "DT (Depth 84)",
+      "stars": "DT1",
+      "key": "88 STR • 80 AWR • 78 PRC • 75 ACC • 69 SPD",
+      "role": "DT • Interior Starter",
+      "bio": "Anchor on the interior defensive line.",
+      "seasonTotals": "W0–W1: 8 tkl • 1 TFL • 0.5 sack",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-042",
+      "name": "J. Johnson",
+      "pos": "DT",
+      "cls": "SO(RS)",
+      "num": "—",
+      "ovr": 82,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "DT / Nose",
+      "stars": "DT2",
+      "key": "95 STR • 78 PRC • 76 AWR • 65 ACC • 50 SPD",
+      "role": "DT • 95 Strength",
+      "bio": "Physical interior presence clogging run lanes.",
+      "seasonTotals": "W0–W1: 7 tkl • 1 TFL • 1 sack",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-043",
+      "name": "S. Saole-McKenzie",
+      "pos": "DT",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 82,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "DT",
+      "stars": "",
+      "key": "92 STR • 75 AWR • 74 PRC • 62 ACC • 52 SPD",
+      "role": "DT3",
+      "bio": "DT from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-044",
+      "name": "J. Williams",
+      "pos": "DT",
+      "cls": "JR",
+      "num": "—",
+      "ovr": 80,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "DT",
+      "stars": "",
+      "key": "85 STR • 78 ACC • 74 AWR • 74 PRC • 71 SPD",
+      "role": "DT4",
+      "bio": "DT from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-045",
+      "name": "N. Telona",
+      "pos": "DT",
+      "cls": "FR",
+      "num": "—",
+      "ovr": 76,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "DT",
+      "stars": "",
+      "key": "83 STR • 68 AGI • 65 AWR • 64 ACC • 61 PRC",
+      "role": "DT5",
+      "bio": "DT from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-046",
+      "name": "AJ Tuitele",
+      "pos": "WILL",
+      "cls": "FR(RS)",
+      "num": "—",
+      "ovr": 77,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "WILL (SAM depth 78)",
+      "stars": "",
+      "key": "87 ACC • 84 COD • 83 SPD • 83 PRC • 81 AGI • 81 AWR",
+      "role": "WILL1",
+      "bio": "WILL (SAM depth 78) from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-047",
+      "name": "E. Okoye",
+      "pos": "WILL",
+      "cls": "SO(RS)",
+      "num": "—",
+      "ovr": 74,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "WILL",
+      "stars": "",
+      "key": "88 ACC • 82 AGI • 81 SPD • 81 COD • 80 AWR • 77 STR",
+      "role": "WILL2",
+      "bio": "WILL from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-048",
+      "name": "O. Okaka",
+      "pos": "SAM",
+      "cls": "SR",
+      "num": "—",
+      "ovr": 68,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "SAM",
+      "stars": "",
+      "key": "84 ACC • 79 SPD • 78 AGI • 72 AWR • 72 PRC",
+      "role": "SAM3",
+      "bio": "SAM from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-049",
+      "name": "Kamar Mothudi",
+      "pos": "MIKE",
+      "cls": "SO(RS)",
+      "num": "—",
+      "ovr": 78,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "MIKE (Depth 79)",
+      "stars": "Team Tackles Leader",
+      "key": "90 ACC • 86 AGI • 84 SPD • 83 COD • 83 PRC • 78 STR",
+      "role": "MIKE • Defensive Signal-Caller",
+      "bio": "Active sideline-to-sideline linebacker tied for the team lead in tackles through Week 1.",
+      "seasonTotals": "W0–W1: 14 tkl • 1 TFL • 0.5 sack • 1 PD",
+      "advanced": "13 solo / 1 ast in W0–W1",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "8 solo tkl, 1 PD",
+          "gameId": "game-6db23d09ab0cfbc5"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "6 tkl (5 solo), 1 TFL, 0.5 sack",
+          "gameId": "game-325b0e0d4474849f"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-050",
+      "name": "Jernigan",
+      "pos": "MIKE",
+      "cls": "SO(RS)",
+      "num": "—",
+      "ovr": 74,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "MIKE",
+      "stars": "",
+      "key": "90 ACC • 85 AGI • 83 SPD • 81 COD • 81 PRC • 77 AWR",
+      "role": "MIKE2",
+      "bio": "MIKE from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-051",
+      "name": "Hampton",
+      "pos": "MIKE",
+      "cls": "JR",
+      "num": "—",
+      "ovr": 73,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "MIKE",
+      "stars": "",
+      "key": "85 ACC • 81 SPD • 80 AGI • 80 COD • 78 AWR • 75 STR",
+      "role": "MIKE3",
+      "bio": "MIKE from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-052",
+      "name": "Jayden Wayne",
+      "pos": "SAM",
+      "cls": "SR",
+      "num": "—",
+      "ovr": 73,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "SAM (WILL depth 74)",
+      "stars": "Senior Defender",
+      "key": "87 ACC • 84 PRC • 83 SPD • 83 AWR • 78 AGI",
+      "role": "SAM • Edge/LB",
+      "bio": "Consistent senior defender tied with Mothudi for 14 tackles through Weeks 0–1.",
+      "seasonTotals": "W0–W1: 14 tkl • 1 PD",
+      "advanced": "—",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "7 tkl (6 solo), 1 PD",
+          "gameId": "game-6db23d09ab0cfbc5"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "7 tkl (4 solo)",
+          "gameId": "game-325b0e0d4474849f"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-053",
+      "name": "Beadles",
+      "pos": "SAM",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 71,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "SAM",
+      "stars": "",
+      "key": "86 PRC • 84 AWR • 83 ACC • 82 STR • 76 SPD",
+      "role": "SAM2",
+      "bio": "SAM from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-054",
+      "name": "Pierce",
+      "pos": "WILL",
+      "cls": "JR(RS)",
+      "num": "—",
+      "ovr": 68,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "WILL",
+      "stars": "",
+      "key": "83 ACC • 76 SPD • 75 AGI • 75 PRC • 73 STR • 73 AWR",
+      "role": "WILL3",
+      "bio": "WILL from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-055",
+      "name": "Daniel Harris",
+      "pos": "CB",
+      "cls": "SR",
+      "num": "—",
+      "ovr": 85,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "CB (Depth 86)",
+      "stars": "W0–W1: 8 tkl",
+      "key": "95 SPD • 93 ACC • 91 AGI • 89 COD • 83 AWR • 80 PRC",
+      "role": "DEF",
+      "bio": "Consistent contributor in the secondary.",
+      "seasonTotals": "W0–W1: 8 tkl",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-056",
+      "name": "Ricky Fletcher",
+      "pos": "CB",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 82,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "CB",
+      "stars": "W0 INT • W2 Pac-12 Defensive POTW",
+      "key": "91 ACC • 89 SPD • 88 AGI • 85 COD • 85 AWR • 85 PRC",
+      "role": "CB/S • Secondary (W2 POTW: 6 tkl / 2 PBU award screen)",
+      "bio": "Recorded Cal's first interception of the 2026 season at Virginia.",
+      "seasonTotals": "W0–W1: 12 tkl • 1 INT",
+      "advanced": "—",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "7 tkl, 1 INT (5 yds)",
+          "gameId": "game-6db23d09ab0cfbc5"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "5 tkl (1 solo, 4 ast)",
+          "gameId": "game-325b0e0d4474849f"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-057",
+      "name": "J. Young",
+      "pos": "CB",
+      "cls": "FR(RS)",
+      "num": "—",
+      "ovr": 79,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "CB",
+      "stars": "",
+      "key": "95 ACC • 93 SPD • 91 AGI • 87 COD • 73 PRC",
+      "role": "CB3",
+      "bio": "CB from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-058",
+      "name": "K. Hudson",
+      "pos": "CB",
+      "cls": "FR(RS)",
+      "num": "—",
+      "ovr": 76,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "CB",
+      "stars": "",
+      "key": "91 ACC • 89 COD • 88 SPD • 88 AGI • 73 AWR",
+      "role": "CB4",
+      "bio": "CB from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-059",
+      "name": "M. Groves-Killebrew",
+      "pos": "CB",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 74,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "CB",
+      "stars": "",
+      "key": "94 ACC • 92 SPD • 91 AGI • 87 COD • 69 AWR",
+      "role": "CB5",
+      "bio": "CB from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-060",
+      "name": "Kingston Lopa",
+      "pos": "DB",
+      "cls": "SO(RS)",
+      "num": "—",
+      "ovr": 86,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "FS (Depth 87)",
+      "stars": "W0 Sack / W1 INT",
+      "key": "91 PRC • 90 ACC • 90 AWR • 88 SPD • 87 AGI • 86 COD",
+      "role": "DB • Turnover Maker",
+      "bio": "Made splash plays in both Week 0 (sack, TFL) and Week 1 (interception returned 11 yards).",
+      "seasonTotals": "W0–W1: 9 tkl • 1 TFL • 1 sack • 1 INT",
+      "advanced": "—",
+      "gameLog": [
+        {
+          "wk": "W0",
+          "opp": "@ Virginia",
+          "line": "6 tkl, 1 TFL, 1 sack, 1 PD",
+          "gameId": "game-6db23d09ab0cfbc5"
+        },
+        {
+          "wk": "W1",
+          "opp": "@ UCLA",
+          "line": "3 tkl, 1 INT (11 yds)",
+          "gameId": "game-325b0e0d4474849f"
+        }
+      ]
+    },
+    {
+      "id": "CAL26-061",
+      "name": "Sanford",
+      "pos": "DB",
+      "cls": "SR",
+      "num": "—",
+      "ovr": 76,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "FS",
+      "stars": "",
+      "key": "93 ACC • 92 SPD • 88 AGI • 86 COD • 74 PRC",
+      "role": "FS2",
+      "bio": "FS from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-062",
+      "name": "Dunn",
+      "pos": "DB",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 75,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "FS",
+      "stars": "",
+      "key": "89 ACC • 87 SPD • 85 AGI • 84 COD • 77 PRC • 75 AWR",
+      "role": "FS3",
+      "bio": "FS from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-063",
+      "name": "Manutai",
+      "pos": "DB",
+      "cls": "SO",
+      "num": "—",
+      "ovr": null,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "FS (Alt 78; base unverified)",
+      "stars": "",
+      "key": "91 ACC • 88 AGI • 87 SPD • 86 COD • 79 PRC • 76 AWR",
+      "role": "FS4",
+      "bio": "FS (Alt 78; base unverified) from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-064",
+      "name": "Isaiah Crosby",
+      "pos": "DB",
+      "cls": "JR(RS)",
+      "num": "—",
+      "ovr": 81,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "SS (Depth 82)",
+      "stars": "W0–W1: 7 tkl",
+      "key": "93 ACC • 92 AGI • 90 SPD • 90 COD • 80 AWR • 78 PRC",
+      "role": "DEF",
+      "bio": "Secondary contributor through Week 1.",
+      "seasonTotals": "W0–W1: 7 tkl",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-065",
+      "name": "Sidney",
+      "pos": "DB",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 77,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "SS",
+      "stars": "",
+      "key": "91 ACC • 90 SPD • 88 AGI • 86 COD • 78 PRC • 75 AWR",
+      "role": "SS2",
+      "bio": "SS from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-066",
+      "name": "Hurst Jr.",
+      "pos": "DB",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 73,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "SS",
+      "stars": "",
+      "key": "90 ACC • 88 SPD • 86 AGI • 86 COD • 74 PRC • 70 AWR",
+      "role": "SS3",
+      "bio": "SS from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-067",
+      "name": "Towns McGough",
+      "pos": "K",
+      "cls": "SO(RS)",
+      "num": "33",
+      "ovr": 78,
+      "height": "6'0\"",
+      "weight": "200 lbs",
+      "hometown": "Auburn, AL",
+      "archetype": "Power Kicker",
+      "stars": "Special Teams",
+      "key": "93 KPW • 88 KAC • 72 SPD • 72 ACC • 59 AWR",
+      "role": "K1",
+      "bio": "Starting kicker through Week 1.",
+      "seasonTotals": "W0–W1: 5/5 XP, 0/1 FG",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-068",
+      "name": "C. Meyer",
+      "pos": "K",
+      "cls": "SR(RS)",
+      "num": "—",
+      "ovr": 74,
+      "height": "—",
+      "weight": "—",
+      "hometown": "—",
+      "archetype": "Kicker",
+      "stars": "",
+      "key": "87 KPW • 82 KAC • 70 ACC • 69 SPD • 60 AWR",
+      "role": "K2",
+      "bio": "Kicker from Cal's 2026 preseason baseline.",
+      "seasonTotals": "—",
+      "advanced": "—",
+      "gameLog": []
+    },
+    {
+      "id": "CAL26-069",
+      "name": "Angus Davies",
+      "pos": "P",
+      "cls": "SR",
+      "num": "29",
+      "ovr": 80,
+      "height": "6'1\"",
+      "weight": "210 lbs",
+      "hometown": "Torquay",
+      "archetype": "Power Punter",
+      "stars": "Special Teams",
+      "key": "92 KPW • 88 KAC • 66 AWR • 66 ACC • 59 SPD",
+      "role": "P1",
+      "bio": "Starting punter through Week 1.",
+      "seasonTotals": "W0–W1: 8 punts, 325 yds (40.6 avg)",
+      "advanced": "—",
+      "gameLog": []
+    }
+  ],
+  "recruitingBoard": [
+    {
+      "name": "Manu Raines",
+      "pos": "RT",
+      "stars": "5★",
+      "status": "TOP 5",
+      "id": "recruit-a2e3e050cfa2edf0",
+      "calRank": "Cal #1 · Top five"
+    },
+    {
+      "name": "Brett Bosch",
+      "pos": "TE",
+      "stars": "4★",
+      "status": "OPEN",
+      "id": "recruit-f2a175519c556699",
+      "calRank": "LSU leads"
+    },
+    {
+      "name": "Titus Davis",
+      "pos": "RT",
+      "stars": "3★",
+      "status": "COMMITTED",
+      "id": "recruit-367b03a91e5260c2",
+      "calRank": "Verbal commitment",
+      "notes": "First confirmed 2027 verbal commitment."
+    },
+    {
+      "name": "Darryl Addai",
+      "pos": "LG",
+      "stars": "3★",
+      "status": "TOP 5",
+      "id": "recruit-f81d72964ebd08af",
+      "calRank": "Cal #1"
+    },
+    {
+      "name": "Gil Marshall",
+      "pos": "ATH/WR",
+      "stars": "3★",
+      "status": "VISIT W4",
+      "id": "recruit-a4b53eeaddc94c86",
+      "calRank": "Week 4 visit"
+    },
+    {
+      "name": "Sam Tafoya",
+      "pos": "C",
+      "stars": "3★",
+      "status": "VISIT W4",
+      "id": "recruit-8d27e1aa3fce4529",
+      "calRank": "Week 4 visit"
+    },
+    {
+      "name": "Jeff Sauerbrun",
+      "pos": "TE",
+      "stars": "3★",
+      "status": "VISIT W4",
+      "id": "recruit-c8605599347871c4",
+      "calRank": "Cal leads · Week 4 visit"
+    }
+  ],
+  "milestones": [
+    {
+      "week": "W0",
+      "player": "Adrian Mercer",
+      "milestone": "Coaching debut at California (@ Virginia)",
+      "id": "event-10e86229a38ae952",
+      "playerIds": [],
+      "recruitIds": [],
+      "gameId": "game-6db23d09ab0cfbc5"
+    },
+    {
+      "week": "W0",
+      "player": "Adrian Mercer",
+      "milestone": "First loss of Mercer era (21–33 @ Virginia)",
+      "id": "event-04dad4a15c5297e1",
+      "playerIds": [],
+      "recruitIds": [],
+      "gameId": "game-6db23d09ab0cfbc5"
+    },
+    {
+      "week": "W0",
+      "player": "Adam Mohammed",
+      "milestone": "First 3-rushing-TD game (19/62/3, 130 scrim yds)",
+      "id": "event-32882d43b6eff7ed",
+      "playerIds": [
+        "CAL26-004"
+      ],
+      "recruitIds": [],
+      "gameId": "game-6db23d09ab0cfbc5"
+    },
+    {
+      "week": "W0",
+      "player": "Adam Mohammed",
+      "milestone": "First individual award (Pac-12 Offensive POTW)",
+      "id": "event-03ee9f3c5b9fb5c8",
+      "playerIds": [
+        "CAL26-004"
+      ],
+      "recruitIds": [],
+      "gameId": "game-6db23d09ab0cfbc5"
+    },
+    {
+      "week": "W1",
+      "player": "Ian Strong",
+      "milestone": "First major breakout receiving game (13/176/1 @ UCLA)",
+      "id": "event-aefba23de0144bb7",
+      "playerIds": [
+        "CAL26-010"
+      ],
+      "recruitIds": [],
+      "gameId": "game-325b0e0d4474849f"
+    },
+    {
+      "week": "W1",
+      "player": "Daniel McMorris",
+      "milestone": "First career start at RT (0 sacks, 1 pancake)",
+      "id": "event-4421ab05a5d4fb5f",
+      "playerIds": [
+        "CAL26-033"
+      ],
+      "recruitIds": [],
+      "gameId": "game-325b0e0d4474849f"
+    },
+    {
+      "week": "W1",
+      "player": "California",
+      "milestone": "First conference loss (14–20 @ UCLA)",
+      "id": "event-78bda0b89fe9594b",
+      "playerIds": [],
+      "recruitIds": [],
+      "gameId": "game-325b0e0d4474849f"
+    },
+    {
+      "week": "W2",
+      "player": "Adrian Mercer",
+      "milestone": "First victory of Mercer era (58–17 vs FCS West)",
+      "id": "event-b06aeb7bbaee685a",
+      "playerIds": [],
+      "recruitIds": [],
+      "gameId": "game-5303d072cbf06b45"
+    },
+    {
+      "week": "W2",
+      "player": "Jaron-Keawe Sagapolutele",
+      "milestone": "First 5-passing-TD game (23/34, 377, 5/0, 209.3 rtg)",
+      "id": "event-a8f972b0238d2d9b",
+      "playerIds": [
+        "CAL26-001"
+      ],
+      "recruitIds": [],
+      "gameId": "game-5303d072cbf06b45"
+    },
+    {
+      "week": "W2",
+      "player": "Adam Mohammed",
+      "milestone": "First recovered 100-yd rushing game (20/104, 5.20 YPC)",
+      "id": "event-e8ba5edf34c11f44",
+      "playerIds": [
+        "CAL26-004"
+      ],
+      "recruitIds": [],
+      "gameId": "game-5303d072cbf06b45"
+    },
+    {
+      "week": "W2",
+      "player": "Carter Vargas",
+      "milestone": "78-yd rushing touchdown (final 3 drives)",
+      "id": "event-e127a362ce44c389",
+      "playerIds": [
+        "CAL26-006"
+      ],
+      "recruitIds": [],
+      "gameId": "game-5303d072cbf06b45"
+    },
+    {
+      "week": "W3 Cycle",
+      "player": "Titus Davis",
+      "milestone": "First confirmed 2027 verbal commitment of Mercer era",
+      "id": "event-476fc59bfd65ec46",
+      "playerIds": [],
+      "recruitIds": [
+        "recruit-367b03a91e5260c2"
+      ],
+      "gameId": "game-99683724f51e7975"
+    },
+    {
+      "week": "W2",
+      "player": "Ricky Fletcher",
+      "milestone": "Pac-12 Defensive POTW (award screen: 6 tkl, 2 PBU; box score: 7 tkl)",
+      "id": "event-58a2c0f30462c88f",
+      "playerIds": [
+        "CAL26-056"
+      ],
+      "recruitIds": [],
+      "gameId": "game-5303d072cbf06b45"
+    }
+  ],
+  "records": [
+    {
+      "scope": "Season",
+      "metric": "Pass Yards",
+      "holder": "Jared Goff (2015)",
+      "value": "4,719",
+      "current": "JKS: 950 (20.1%)"
+    },
+    {
+      "scope": "Season",
+      "metric": "Pass TDs",
+      "holder": "Jared Goff (2015)",
+      "value": "43",
+      "current": "JKS: 7 (16.3%)"
+    },
+    {
+      "scope": "Game",
+      "metric": "Pass Yards",
+      "holder": "Jared Goff",
+      "value": "542",
+      "current": "JKS High: 377"
+    },
+    {
+      "scope": "Career",
+      "metric": "Pass Yards",
+      "holder": "Jared Goff",
+      "value": "12,200",
+      "current": "JKS prov.: 4,404 (36.1%)"
+    },
+    {
+      "scope": "Career",
+      "metric": "NCAA Pass Eff.",
+      "holder": "Aaron Rodgers",
+      "value": "150.3",
+      "current": "JKS 2026: 140.4"
+    },
+    {
+      "scope": "Season",
+      "metric": "Pass Eff.",
+      "holder": "Dave Barr",
+      "value": "164.5",
+      "current": "JKS 2026: 140.4"
+    },
+    {
+      "scope": "Season",
+      "metric": "Rec Yards",
+      "holder": "Geoff McArthur",
+      "value": "1,504",
+      "current": "Strong: 405 (26.9%)"
+    },
+    {
+      "scope": "Season",
+      "metric": "Receptions",
+      "holder": "Jacob De Jesus",
+      "value": "108",
+      "current": "Strong: 26 (24.1%)"
+    },
+    {
+      "scope": "Career",
+      "metric": "Receptions",
+      "holder": "Keenan Allen",
+      "value": "205",
+      "current": "—"
+    },
+    {
+      "scope": "Season",
+      "metric": "Rush Yards",
+      "holder": "J.J. Arrington",
+      "value": "2,018",
+      "current": "Mohammed: 223 (11.1%)"
+    },
+    {
+      "scope": "Season",
+      "metric": "Rush TDs",
+      "holder": "Arrington/Forsett/Best",
+      "value": "15",
+      "current": "Mohammed: 3 (20.0%)"
+    },
+    {
+      "scope": "Game",
+      "metric": "Rush Yards",
+      "holder": "Jahvid Best",
+      "value": "311",
+      "current": "Mohammed High: 104"
+    },
+    {
+      "scope": "Season",
+      "metric": "Tackles",
+      "holder": "Evan Weaver",
+      "value": "182",
+      "current": "Mothudi/Wayne: 14 (W0–W1)"
+    },
+    {
+      "scope": "Season",
+      "metric": "Sacks",
+      "holder": "Ryan Riddle",
+      "value": "14.5",
+      "current": "—"
+    },
+    {
+      "scope": "Season",
+      "metric": "Interceptions",
+      "holder": "Deltha O'Neal",
+      "value": "9",
+      "current": "Fletcher/Lopa: 1"
+    }
+  ],
+  "storylineTracker": [
+    {
+      "id": "CAL26-A01",
+      "title": "The Berkeley Blueprint (Identity & Down/Distance)",
+      "status": "Developing",
+      "origin": "Preseason / Week 0 @ Virginia",
+      "receipt": "Mercer vowed to 'prioritize down and distance' after 3/12 on 3rd downs at UVA and: \"Execution , we got too complacent once we had the league and we lost that aggressiveness , we still haven’t figured out the run game and that’s halted our offensive ceiling so far we need to figure that out.\" (UCLA postgame).",
+      "current": "W2 jumped to 85% red-zone TD rate & 647 yds vs FCS West. Arizona in Week 3 is the real FBS test."
+    },
+    {
+      "id": "CAL26-A02",
+      "title": "First QB Lineage: Jaron-Keawe Sagapolutele",
+      "status": "Escalating",
+      "origin": "Inside the Headset Ep. 01",
+      "receipt": "Mercer said the next step for JKS is 'between the ears—fixing mental lapses' and leadership.",
+      "current": "4 INTs in W0–W1 (2 UVA, 2 UCLA), then 377 yds, 5 TD, 0 INT vs FCS West. Total: 80/123 (65.0%), 950 yds, 7 TD / 4 INT, 140.4 rating."
+    },
+    {
+      "id": "CAL26-A03",
+      "title": "The Senior WR Window (Ian Strong)",
+      "status": "Active",
+      "origin": "Preseason / Week 1 @ UCLA",
+      "receipt": "Strong (89 OVR) exploded for 13/176/1 at UCLA (63.8% of pass yds) and 9/186/1 vs FCS West.",
+      "current": "26 rec, 405 yds, 2 TD through 3 games (42.6% of Cal's passing yards). Hendricks added 2 TDs in W2."
+    },
+    {
+      "id": "CAL26-A04",
+      "title": "Blindside Protection & Redshirt Watch (McMorris / Arop)",
+      "status": "Active",
+      "origin": "Preseason / Week 1 @ UCLA",
+      "receipt": "Natural LT Jacob Arop (RT1, guarding left-handed JKS's blindside) strained his quad before UCLA; true freshman Daniel McMorris started in his place (1 pancake, 0 sacks credited).",
+      "current": "Redshirt decision for McMorris and Arop's recovery timeline remain open storylines entering Week 3 vs Arizona."
+    },
+    {
+      "id": "CAL26-A05",
+      "title": "Rushing Sustainability & Adam Mohammed",
+      "status": "Under Scrutiny",
+      "origin": "Week 0 @ Virginia",
+      "receipt": "Mercer: 'I have to do better scheming the run game.' Cal posted 47 yds (UVA) and 53 yds (UCLA).",
+      "current": "W2 posted 270 yds (Mohammed 20/104, Emory 63/2 TD, Vargas 94/1 TD incl. 78-yd run). Mohammed rested 2H with foot pain."
+    },
+    {
+      "id": "CAL26-A06",
+      "title": "2027 Trench Recruiting (Raines, Davis, TE Battle)",
+      "status": "Active",
+      "origin": "Week 1 Recruiting Dossier",
+      "receipt": "Titus Davis (3★ RT, San Diego) & Darryl Addai (3★ LG) ranked Cal #1; 5★ OT Manu Raines (#22 Nat / #2 State) sat at #8.",
+      "current": "Davis committed (first 2027 verbal). Raines trimmed to Top 5 (Cal, Nebraska, Texas, Oregon, BYU)."
+    },
+    {
+      "id": "CAL26-ITH-01",
+      "title": "Inside the Headset Ep. 01 — Verbatim Archive",
+      "status": "Locked",
+      "origin": "Preseason Podcast (Elena Park & Marcus Bell)",
+      "receipt": "Mercer (verbatim): 'I think just the raw talent his arm is live , he can put great touch on the intermediate levels given his age, the next step again is between the ears fixing some of the mental lapses being able to progress through reads and read the game better, I think growing as a leader for him as well I’m excited to see his growth this year'"
+    }
+  ],
+  "opponentScouting": {
+    "week": 3,
+    "team": "Arizona Wildcats",
+    "record": "1–2 (1–1 Pac-12)",
+    "standing": "5th in Pac-12 (Cal is 12th)",
+    "ratings": {
+      "OVR": 82,
+      "OFF": 84,
+      "DEF": 81
+    },
+    "offense": [
+      "Noah Fifita (QB): 65/116, 766 pass yds, 4 TD, 5 INT",
+      "Reescano (RB): 36 car, 176 yds, 3 TD • Q. Craig (RB): 25 car, 72 yds",
+      "Tre Spivey (WR): 20 rec, 246 yds, 2 TD • I. Mizell: 11/195/1 • G. Richardson: 15/156/1"
+    ],
+    "defense": [
+      "Taye Brown: 18 tkl • E. Roussaw Jr.: 17 tkl • C. Kennedy: 17 tkl",
+      "D. Bootle: 15 tkl • M. Hartzog: 14 tkl • C. Chapa: 12 tkl • J. Cole: 12 tkl"
+    ]
+  },
+  "nationalContext": {
+    "asOf": "Week 3 Pregame (2026)",
+    "rankings": [
+      {
+        "rank": 1,
+        "team": "Ohio State",
+        "note": "National leader"
+      },
+      {
+        "rank": 2,
+        "team": "Notre Dame",
+        "note": "Championship contender"
+      },
+      {
+        "rank": 5,
+        "team": "BYU",
+        "note": "3–0, emerging Pac-12 contender"
+      },
+      {
+        "rank": 20,
+        "team": "Virginia",
+        "note": "Cal's Week 0 opponent is now ranked"
+      }
+    ],
+    "storylines": [
+      "Oregon is 0–3 — major early-season disappointment and national storyline."
+    ],
+    "heismanWatch": [
+      {
+        "rank": 1,
+        "player": "Bear Bachmeier",
+        "school": "BYU"
+      },
+      {
+        "rank": 2,
+        "player": "John Mateer",
+        "school": "Oklahoma"
+      },
+      {
+        "rank": 3,
+        "player": "DeSean Bishop",
+        "school": "Tennessee"
+      },
+      {
+        "rank": 4,
+        "player": "Kevin Jennings",
+        "school": "SMU"
+      }
+    ],
+    "preseasonPoll": [
+      "1. Ohio State",
+      "2. Oregon",
+      "3. Notre Dame",
+      "4. Georgia",
+      "5. Indiana",
+      "6. Miami",
+      "7. Texas",
+      "8. Texas A&M",
+      "9. Ole Miss",
+      "10. Oklahoma",
+      "11. LSU",
+      "12. BYU",
+      "13. Alabama",
+      "14. Michigan",
+      "15. USC",
+      "16. Texas Tech",
+      "17. Penn State",
+      "18. Iowa",
+      "19. Utah",
+      "20. Tennessee",
+      "21. Houston",
+      "22. SMU",
+      "23. Washington",
+      "24. Louisville",
+      "25. Florida"
+    ]
+  },
+  "accounts": {
+    "@CoachMercer_Cal": {
+      "name": "Adrian Mercer",
+      "handle": "@CoachMercer_Cal",
+      "initials": "AM",
+      "color": "#003262",
+      "textColor": "#FDB515",
+      "verified": true,
+      "badge": "blue",
+      "group": "Cal",
+      "outlet": "California OC",
+      "lore": "Sacramento-born offensive coordinator (34). Sacramento State alum. Installing the Multiple Pro-Spread V2.0 at Cal.",
+      "id": "@CoachMercer_Cal",
+      "avatar": "public/images/ASSET-MERCER-REF-001_Adrian_Mercer_Likeness.jpeg",
+      "pfp": "public/images/ASSET-MERCER-REF-001_Adrian_Mercer_Likeness.jpeg"
+    },
+    "@CalFootball": {
+      "name": "Cal Football",
+      "handle": "@CalFootball",
+      "initials": "CAL",
+      "color": "#002347",
+      "textColor": "#FDB515",
+      "verified": true,
+      "badge": "gold",
+      "group": "Cal",
+      "outlet": "Official Athletics",
+      "lore": "Official California Golden Bears Football account. Final scores, game notes, awards, and highlights.",
+      "id": "@CalFootball",
+      "avatar": "public/images/19A0131F-F1E0-48C2-8E55-30FC8FEE28EE.jpeg",
+      "pfp": "public/images/19A0131F-F1E0-48C2-8E55-30FC8FEE28EE.jpeg"
+    },
+    "@NinaTorresCFB": {
+      "name": "Nina Torres",
+      "handle": "@NinaTorresCFB",
+      "initials": "NT",
+      "color": "#1E3A5F",
+      "verified": true,
+      "badge": "blue",
+      "group": "Media",
+      "outlet": "The Berkeley Beat",
+      "lore": "Lead Cal beat writer since 2022. Crisp, fair, slightly guarded—holds Mercer to his postgame quotes.",
+      "id": "@NinaTorresCFB",
+      "avatar": "public/images/IMG_4413.webp",
+      "pfp": "public/images/IMG_4413.webp"
+    },
+    "@CalFilmRoom": {
+      "name": "Evan Cross",
+      "handle": "@CalFilmRoom",
+      "initials": "EC",
+      "color": "#0F172A",
+      "verified": true,
+      "badge": "blue",
+      "group": "Media",
+      "outlet": "Balance Sheet / Film",
+      "lore": "Former Pac-12 GA obsessed with All-22 spacing, condensed stacks, and EPA/play. Skeptical of FCS box scores. Dry, film-first, cites down/distance and YPC splits.",
+      "id": "@CalFilmRoom",
+      "avatar": "public/images/IMG_4432.png",
+      "pfp": "public/images/IMG_4432.png"
+    },
+    "@MarcusBellCFB": {
+      "name": "Marcus Bell",
+      "handle": "@MarcusBellCFB",
+      "initials": "MB",
+      "color": "#334155",
+      "verified": true,
+      "badge": "blue",
+      "group": "Media",
+      "outlet": "Fourth & Field",
+      "lore": "West Coast insider tracking Mercer's coaching trajectory and the JKS QB lineage.",
+      "id": "@MarcusBellCFB",
+      "avatar": "public/images/IMG_4412.webp",
+      "pfp": "public/images/IMG_4412.webp"
+    },
+    "@ElenaParkRecruits": {
+      "name": "Elena Park",
+      "handle": "@ElenaParkRecruits",
+      "initials": "EP",
+      "color": "#475569",
+      "verified": true,
+      "badge": "blue",
+      "group": "Media",
+      "outlet": "Inside the Headset",
+      "lore": "Host of Inside the Headset and co-covers Cal recruiting pipelines.",
+      "id": "@ElenaParkRecruits",
+      "avatar": "public/images/IMG_4392.webp",
+      "pfp": "public/images/IMG_4392.webp"
+    },
+    "@LeahBennettCFB": {
+      "name": "Leah Bennett",
+      "handle": "@LeahBennettCFB",
+      "initials": "LB",
+      "color": "#1D4ED8",
+      "verified": true,
+      "badge": "blue",
+      "group": "Media",
+      "outlet": "Recruiting Wire",
+      "lore": "Covers 2027 commitments (Titus Davis), Manu Raines's Top 5, TE battles, and weekend official visits. Crisp recruiting reporter; breaks visits and RPM shifts without fanboy hype.",
+      "id": "@LeahBennettCFB",
+      "avatar": "public/images/IMG_4434.png",
+      "pfp": "public/images/IMG_4434.png"
+    },
+    "@BayAreaSportsGuy": {
+      "name": "Ray Callahan",
+      "handle": "@BayAreaSportsGuy",
+      "initials": "RC",
+      "color": "#7C2D12",
+      "verified": false,
+      "group": "Media",
+      "outlet": "Local Radio",
+      "lore": "62-year-old old-school Bay Area sports radio host. Overreacts in ALL CAPS, demands 35 rushes a game, calls every close loss a disaster.",
+      "id": "@BayAreaSportsGuy",
+      "avatar": "public/images/IMG_4435.png",
+      "pfp": "public/images/IMG_4435.png"
+    },
+    "@BerkeleyBlues": {
+      "name": "Berkeley Blues",
+      "handle": "@BerkeleyBlues",
+      "initials": "BB",
+      "color": "#1E3A8A",
+      "verified": false,
+      "group": "Cal",
+      "lore": "44-year-old 2000s alumnus. Refuses to celebrate anything until Cal beats a ranked FBS front.",
+      "id": "@BerkeleyBlues",
+      "avatar": "public/images/IMG_4414.webp",
+      "pfp": "public/images/IMG_4414.webp"
+    },
+    "@OskiAfterDark": {
+      "name": "Oski After Dark",
+      "handle": "@OskiAfterDark",
+      "initials": "OA",
+      "color": "#003262",
+      "textColor": "#FDB515",
+      "verified": false,
+      "group": "Cal",
+      "lore": "20-year-old student section burner. Memes, late-night sarcasm, and reckless optimism.",
+      "id": "@OskiAfterDark",
+      "avatar": "public/images/IMG_4402.webp",
+      "pfp": "public/images/IMG_4402.webp"
+    },
+    "@StrawberryCynic": {
+      "name": "Strawberry Cynic",
+      "handle": "@StrawberryCynic",
+      "initials": "SC",
+      "color": "#374151",
+      "verified": false,
+      "group": "Cal",
+      "lore": "25-year-old grad student who immediately finds the one negative stat in a 41-point win.",
+      "id": "@StrawberryCynic",
+      "avatar": "public/images/IMG_4419.webp",
+      "pfp": "public/images/IMG_4419.webp"
+    },
+    "@TightwadHill1897": {
+      "name": "Tightwad Hill 1897",
+      "handle": "@TightwadHill1897",
+      "initials": "TH",
+      "color": "#14532D",
+      "verified": false,
+      "group": "Cal",
+      "lore": "58-year-old veteran watching from the hill above Memorial Stadium.",
+      "id": "@TightwadHill1897",
+      "avatar": "public/images/IMG_4407.webp",
+      "pfp": "public/images/IMG_4407.webp"
+    },
+    "@BlueAndGold88": {
+      "name": "Blue & Gold 88",
+      "handle": "@BlueAndGold88",
+      "initials": "BG",
+      "color": "#003262",
+      "textColor": "#FDB515",
+      "verified": false,
+      "group": "Cal",
+      "lore": "60-year-old Class of '88 alum. Relentlessly positive, loves the band.",
+      "id": "@BlueAndGold88",
+      "avatar": "public/images/IMG_4411.webp",
+      "pfp": "public/images/IMG_4411.webp"
+    },
+    "@BancroftBear": {
+      "name": "Bancroft Bear",
+      "handle": "@BancroftBear",
+      "initials": "BR",
+      "color": "#0369A1",
+      "verified": false,
+      "group": "Cal",
+      "lore": "22-year-old senior and recruiting junkie.",
+      "id": "@BancroftBear",
+      "avatar": "public/images/IMG_4425.webp",
+      "pfp": "public/images/IMG_4425.webp"
+    },
+    "@ShattuckSpirits": {
+      "name": "Shattuck Spirits",
+      "handle": "@ShattuckSpirits",
+      "initials": "SS",
+      "color": "#9A3412",
+      "verified": false,
+      "group": "Cal",
+      "lore": "27-year-old young alumna posting tailgate vibes, Memorial Stadium sunsets, and postgame pours.",
+      "id": "@ShattuckSpirits",
+      "avatar": "public/images/IMG_4426.webp",
+      "pfp": "public/images/IMG_4426.webp"
+    },
+    "@CalBandDad": {
+      "name": "Cal Band Dad",
+      "handle": "@CalBandDad",
+      "initials": "BD",
+      "color": "#1E293B",
+      "verified": false,
+      "group": "Cal",
+      "lore": "54-year-old proud dad. Focused on halftime shows, student GPA, and safe drives home.",
+      "id": "@CalBandDad",
+      "avatar": "public/images/IMG_4398.webp",
+      "pfp": "public/images/IMG_4398.webp"
+    },
+    "@Pac12Saturday": {
+      "name": "Pac-12 Saturday",
+      "handle": "@Pac12Saturday",
+      "initials": "P12",
+      "color": "#0F172A",
+      "textColor": "#38BDF8",
+      "verified": true,
+      "badge": "gold",
+      "group": "Pac-12",
+      "outlet": "Conference Studio",
+      "lore": "Scores, standings, and weekly honors across the realigned 12-team Pac-12.",
+      "id": "@Pac12Saturday",
+      "avatar": "public/images/IMG_4331.jpeg",
+      "pfp": "public/images/IMG_4331.jpeg"
+    },
+    "@WestCoastCFB": {
+      "name": "West Coast CFB",
+      "handle": "@WestCoastCFB",
+      "initials": "WC",
+      "color": "#0284C7",
+      "verified": true,
+      "badge": "blue",
+      "group": "Pac-12",
+      "outlet": "Regional Observer",
+      "lore": "Neutral regional analyst tracking power rankings, BYU vs Oregon, and Manu Raines.",
+      "id": "@WestCoastCFB",
+      "avatar": null
+    },
+    "@Pac12FilmJunkie": {
+      "name": "Pac-12 Film Junkie",
+      "handle": "@Pac12FilmJunkie",
+      "initials": "PF",
+      "color": "#1E1B4B",
+      "verified": false,
+      "group": "Pac-12",
+      "lore": "29-year-old All-22 playbook sicko covering Fifita at Arizona, Utah's front seven, and Mercer's TE sets.",
+      "id": "@Pac12FilmJunkie",
+      "avatar": null
+    },
+    "@FarmFaithful": {
+      "name": "Farm Faithful",
+      "handle": "@FarmFaithful",
+      "initials": "ST",
+      "color": "#8C1515",
+      "verified": false,
+      "group": "Rivals",
+      "lore": "Stanford rival. Snobby academic jokes and constant Big Game Axe reminders.",
+      "id": "@FarmFaithful",
+      "avatar": null
+    },
+    "@WestwoodHoopsAndFB": {
+      "name": "Westwood Bruins",
+      "handle": "@WestwoodHoopsAndFB",
+      "initials": "LA",
+      "color": "#2774AE",
+      "textColor": "#FFD100",
+      "verified": false,
+      "group": "Rivals",
+      "lore": "21-year-old UCLA undergrad still gloating over Week 1.",
+      "id": "@WestwoodHoopsAndFB",
+      "avatar": null
+    },
+    "@TrojanConquest": {
+      "name": "Trojan Conquest",
+      "handle": "@TrojanConquest",
+      "initials": "SC",
+      "color": "#990000",
+      "textColor": "#FFC72C",
+      "verified": false,
+      "group": "Rivals",
+      "lore": "USC blue-blood energy dismissing Cal until Week 10 at the Coliseum.",
+      "id": "@TrojanConquest",
+      "avatar": null
+    },
+    "@ZonaZooRed": {
+      "name": "Zona Zoo Red",
+      "handle": "@ZonaZooRed",
+      "initials": "AZ",
+      "color": "#CC0033",
+      "verified": false,
+      "group": "Rivals",
+      "lore": "Arizona student hyped for Week 3 in Berkeley.",
+      "id": "@ZonaZooRed",
+      "avatar": null
+    },
+    "@ProvoBlueNation": {
+      "name": "Provo Blue Nation",
+      "handle": "@ProvoBlueNation",
+      "initials": "BY",
+      "color": "#002E5D",
+      "verified": false,
+      "group": "Rivals",
+      "lore": "BYU supporter riding high at #5 and 3–0.",
+      "id": "@ProvoBlueNation",
+      "avatar": null
+    },
+    "@DuckTrackPanic": {
+      "name": "Duck Track Panic",
+      "handle": "@DuckTrackPanic",
+      "initials": "UO",
+      "color": "#154733",
+      "textColor": "#FEE123",
+      "verified": false,
+      "group": "Rivals",
+      "lore": "Oregon fan in full 0–3 meltdown mode.",
+      "id": "@DuckTrackPanic",
+      "avatar": null
+    },
+    "@UteDefenseFirst": {
+      "name": "Ute Defense First",
+      "handle": "@UteDefenseFirst",
+      "initials": "UT",
+      "color": "#BE0000",
+      "verified": false,
+      "group": "Rivals",
+      "lore": "49-year-old physicality purist warning Cal to bring a helmet for Week 7.",
+      "id": "@UteDefenseFirst",
+      "avatar": null
+    },
+    "@CFB_Matrix": {
+      "name": "CFB Matrix",
+      "handle": "@CFB_Matrix",
+      "initials": "MX",
+      "color": "#0F172A",
+      "verified": true,
+      "badge": "blue",
+      "group": "National",
+      "lore": "Cold analytics account dropping EPA/play and YPA percentiles.",
+      "id": "@CFB_Matrix",
+      "avatar": null
+    },
+    "@SEC_Skeptic": {
+      "name": "SEC Skeptic",
+      "handle": "@SEC_Skeptic",
+      "initials": "SE",
+      "color": "#450A0A",
+      "verified": false,
+      "group": "National",
+      "lore": "Older Southern troll dismissing every West Coast stat.",
+      "id": "@SEC_Skeptic",
+      "avatar": null
+    },
+    "@Hayesfawcett3": {
+      "name": "Hayes Fawcett",
+      "handle": "@Hayesfawcett3",
+      "initials": "HF",
+      "color": "#0A0A0A",
+      "textColor": "#FFFFFF",
+      "verified": true,
+      "badge": "blue",
+      "group": "Media",
+      "outlet": "On3 Recruits",
+      "lore": "Commitment graphics and breaking recruiting news across college football. 'BREAKING: ...'",
+      "id": "@Hayesfawcett3",
+      "avatar": "public/images/1FD24B08-B219-442B-999C-80431E221BF1.jpeg",
+      "pfp": "public/images/1FD24B08-B219-442B-999C-80431E221BF1.jpeg"
+    },
+    "@BruceFeldmanCFB": {
+      "name": "Bruce Feldman",
+      "handle": "@BruceFeldmanCFB",
+      "initials": "BF",
+      "color": "#1F2937",
+      "textColor": "#F9FAFB",
+      "verified": true,
+      "badge": "blue",
+      "group": "National",
+      "outlet": "The Athletic / FOX",
+      "lore": "Senior CFB insider. Freaks List, coaching buzz, and West Coast sources.",
+      "id": "@BruceFeldmanCFB",
+      "avatar": "public/images/76907555-AD4E-461C-815F-9312A00187B2.jpeg",
+      "pfp": "public/images/76907555-AD4E-461C-815F-9312A00187B2.jpeg"
+    },
+    "@PeteThamel": {
+      "name": "Pete Thamel",
+      "handle": "@PeteThamel",
+      "initials": "PT",
+      "color": "#991B1B",
+      "textColor": "#FFFFFF",
+      "verified": true,
+      "badge": "blue",
+      "group": "National",
+      "outlet": "ESPN",
+      "lore": "ESPN senior college football writer. Injury reports, coaching moves, and league intel.",
+      "id": "@PeteThamel",
+      "avatar": "public/images/BA60A906-5053-47A7-98FA-AA939EEA9BE6.jpeg",
+      "pfp": "public/images/BA60A906-5053-47A7-98FA-AA939EEA9BE6.jpeg"
+    },
+    "@BrettMcMurphy": {
+      "name": "Brett McMurphy",
+      "handle": "@BrettMcMurphy",
+      "initials": "BM",
+      "color": "#0F172A",
+      "textColor": "#F59E0B",
+      "verified": true,
+      "badge": "blue",
+      "group": "National",
+      "outlet": "Action Network / On3",
+      "lore": "College football insider tracking bowl projections, rankings, and realignment.",
+      "id": "@BrettMcMurphy",
+      "avatar": "public/images/C177A12C-4186-4036-846D-8C23EA2B2631.png",
+      "pfp": "public/images/C177A12C-4186-4036-846D-8C23EA2B2631.png"
+    },
+    "@AriWasserman": {
+      "name": "Ari Wasserman",
+      "handle": "@AriWasserman",
+      "initials": "AW",
+      "color": "#1E3A8A",
+      "textColor": "#FFFFFF",
+      "verified": true,
+      "badge": "blue",
+      "group": "National",
+      "outlet": "On3",
+      "lore": "Recruiting-focused national analyst obsessed with star counts and blue-chip ratios.",
+      "id": "@AriWasserman",
+      "avatar": "public/images/9FF4B117-76B1-4CAF-BC6D-84CEDA59BD42.jpeg",
+      "pfp": "public/images/9FF4B117-76B1-4CAF-BC6D-84CEDA59BD42.jpeg"
+    },
+    "@SteveWiltfong": {
+      "name": "Steve Wiltfong",
+      "handle": "@SteveWiltfong",
+      "initials": "SW",
+      "color": "#0369A1",
+      "textColor": "#FFFFFF",
+      "verified": true,
+      "badge": "blue",
+      "group": "Media",
+      "outlet": "On3 Recruits",
+      "lore": "VP of Recruiting at On3. Prediction Machine (RPM) picks and Top 5 intel.",
+      "id": "@SteveWiltfong",
+      "avatar": "public/images/33DE450A-D1AB-4754-BDF3-87B53A836BD9.jpeg",
+      "pfp": "public/images/33DE450A-D1AB-4754-BDF3-87B53A836BD9.jpeg"
+    },
+    "@GregBiggins": {
+      "name": "Greg Biggins",
+      "handle": "@GregBiggins",
+      "initials": "GB",
+      "color": "#065F46",
+      "textColor": "#FFFFFF",
+      "verified": true,
+      "badge": "blue",
+      "group": "Pac-12",
+      "outlet": "247Sports West",
+      "lore": "Longtime West Coast recruiting analyst covering California, Arizona, and the Pac-12.",
+      "id": "@GregBiggins",
+      "avatar": "public/images/6BCABDDA-AF47-43C5-A39F-D54514BF09B6.jpeg",
+      "pfp": "public/images/6BCABDDA-AF47-43C5-A39F-D54514BF09B6.jpeg"
+    },
+    "@BrandonHuffman": {
+      "name": "Brandon Huffman",
+      "handle": "@BrandonHuffman",
+      "initials": "BH",
+      "color": "#334155",
+      "textColor": "#38BDF8",
+      "verified": true,
+      "badge": "blue",
+      "group": "Pac-12",
+      "outlet": "247Sports West",
+      "lore": "National recruiting editor focused on West Coast trenches and QB pipelines.",
+      "id": "@BrandonHuffman",
+      "avatar": null
+    },
+    "@JoshPateCFB": {
+      "name": "Josh Pate",
+      "handle": "@JoshPateCFB",
+      "initials": "JP",
+      "color": "#18181B",
+      "textColor": "#FACC15",
+      "verified": true,
+      "badge": "blue",
+      "group": "National",
+      "outlet": "Josh Pate's CFB Show",
+      "lore": "Late-night CFB truth-teller. 'We don't deal in box scores around here, we deal in reality.'",
+      "id": "@JoshPateCFB",
+      "avatar": "public/images/88C87FC5-0FF3-4207-BFF8-696A4921AFC1.jpeg",
+      "pfp": "public/images/88C87FC5-0FF3-4207-BFF8-696A4921AFC1.jpeg"
+    },
+    "@JoelKlatt": {
+      "name": "Joel Klatt",
+      "handle": "@JoelKlatt",
+      "initials": "JK",
+      "color": "#1E293B",
+      "textColor": "#E2E8F0",
+      "verified": true,
+      "badge": "blue",
+      "group": "National",
+      "outlet": "FOX Sports",
+      "lore": "FOX lead CFB analyst and host of The Joel Klatt Show. Big on QB development and scheme.",
+      "id": "@JoelKlatt",
+      "avatar": "public/images/5E2DABD9-1594-40D3-BB4A-8095980697BD.jpeg",
+      "pfp": "public/images/5E2DABD9-1594-40D3-BB4A-8095980697BD.jpeg"
+    },
+    "@On3Recruits": {
+      "name": "On3 Recruits",
+      "handle": "@On3Recruits",
+      "initials": "On3",
+      "color": "#0284C7",
+      "textColor": "#FFFFFF",
+      "verified": true,
+      "badge": "gold",
+      "group": "Media",
+      "outlet": "On3 Network",
+      "lore": "Official recruiting news, Top 5 cuts, RPM predictions, and official visit buzz.",
+      "id": "@On3Recruits",
+      "avatar": "public/images/1A4B46AD-64BB-4727-9538-FA1E26D2D213.jpeg",
+      "pfp": "public/images/1A4B46AD-64BB-4727-9538-FA1E26D2D213.jpeg"
+    },
+    "@PFF_College": {
+      "name": "PFF College",
+      "handle": "@PFF_College",
+      "initials": "PFF",
+      "color": "#059669",
+      "textColor": "#FFFFFF",
+      "verified": true,
+      "badge": "gold",
+      "group": "National",
+      "outlet": "Pro Football Focus",
+      "lore": "Player grades, big-time throws, pressure rates, and EPA/play graphics.",
+      "id": "@PFF_College",
+      "avatar": "public/images/B975EDF3-2FFE-430A-BE75-10E484B2A5CE.jpeg",
+      "pfp": "public/images/B975EDF3-2FFE-430A-BE75-10E484B2A5CE.jpeg"
+    },
+    "@MemorialManiac": {
+      "name": "Memorial Maniac",
+      "handle": "@MemorialManiac",
+      "initials": "MM",
+      "color": "#003262",
+      "textColor": "#FDB515",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Season ticket holder in Section OO. Demands loud third downs and zero false starts.",
+      "id": "@MemorialManiac",
+      "avatar": "public/images/IMG_4423.webp",
+      "pfp": "public/images/IMG_4423.webp"
+    },
+    "@EastBayBear": {
+      "name": "East Bay Bear",
+      "handle": "@EastBayBear",
+      "initials": "EB",
+      "color": "#1E3A8A",
+      "textColor": "#FDE047",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Oakland native who grew up on Marshawn Lynch and DeSean Jackson highlights.",
+      "id": "@EastBayBear",
+      "avatar": "public/images/IMG_4409.webp",
+      "pfp": "public/images/IMG_4409.webp"
+    },
+    "@TelegraphAveTailgate": {
+      "name": "Telegraph Tailgate",
+      "handle": "@TelegraphAveTailgate",
+      "initials": "TT",
+      "color": "#B45309",
+      "textColor": "#FFFFFF",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Senior week planner posting gameday fits, Telegraph food spots, and Memorial vibes.",
+      "id": "@TelegraphAveTailgate",
+      "avatar": "public/images/IMG_4420.webp",
+      "pfp": "public/images/IMG_4420.webp"
+    },
+    "@CalTrenchWatch": {
+      "name": "Cal Trench Watch",
+      "handle": "@CalTrenchWatch",
+      "initials": "CT",
+      "color": "#374151",
+      "textColor": "#FDB515",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Former D-III guard obsessed with OL recruiting, pancakes, and Daniel McMorris's footwork.",
+      "id": "@CalTrenchWatch",
+      "avatar": "public/images/IMG_4408.webp",
+      "pfp": "public/images/IMG_4408.webp"
+    },
+    "@SatherGateCinema": {
+      "name": "Sather Gate Cinema",
+      "handle": "@SatherGateCinema",
+      "initials": "SG",
+      "color": "#0F172A",
+      "textColor": "#FDB515",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Posts slow-mo edits and hyping up JKS's 66-yard dime to Ian Strong.",
+      "id": "@SatherGateCinema",
+      "avatar": "public/images/IMG_4418.webp",
+      "pfp": "public/images/IMG_4418.webp"
+    },
+    "@BerkeleyDad2012": {
+      "name": "Berkeley Dad '12",
+      "handle": "@BerkeleyDad2012",
+      "initials": "BD",
+      "color": "#1E40AF",
+      "textColor": "#FFFFFF",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Still wears his faded 2012 Cal sweatshirt. Loves Adam Mohammed's hard running.",
+      "id": "@BerkeleyDad2012",
+      "avatar": "public/images/IMG_4396.webp",
+      "pfp": "public/images/IMG_4396.webp"
+    },
+    "@TucsonHeatCFB": {
+      "name": "Tucson Heat",
+      "handle": "@TucsonHeatCFB",
+      "initials": "TH",
+      "color": "#991B1B",
+      "textColor": "#FFFFFF",
+      "verified": false,
+      "group": "Rivals",
+      "lore": "Arizona fan confident Noah Fifita and Tre Spivey are going to light up Berkeley.",
+      "id": "@TucsonHeatCFB",
+      "avatar": null
+    },
+    "@PaloAltoSnob": {
+      "name": "Palo Alto Snob",
+      "handle": "@PaloAltoSnob",
+      "initials": "PA",
+      "color": "#7F1D1D",
+      "textColor": "#FFFFFF",
+      "verified": false,
+      "group": "Rivals",
+      "lore": "Stanford alum flexing US News rankings whenever football is going poorly.",
+      "id": "@PaloAltoSnob",
+      "avatar": null
+    },
+    "@PalousePopcorn": {
+      "name": "Palouse Popcorn",
+      "handle": "@PalousePopcorn",
+      "initials": "WS",
+      "color": "#9F1239",
+      "textColor": "#FFFFFF",
+      "verified": false,
+      "group": "Pac-12",
+      "lore": "Wazzu sicko watching the new Pac-12 chaos from Pullman with a cold drink.",
+      "id": "@PalousePopcorn",
+      "avatar": null
+    },
+    "@BeavsInTheRain": {
+      "name": "Beavs In The Rain",
+      "handle": "@BeavsInTheRain",
+      "initials": "OR",
+      "color": "#EA580C",
+      "textColor": "#000000",
+      "verified": false,
+      "group": "Pac-12",
+      "lore": "Oregon State loyalist enjoying Oregon's 0–3 meltdown more than his own team.",
+      "id": "@BeavsInTheRain",
+      "avatar": null
+    },
+    "@GoldenBearFaithful": {
+      "name": "Golden Bear Faithful",
+      "handle": "@GoldenBearFaithful",
+      "initials": "GF",
+      "color": "#003262",
+      "textColor": "#FDB515",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Diehard Memorial Stadium regular in a #10 jersey. Optimistic, loud on third downs, never leaves early.",
+      "id": "@GoldenBearFaithful",
+      "avatar": "public/images/IMG_4406.webp",
+      "pfp": "public/images/IMG_4406.webp"
+    },
+    "@GoCA_StudentSec": {
+      "name": "GO CA Section",
+      "handle": "@GoCA_StudentSec",
+      "initials": "GC",
+      "color": "#003262",
+      "textColor": "#FDB515",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Student section body-paint crew tracking crowd energy, late-night kickoffs, and Big Game week.",
+      "id": "@GoCA_StudentSec",
+      "avatar": "public/images/IMG_4410.webp",
+      "pfp": "public/images/IMG_4410.webp"
+    },
+    "@NorthsideBear26": {
+      "name": "Northside Bear",
+      "handle": "@NorthsideBear26",
+      "initials": "NB",
+      "color": "#1E3A8A",
+      "textColor": "#FFFFFF",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Junior living off Hearst Ave. Posts late-night postgame reactions and Memorial Stadium night shots.",
+      "id": "@NorthsideBear26",
+      "avatar": "public/images/IMG_4421.webp",
+      "pfp": "public/images/IMG_4421.webp"
+    },
+    "@HearstAveRowdy": {
+      "name": "Hearst Ave Rowdy",
+      "handle": "@HearstAveRowdy",
+      "initials": "HR",
+      "color": "#0369A1",
+      "textColor": "#FDB515",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Senior section hype account posting stadium clips and celebrating every explosive play.",
+      "id": "@HearstAveRowdy",
+      "avatar": "public/images/IMG_4422.webp",
+      "pfp": "public/images/IMG_4422.webp"
+    },
+    "@OskiGoldPup": {
+      "name": "Oski the Golden",
+      "handle": "@OskiGoldPup",
+      "initials": "OG",
+      "color": "#B45309",
+      "textColor": "#FFFFFF",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Cal bandana golden retriever account. Pure good vibes on gameday mornings.",
+      "id": "@OskiGoldPup",
+      "avatar": "public/images/IMG_4400.webp",
+      "pfp": "public/images/IMG_4400.webp"
+    },
+    "@BearsHelmetDog": {
+      "name": "Koda Bear",
+      "handle": "@BearsHelmetDog",
+      "initials": "KB",
+      "color": "#002347",
+      "textColor": "#FDB515",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Golden retriever posing next to the Cal helmet. Only tweets when the Bears win.",
+      "id": "@BearsHelmetDog",
+      "avatar": "public/images/IMG_4401.webp",
+      "pfp": "public/images/IMG_4401.webp"
+    },
+    "@CalAlumni94": {
+      "name": "Karen Takahashi",
+      "handle": "@CalAlumni94",
+      "initials": "KT",
+      "color": "#1E3A5F",
+      "textColor": "#FFFFFF",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Class of '94 alumna and longtime season-ticket holder. Balanced, thoughtful, loves good fundamentals.",
+      "id": "@CalAlumni94",
+      "avatar": "public/images/IMG_4394.webp",
+      "pfp": "public/images/IMG_4394.webp"
+    },
+    "@ScarfAndStadium": {
+      "name": "Linda Morales",
+      "handle": "@ScarfAndStadium",
+      "initials": "LM",
+      "color": "#003262",
+      "textColor": "#FDB515",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Bay Area alumna who never misses a home opener. Tracks team discipline and red-zone execution.",
+      "id": "@ScarfAndStadium",
+      "avatar": "public/images/IMG_4395.webp",
+      "pfp": "public/images/IMG_4395.webp"
+    },
+    "@BlueGoldMom": {
+      "name": "Nancy & Ray",
+      "handle": "@BlueGoldMom",
+      "initials": "NR",
+      "color": "#1E40AF",
+      "textColor": "#FFFFFF",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Retired Cal alumni couple tailgating since the '80s. Big fans of physical offensive lines.",
+      "id": "@BlueGoldMom",
+      "avatar": "public/images/IMG_4397.webp",
+      "pfp": "public/images/IMG_4397.webp"
+    },
+    "@EastBayAlumna": {
+      "name": "Diane Foster",
+      "handle": "@EastBayAlumna",
+      "initials": "DF",
+      "color": "#374151",
+      "textColor": "#FDB515",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Longtime supporter from Oakland. Cautiously optimistic about Adrian Mercer's offense.",
+      "id": "@EastBayAlumna",
+      "avatar": "public/images/IMG_4399.webp",
+      "pfp": "public/images/IMG_4399.webp"
+    },
+    "@StrawberrySection": {
+      "name": "Strawberry Section",
+      "handle": "@StrawberrySection",
+      "initials": "SS",
+      "color": "#003262",
+      "textColor": "#FDB515",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Gameday atmosphere account focused on home-field advantage, Memorial Stadium energy, and conference wins.",
+      "id": "@StrawberrySection",
+      "avatar": "public/images/IMG_4393.webp",
+      "pfp": "public/images/IMG_4393.webp"
+    },
+    "@MarinCountyBear": {
+      "name": "Marin County Bear",
+      "handle": "@MarinCountyBear",
+      "initials": "MC",
+      "color": "#0F172A",
+      "textColor": "#38BDF8",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Bay Area coastal alum who watches every game with a coffee and breaks down third-down efficiency.",
+      "id": "@MarinCountyBear",
+      "avatar": "public/images/IMG_4416.webp",
+      "pfp": "public/images/IMG_4416.webp"
+    },
+    "@PacCoastBear": {
+      "name": "Pac Coast Bear",
+      "handle": "@PacCoastBear",
+      "initials": "PC",
+      "color": "#065F46",
+      "textColor": "#FFFFFF",
+      "verified": false,
+      "group": "Cal",
+      "lore": "NorCal outdoorsy alum following recruiting pipelines and Pac-12 realignment storylines.",
+      "id": "@PacCoastBear",
+      "avatar": "public/images/IMG_4417.webp",
+      "pfp": "public/images/IMG_4417.webp"
+    },
+    "@BerkeleyBeatDesk": {
+      "name": "The Berkeley Beat",
+      "handle": "@BerkeleyBeatDesk",
+      "initials": "BB",
+      "color": "#003262",
+      "textColor": "#FDB515",
+      "verified": true,
+      "badge": "gold",
+      "group": "Media",
+      "outlet": "Flagship Publication",
+      "lore": "Official account of The Berkeley Beat. Independent coverage, film breakdowns, recruiting wire, and game-day editions.",
+      "id": "@BerkeleyBeatDesk",
+      "avatar": "public/images/IMG_4415.webp",
+      "pfp": "public/images/IMG_4415.webp"
+    },
+    "@CalScriptLogo": {
+      "name": "Cal Football Archive",
+      "handle": "@CalScriptLogo",
+      "initials": "CF",
+      "color": "#002347",
+      "textColor": "#FDB515",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Classic Cal script graphics, throwback uniforms, and school-record watch alerts.",
+      "id": "@CalScriptLogo",
+      "avatar": "public/images/IMG_4405.webp",
+      "pfp": "public/images/IMG_4405.webp"
+    },
+    "@GoldenBearHistory": {
+      "name": "Golden Bear History",
+      "handle": "@GoldenBearHistory",
+      "initials": "GB",
+      "color": "#003262",
+      "textColor": "#FDB515",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Tracks Goff, Rodgers, Best, Lynch, McArthur, and current 2026 record-chase percentages.",
+      "id": "@GoldenBearHistory",
+      "avatar": "public/images/IMG_4404.webp",
+      "pfp": "public/images/IMG_4404.webp"
+    },
+    "@GoldHelmetCal": {
+      "name": "Gold Helmet Daily",
+      "handle": "@GoldHelmetCal",
+      "initials": "GH",
+      "color": "#0F172A",
+      "textColor": "#FDB515",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Uniform combos, helmet shots, and gameday aesthetics from Berkeley.",
+      "id": "@GoldHelmetCal",
+      "avatar": "public/images/IMG_4403.webp",
+      "pfp": "public/images/IMG_4403.webp"
+    },
+    "@BearTerritoryAlt": {
+      "name": "Cal Student Crew",
+      "handle": "@BearTerritoryAlt",
+      "initials": "BT",
+      "color": "#1D4ED8",
+      "textColor": "#FFFFFF",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Student-run reaction account tracking JKS highlights, memes, and campus buzz.",
+      "id": "@BearTerritoryAlt",
+      "avatar": "public/images/IMG_4424.webp",
+      "pfp": "public/images/IMG_4424.webp"
+    },
+    "@BerkeleyFootRpt": {
+      "name": "Berkeley Football Report",
+      "handle": "@BerkeleyFootRpt",
+      "initials": "BR",
+      "color": "#003262",
+      "textColor": "#FDB515",
+      "verified": true,
+      "badge": "gold",
+      "group": "Media",
+      "outlet": "Independent Beat",
+      "lore": "No-nonsense local beat outlet focused on practice notes, injury reports, depth-chart battles, and postgame press-conference quotes.",
+      "id": "@BerkeleyFootRpt",
+      "avatar": "public/images/IMG_4432.png",
+      "pfp": "public/images/IMG_4432.png"
+    },
+    "@GoldenBearWire": {
+      "name": "Golden Bear Wire",
+      "handle": "@GoldenBearWire",
+      "initials": "GW",
+      "color": "#002347",
+      "textColor": "#FDB515",
+      "verified": true,
+      "badge": "blue",
+      "group": "Media",
+      "outlet": "USA Today / Wire",
+      "lore": "Aggregator and quick-hit beat wire: stat graphics, award announcements, player-of-the-week recaps, and Monday morning takeaways.",
+      "id": "@GoldenBearWire",
+      "avatar": "public/images/IMG_4442.png",
+      "pfp": "public/images/IMG_4442.png"
+    },
+    "@PacificGridiron": {
+      "name": "Pacific Gridiron",
+      "handle": "@PacificGridiron",
+      "initials": "PG",
+      "color": "#0F172A",
+      "textColor": "#FDB515",
+      "verified": true,
+      "badge": "blue",
+      "group": "Pac-12",
+      "outlet": "Regional Network",
+      "lore": "West Coast football desk covering the 12-team Pac-12, power rankings, coaching heat checks, and Friday night previews.",
+      "id": "@PacificGridiron",
+      "avatar": "public/images/IMG_4433.png",
+      "pfp": "public/images/IMG_4433.png"
+    },
+    "@TheCFBLedger": {
+      "name": "The CFB Ledger",
+      "handle": "@TheCFBLedger",
+      "initials": "CL",
+      "color": "#FFFFFF",
+      "textColor": "#991B1B",
+      "verified": true,
+      "badge": "blue",
+      "group": "National",
+      "outlet": "Analytics & History",
+      "lore": "Clean editorial numbers account: red-zone splits, turnover margins, third-down efficiency, and historical program comparisons.",
+      "id": "@TheCFBLedger",
+      "avatar": "public/images/IMG_4443.png",
+      "pfp": "public/images/IMG_4443.png"
+    },
+    "@CFBHistoryDesk": {
+      "name": "College Football History",
+      "handle": "@CFBHistoryDesk",
+      "initials": "CH",
+      "color": "#111827",
+      "textColor": "#F9FAFB",
+      "verified": true,
+      "badge": "blue",
+      "group": "National",
+      "outlet": "Archive",
+      "lore": "Throwback account dropping classic clips, Goff/Rodgers/Best record comparisons, and historic rivalry stats.",
+      "id": "@CFBHistoryDesk",
+      "avatar": "public/images/IMG_4447.png",
+      "pfp": "public/images/IMG_4447.png"
+    },
+    "@ZeroAndThreeDucks": {
+      "name": "0–3 Quack Attack",
+      "handle": "@ZeroAndThreeDucks",
+      "initials": "03",
+      "color": "#154733",
+      "textColor": "#FEE123",
+      "verified": false,
+      "group": "Rivals",
+      "lore": "Meme/troll account dedicated to clowning Oregon's 0–3 start and replying to every Pac-12 thread with Nike-uniform jokes.",
+      "id": "@ZeroAndThreeDucks",
+      "avatar": "public/images/IMG_4445.png",
+      "pfp": "public/images/IMG_4445.png"
+    },
+    "@DubsUpMeme": {
+      "name": "Montlake Menace",
+      "handle": "@DubsUpMeme",
+      "initials": "UW",
+      "color": "#4B2E83",
+      "textColor": "#B7A57A",
+      "verified": false,
+      "group": "Rivals",
+      "lore": "Chaotic Washington troll who drops 'Mid-12' takes, brags about Seattle rain, and stirs up Cal vs. Oregon beef.",
+      "id": "@DubsUpMeme",
+      "avatar": "public/images/IMG_4446.png",
+      "pfp": "public/images/IMG_4446.png"
+    },
+    "@CalMemeLab": {
+      "name": "Oski's Burner",
+      "handle": "@CalMemeLab",
+      "initials": "OB",
+      "color": "#003262",
+      "textColor": "#FDB515",
+      "verified": false,
+      "group": "Cal",
+      "lore": "Pure shitposting and meme energy. Posts 'we are so back / it's so over' swings by the quarter and roasts opposing QBs.",
+      "id": "@CalMemeLab",
+      "avatar": "public/images/IMG_4441.png",
+      "pfp": "public/images/IMG_4441.png"
+    },
+    "@SickoCommittee": {
+      "name": "Pac-12 After Dark Sicko",
+      "handle": "@SickoCommittee",
+      "initials": "SK",
+      "color": "#18181B",
+      "textColor": "#FACC15",
+      "verified": false,
+      "group": "Pac-12",
+      "lore": "Loves 4-hour games, missed field goals, questionable 4th-down calls, and 1.6 YPC grindfests. Quotes every bizarre stat line.",
+      "id": "@SickoCommittee",
+      "avatar": "public/images/IMG_4440.png",
+      "pfp": "public/images/IMG_4440.png"
+    },
+    "@TrollSportsWest": {
+      "name": "No Context CFB West",
+      "handle": "@TrollSportsWest",
+      "initials": "NC",
+      "color": "#991B1B",
+      "textColor": "#FFFFFF",
+      "verified": false,
+      "group": "National",
+      "lore": "Aggregates wild quotes, terrible interceptions, blowing 14–0 leads, and rival fan meltdowns in single-sentence captions.",
+      "id": "@TrollSportsWest",
+      "avatar": "public/images/IMG_4439.png",
+      "pfp": "public/images/IMG_4439.png"
+    },
+    "@HotSeatMeter": {
+      "name": "Coach Hot Seat",
+      "handle": "@HotSeatMeter",
+      "initials": "HS",
+      "color": "#B91C1C",
+      "textColor": "#FEF08A",
+      "verified": false,
+      "group": "National",
+      "lore": "Troll/satire account tracking buyouts, 'Safe for Now' vs. 'Hot Seat' tags, and overreacting to every coordinator call after Week 1.",
+      "id": "@HotSeatMeter",
+      "avatar": "public/images/IMG_4438.png",
+      "pfp": "public/images/IMG_4438.png"
+    },
+    "@RecruitBaiter": {
+      "name": "Crystal Ball Troll",
+      "handle": "@RecruitBaiter",
+      "initials": "CB",
+      "color": "#0284C7",
+      "textColor": "#FFFFFF",
+      "verified": false,
+      "group": "Media",
+      "lore": "Parody recruiting account posting fake '99% confidence' predictions, 'sources say he liked a Cal tweet,' and visit-weekend hype.",
+      "id": "@RecruitBaiter",
+      "avatar": "public/images/IMG_4437.png",
+      "pfp": "public/images/IMG_4437.png"
+    }
+  },
+  "issues": [
+    {
+      "id": "CAL26-W03-MID",
+      "week": "Week 3 Preview",
+      "date": "Sep 15, 2026",
+      "headline": "Building Momentum",
+      "subheadline": "After earning their first win, the Bears land 3-star OT Titus Davis, stay alive for 5-star Manu Raines, and turn their focus to Arizona.",
+      "byline": "Nina Torres",
+      "outlet": "The Berkeley Beat",
+      "game": {
+        "opponent": "Arizona",
+        "homeTeam": "California",
+        "homeScore": "1–2",
+        "awayScore": "1–2",
+        "result": "P",
+        "location": "Sat, Sep 19 • 2:15 PM ET • Memorial Stadium"
+      },
+      "featuredPlayer": {
+        "name": "Jaron-Keawe Sagapolutele (3-Game Log)",
+        "position": "QB",
+        "number": "3",
+        "stats": [
+          {
+            "label": "CMP / ATT",
+            "value": "80 / 123",
+            "note": "65.0% (58.5 / 68.8 / 67.6)"
+          },
+          {
+            "label": "PASS YDS",
+            "value": "950",
+            "note": "316.7 yds / game • 140.4 rtg"
+          },
+          {
+            "label": "TD / INT",
+            "value": "7 / 4",
+            "note": "0 INT in Week 2"
+          },
+          {
+            "label": "WR1 SHARE",
+            "value": "42.6%",
+            "note": "Ian Strong: 26 / 405 / 2"
+          }
+        ]
+      },
+      "pullQuote": "Make the complex simple for our players and the simple complex for our opponents.",
+      "pullQuoteAttribution": "Adrian Mercer, Offensive Coordinator (Preseason Blueprint)",
+      "articleParagraphs": [
+        "BERKELEY — One blowout over FCS West doesn't erase a 0–2 start, and nobody inside California Memorial Stadium is pretending otherwise. Yet the mood entering Week 3 against Arizona feels unmistakably different than it did after the fourth-quarter fade in Charlottesville or the scoreless final three quarters in Pasadena.",
+        "Off the field, the momentum is tangible. Three-star offensive tackle Titus Davis (San Diego, CA) became the first verbal commitment of the 2027 class, and five-star tackle Manu Raines (#22 Nat / #2 State) trimmed his list to five—keeping Cal alongside Nebraska, Texas, Oregon, and BYU. At tight end, Cal continues to lead for three-star Jeff Sauerbrun while chasing four-star Brett Bosch (LSU leads).",
+        "Still, the accountability questions from Week 0 haven't disappeared. After the Virginia loss, Adrian Mercer openly said he needed to scheme the run game better and prioritize down and distance. Through two FBS games, Cal averaged just 1.61 yards per carry before posting 270 against FCS West—and even that drops to 5.05 YPC once you remove a 78-yard breakout from Carter Vargas. With Arizona (1–2, 1–1 Pac-12) visiting Berkeley on Saturday, Mercer's blueprint faces its defining early-season test."
+      ],
+      "trending": [
+        {
+          "cat": "Recruiting · Trending",
+          "topic": "Titus Davis",
+          "vol": "4,820 posts"
+        },
+        {
+          "cat": "Recruiting",
+          "topic": "Manu Raines Top 5",
+          "vol": "8,910 posts"
+        },
+        {
+          "cat": "Pac-12 · Trending",
+          "topic": "Oregon 0-3",
+          "vol": "28.9K posts"
+        },
+        {
+          "cat": "Week 3",
+          "topic": "Arizona at Cal",
+          "vol": "5,340 posts"
+        }
+      ],
+      "label": "Week 3 Preview • Arizona",
+      "subtitle": "2026 Pac-12 Dynasty • OC Adrian Mercer",
+      "record": "1–2 (0–1 Pac-12)",
+      "matchup": "Sat, Sep 19 • 2:15 PM ET • Memorial Stadium",
+      "simulationNotice": "Fictional dynasty coverage; simulated posts and engagement, not real reporting.",
+      "seasonId": "2026",
+      "asOfWeek": 3,
+      "phase": "midweek",
+      "gameId": "game-99683724f51e7975",
+      "coverImage": null,
+      "articles": [
+        {
+          "id": "CAL26-W03-MID-cover",
+          "kicker": "COVER STORY",
+          "headline": "Building Momentum",
+          "author": "@NinaTorresCFB",
+          "deck": "After earning their first win, the Bears land 3-star OT Titus Davis, stay alive for 5-star Manu Raines, and turn their focus to Arizona.",
+          "tag": "CAL26-W03-MID",
+          "date": "Sep 15, 2026",
+          "body": [
+            "BERKELEY — One blowout over FCS West doesn't erase a 0–2 start, and nobody inside California Memorial Stadium is pretending otherwise. Yet the mood entering Week 3 against Arizona feels unmistakably different than it did after the fourth-quarter fade in Charlottesville or the scoreless final three quarters in Pasadena.",
+            "Off the field, the momentum is tangible. Three-star offensive tackle Titus Davis (San Diego, CA) became the first verbal commitment of the 2027 class, and five-star tackle Manu Raines (#22 Nat / #2 State) trimmed his list to five—keeping Cal alongside Nebraska, Texas, Oregon, and BYU. At tight end, Cal continues to lead for three-star Jeff Sauerbrun while chasing four-star Brett Bosch (LSU leads).",
+            "Still, the accountability questions from Week 0 haven't disappeared. After the Virginia loss, Adrian Mercer openly said he needed to scheme the run game better and prioritize down and distance. Through two FBS games, Cal averaged just 1.61 yards per carry before posting 270 against FCS West—and even that drops to 5.05 YPC once you remove a 78-yard breakout from Carter Vargas. With Arizona (1–2, 1–1 Pac-12) visiting Berkeley on Saturday, Mercer's blueprint faces its defining early-season test."
+          ],
+          "contentStatus": "full",
+          "pullQuote": "Make the complex simple for our players and the simple complex for our opponents.",
+          "pullQuoteAttribution": "Adrian Mercer, Offensive Coordinator (Preseason Blueprint)",
+          "issueId": "CAL26-W03-MID",
+          "gameId": "game-99683724f51e7975",
+          "outlet": "The Berkeley Beat",
+          "heroImage": null,
+          "playerIds": [
+            "CAL26-006"
+          ],
+          "recruitIds": [
+            "recruit-a2e3e050cfa2edf0",
+            "recruit-f2a175519c556699",
+            "recruit-367b03a91e5260c2",
+            "recruit-c8605599347871c4"
+          ]
+        },
+        {
+          "id": "CAL26-A06",
+          "kicker": "RECRUITING WIRE",
+          "headline": "Trench Foundation: Titus Davis Committed, Cal Leads for 5★ RT Manu Raines",
+          "author": "@LeahBennettCFB",
+          "deck": "Cal sits #1 for Manu Raines and Darryl Addai ahead of Week 4 official visits for Gil Marshall, Jeff Sauerbrun, and Sam Tafoya.",
+          "tag": "CAL26-A06 • 2027 Recruiting",
+          "date": "Sep 19, 2026",
+          "contentStatus": "summary_only",
+          "issueId": "CAL26-W03-MID",
+          "gameId": "game-99683724f51e7975",
+          "outlet": "Recruiting Wire",
+          "heroImage": null,
+          "playerIds": [],
+          "recruitIds": [
+            "recruit-a2e3e050cfa2edf0",
+            "recruit-367b03a91e5260c2",
+            "recruit-f81d72964ebd08af",
+            "recruit-a4b53eeaddc94c86",
+            "recruit-8d27e1aa3fce4529",
+            "recruit-c8605599347871c4"
+          ]
+        },
+        {
+          "id": "CAL26-A03",
+          "kicker": "FILM ROOM",
+          "headline": "Strong's 42.6% Share & The RT Clock: Balancing JKS, Mohammed, and McMorris",
+          "author": "@CalFilmRoom",
+          "deck": "Breaking down Ian Strong's 405-yard surge, Adam Mohammed's foot-pain watch, and Daniel McMorris's redshirt tracker (2/4 games).",
+          "tag": "CAL26-A03 • Film Breakdown",
+          "date": "Sep 19, 2026",
+          "contentStatus": "summary_only",
+          "issueId": "CAL26-W03-MID",
+          "gameId": "game-99683724f51e7975",
+          "outlet": "Balance Sheet / Film",
+          "heroImage": null,
+          "playerIds": [
+            "CAL26-001",
+            "CAL26-004",
+            "CAL26-010",
+            "CAL26-033"
+          ],
+          "recruitIds": []
+        }
+      ],
+      "socialPosts": [
+        {
+          "id": "w03-meme-oregon",
+          "group": "Rivals",
+          "category": "Rivals",
+          "handle": "@ZeroAndThreeDucks",
+          "time": "1h",
+          "fullDate": "Sep 15 · 2:05 PM",
+          "postedFrom": "X for iPhone",
+          "text": "Preseason #2 Oregon is 0–3.\n1–2 Cal is actively in a Top 5 battle for a 5-star OT.\n\nWe used to pray for times like this.",
+          "likes": 1840,
+          "reposts": 412,
+          "views": "64.1K",
+          "replies": [
+            {
+              "handle": "@DuckTrackPanic",
+              "time": "45m",
+              "text": "Delete this."
+            },
+            {
+              "handle": "@CalMemeLab",
+              "time": "32m",
+              "text": "Drop the 0-3 uniform combo reveal, cowards."
+            }
+          ],
+          "replyCount": 2,
+          "issueId": "CAL26-W03-MID",
+          "gameId": "game-99683724f51e7975",
+          "image": null
+        },
+        {
+          "id": "w03-meme-hotseat",
+          "group": "National",
+          "category": "National",
+          "handle": "@HotSeatMeter",
+          "time": "3h",
+          "fullDate": "Sep 15 · 12:15 PM",
+          "postedFrom": "Hot Seat Desk",
+          "text": "Adrian Mercer seat temperature tracker:\n\n• Week 0 @ UVA: 🔥🔥🔥🔥🔥\n• Week 1 @ UCLA: 🔥🔥🔥🔥\n• Week 2 vs FCS West: 🧊 (one blowout bought him 6 days)\n• Week 3 vs Arizona: TBD",
+          "likes": 942,
+          "reposts": 168,
+          "views": "37.8K",
+          "replies": [
+            {
+              "handle": "@BerkeleyBlues",
+              "time": "2h",
+              "text": "Honestly the most accurate chart on this app."
+            },
+            {
+              "handle": "@SickoCommittee",
+              "time": "1h",
+              "text": "Praying for a 13–10 rock fight with 4 missed kicks."
+            }
+          ],
+          "replyCount": 2,
+          "issueId": "CAL26-W03-MID",
+          "gameId": "game-99683724f51e7975",
+          "image": null
+        },
+        {
+          "id": "w03-hayes-davis",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@Hayesfawcett3",
+          "time": "2h",
+          "fullDate": "Sep 15 · 1:10 PM",
+          "postedFrom": "On3 Recruits",
+          "text": "BREAKING: 2027 3-Star OT Titus Davis has Committed to California! 🐻\n\nThe 6'5 San Diego standout is the FIRST commitment of the Adrian Mercer era in Berkeley.\n\n“Time to build the wall.”",
+          "likes": 2418,
+          "reposts": 512,
+          "views": "84.2K",
+          "replies": [
+            {
+              "handle": "@CalTrenchWatch",
+              "time": "1h",
+              "text": "FIRST PIECE OF THE WALL. Go get Manu Raines next."
+            },
+            {
+              "handle": "@GregBiggins",
+              "time": "1h",
+              "text": "Huge get for Cal's new staff in Southern California. Physical kid with real upside."
+            }
+          ],
+          "replyCount": 2,
+          "issueId": "CAL26-W03-MID",
+          "gameId": "game-99683724f51e7975",
+          "image": null
+        },
+        {
+          "id": "w03-pff-strong",
+          "group": "National",
+          "category": "National",
+          "handle": "@PFF_College",
+          "time": "5h",
+          "fullDate": "Sep 15 · 10:05 AM",
+          "postedFrom": "PFF Grading Desk",
+          "text": "Highest-graded Pac-12 WRs through Week 2:\n\n1. Ian Strong, Cal — 91.2 (26 rec, 405 yds, 2 TD)\n2. Tre Spivey, Arizona — 84.8 (20 rec, 246 yds, 2 TD)\n\nStrong currently accounts for 42.6% of California's passing yards. Watch this WR matchup Saturday in Berkeley.",
+          "likes": 1390,
+          "reposts": 241,
+          "views": "46.7K",
+          "replies": [
+            {
+              "handle": "@TucsonHeatCFB",
+              "time": "4h",
+              "text": "Spivey and Fifita are walking out of Memorial with a W. Book it."
+            },
+            {
+              "handle": "@SatherGateCinema",
+              "time": "3h",
+              "text": "Ian Strong is literally Sunday-ready. Throw him the 50/50 ball."
+            }
+          ],
+          "replyCount": 2,
+          "issueId": "CAL26-W03-MID",
+          "gameId": "game-99683724f51e7975",
+          "image": null
+        },
+        {
+          "id": "w03-josh-pate-oregon",
+          "group": "National",
+          "category": "National",
+          "handle": "@JoshPateCFB",
+          "time": "8h",
+          "fullDate": "Sep 15 · 7:30 AM",
+          "postedFrom": "Late Kick Studio",
+          "text": "We don't deal in box scores around here, we deal in reality.\n\nAnd the reality in the Pac-12 right now:\n• #5 BYU is rolling at 3–0\n• #2 Preseason Oregon is 0–3\n• Cal at 1–2 gets Arizona at home this weekend — sneaky huge swing game for Adrian Mercer.",
+          "likes": 3120,
+          "reposts": 490,
+          "views": "112.4K",
+          "replies": [
+            {
+              "handle": "@BeavsInTheRain",
+              "time": "7h",
+              "text": "Inject 0-3 Oregon straight into my veins."
+            },
+            {
+              "handle": "@MemorialManiac",
+              "time": "6h",
+              "text": "Saturday at 2:15 PM ET is a must-win for the tone of the whole season."
+            }
+          ],
+          "replyCount": 2,
+          "issueId": "CAL26-W03-MID",
+          "gameId": "game-99683724f51e7975",
+          "image": null
+        },
+        {
+          "id": "w03-bruce-feldman-jks",
+          "group": "National",
+          "category": "National",
+          "handle": "@BruceFeldmanCFB",
+          "time": "1d",
+          "fullDate": "Sep 14 · 6:40 PM",
+          "postedFrom": "The Athletic",
+          "text": "Keep an eye on Cal QB Jaron-Keawe Sagapolutele. Rough first two FBS outings (4 INTs), then responded with 377 yards, 5 TDs, 0 INTs vs FCS West. Coaches love how composed OC Adrian Mercer is keeping him—Arizona's defense will be the real barometer.",
+          "likes": 1785,
+          "reposts": 302,
+          "views": "68.9K",
+          "replies": [
+            {
+              "handle": "@JoelKlatt",
+              "time": "22h",
+              "text": "Lefty with a live arm and great intermediate touch. Protect his blindside and he'll dice people up."
+            }
+          ],
+          "replyCount": 1,
+          "issueId": "CAL26-W03-MID",
+          "gameId": "game-99683724f51e7975",
+          "image": null
+        },
+        {
+          "id": "w03-raines-top5",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@LeahBennettCFB",
+          "time": "4h",
+          "fullDate": "Sep 15 · 11:20 AM",
+          "postedFrom": "Recruiting Wire",
+          "text": "BREAKING: Five-star 2027 OT Manu Raines has narrowed his recruitment to a Top 5:\n\n• California\n• Nebraska\n• Texas\n• Oregon\n• BYU\n\nJust two weeks ago Cal sat 8th on his list. Getting Titus Davis in the boat and winning Week 2 has Berkeley firmly in the mix.",
+          "likes": 1124,
+          "reposts": 284,
+          "views": "39.4K",
+          "replies": [
+            {
+              "handle": "@BancroftBear",
+              "time": "3h",
+              "text": "Titus Davis commits and suddenly Raines jumps from #8 to Top 5. Mercer is recruiting the trenches like we begged for."
+            },
+            {
+              "handle": "@DuckTrackPanic",
+              "time": "3h",
+              "text": "If we lose a 5-star OT to 1-2 Cal while sitting at 0-3 I'm turning my phone off for the rest of the year."
+            }
+          ],
+          "replyCount": 2,
+          "imageCaption": "Manu Raines Top 5 Schools — 2027 Class",
+          "issueId": "CAL26-W03-MID",
+          "gameId": "game-99683724f51e7975",
+          "image": null
+        },
+        {
+          "id": "w03-rushing-context",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@CalFilmRoom",
+          "time": "Sep 14",
+          "fullDate": "Sep 14 · 4:15 PM",
+          "postedFrom": "Balance Sheet Desk",
+          "text": "Before we declare Cal's run game fixed after Week 2, let's check the receipt against Coach Mercer's Week 0 promise to 'scheme the run game better':\n\n• @ UVA: 47 yds (1.7 YPC)\n• @ UCLA: 53 yds (1.5 YPC)\n• vs FCS West: 270 yds (6.9 YPC)",
+          "moreText": "Strip out C. Vargas's 78-yard breakout run and Cal averaged 5.05 YPC (192 yds / 38 carries) against an FCS front—better, yes, especially with Adam Mohammed managing foot pain. But Saturday against Arizona's box is the real verdict on whether the Week 0 adjustment actually stuck.",
+          "likes": 512,
+          "reposts": 118,
+          "views": "14.6K",
+          "replies": [
+            {
+              "handle": "@StrawberryCynic",
+              "time": "Sep 14",
+              "text": "Finally somebody said it. 1.61 YPC against FBS fronts isn't magically erased by FCS West."
+            }
+          ],
+          "replyCount": 1,
+          "imageCaption": "Balance Sheet — Rushing Production Through 3 Games",
+          "issueId": "CAL26-W03-MID",
+          "gameId": "game-99683724f51e7975",
+          "image": null
+        },
+        {
+          "id": "w03-pac12-snapshot",
+          "group": "Pac-12",
+          "category": "Pac-12",
+          "handle": "@Pac12Saturday",
+          "time": "6h",
+          "fullDate": "Sep 15 · 9:14 AM",
+          "postedFrom": "X Web App",
+          "text": "Two very different Pac-12 trajectories entering Week 3:\n\n• #5 BYU: 3–0 (1–0)\n• Oregon: 0–3 (0–1)\n\nAre the Ducks officially in crisis mode?",
+          "likes": 914,
+          "reposts": 205,
+          "views": "31.5K",
+          "replies": [
+            {
+              "handle": "@OskiAfterDark",
+              "time": "5h",
+              "text": "Imagine being ranked #2 in preseason and starting 0-3. Could never be us (please ignore Virginia and UCLA)."
+            }
+          ],
+          "replyCount": 1,
+          "poll": {
+            "votes": "12,418 votes · Final results",
+            "options": [
+              {
+                "label": "Yes — panic button hit",
+                "pct": 74
+              },
+              {
+                "label": "No — they'll rebound",
+                "pct": 26
+              }
+            ]
+          },
+          "issueId": "CAL26-W03-MID",
+          "gameId": "game-99683724f51e7975",
+          "image": null
+        },
+        {
+          "id": "w03-matchup-card",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@NinaTorresCFB",
+          "time": "Pregame",
+          "text": "Cal enters Memorial Stadium at 1–2 (0–1 Pac-12) looking to carry JKS’s 377-yard, 5-TD performance into the Arizona matchup.",
+          "replies": [],
+          "replyCount": 0,
+          "card": {
+            "type": "h2h_comparison",
+            "title": "WEEK 3 • CAL VS. ARIZONA",
+            "rows": [
+              {
+                "left": "JKS: 950 yds, 7 TD",
+                "stat": "QB",
+                "right": "Fifita: 766 yds, 4 TD"
+              },
+              {
+                "left": "1–2 (0–1 Pac-12)",
+                "stat": "RECORD",
+                "right": "1–2 (1–1 Pac-12)"
+              },
+              {
+                "left": "Strong: 405 yds, 2 TD",
+                "stat": "WR",
+                "right": "Spivey: 246 yds, 2 TD"
+              }
+            ]
+          },
+          "issueId": "CAL26-W03-MID",
+          "gameId": "game-99683724f51e7975",
+          "image": null
+        },
+        {
+          "id": "w03-quote-card",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@CalFilmRoom",
+          "time": "Pregame",
+          "text": "Down-and-distance discipline remains a baseline accountability point.",
+          "replies": [],
+          "replyCount": 0,
+          "card": {
+            "type": "quote_receipt",
+            "context": "ARCHIVE RECEIPT • MERCER",
+            "quote": "I need to be better prioritizing the down and distance and putting our guys in better position to execute.",
+            "speaker": "OC Adrian Mercer"
+          },
+          "issueId": "CAL26-W03-MID",
+          "gameId": "game-99683724f51e7975",
+          "image": null
+        },
+        {
+          "id": "w03-national-card",
+          "group": "Pac-12",
+          "category": "Pac-12",
+          "handle": "@Pac12Saturday",
+          "time": "Pregame",
+          "text": "Selected national and conference watch teams entering Week 3.",
+          "replies": [],
+          "replyCount": 0,
+          "card": {
+            "type": "standings",
+            "title": "NATIONAL & CONFERENCE WATCH",
+            "rows": [
+              {
+                "rank": 5,
+                "team": "BYU",
+                "record": "3–0",
+                "highlight": false
+              },
+              {
+                "rank": "—",
+                "team": "Oregon",
+                "record": "0–3",
+                "highlight": false
+              },
+              {
+                "rank": "—",
+                "team": "California",
+                "record": "1–2 (0–1 Pac-12)",
+                "highlight": true
+              }
+            ]
+          },
+          "issueId": "CAL26-W03-MID",
+          "gameId": "game-99683724f51e7975",
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "CAL26-W02",
+      "week": "Week 2",
+      "date": "September 12, 2026",
+      "headline": "Finding His Rhythm",
+      "subheadline": "Jaron-Keawe Sagapolutele commands Adrian Mercer's Multiple Pro-Spread in a 58–17 statement win over FCS West, throwing five touchdowns with zero turnovers.",
+      "byline": "Nina Torres",
+      "outlet": "The Berkeley Beat",
+      "game": {
+        "opponent": "FCS West",
+        "homeTeam": "California",
+        "homeScore": 58,
+        "awayScore": 17,
+        "result": "W",
+        "location": "California Memorial Stadium"
+      },
+      "featuredPlayer": {
+        "name": "Jaron-Keawe Sagapolutele",
+        "position": "QB",
+        "number": "3",
+        "stats": [
+          {
+            "label": "CMP / ATT",
+            "value": "23 / 34",
+            "note": "67.6% completion"
+          },
+          {
+            "label": "PASS YDS",
+            "value": "377",
+            "note": "11.1 yards / attempt"
+          },
+          {
+            "label": "TD / INT",
+            "value": "5 / 0",
+            "note": "Zero turnovers"
+          },
+          {
+            "label": "PASSER RTG",
+            "value": "209.3",
+            "note": "647 team yards"
+          }
+        ]
+      },
+      "pullQuote": "Five touchdowns, bigger expectations. The next step is proving it against a Pac-12 front.",
+      "pullQuoteAttribution": "Marcus Bell, Fourth & Field",
+      "articleParagraphs": [
+        "BERKELEY — Behind sophomore quarterback Jaron-Keawe Sagapolutele, the Golden Bears rolled past FCS West 58–17, piling up 647 total yards (8.5 per play), 27 first downs, and an 85% red-zone efficiency mark.",
+        "After throwing four combined interceptions against Virginia and UCLA, Sagapolutele delivered the clean game Mercer demanded—finishing 23-of-34 passing for 377 yards, five touchdowns, and zero interceptions.",
+        "Ian Strong added another 186 receiving yards, Chase Hendricks caught two touchdowns, and Adam Mohammed hit 104 rushing yards before resting in the second half with foot pain. Ashten Emory (63 yds, 2 TD) and Carter Vargas (94 yds, 1 TD incl. a 78-yd score) closed it out."
+      ],
+      "trending": [
+        {
+          "cat": "Sports · Trending",
+          "topic": "#GoBears",
+          "vol": "14.2K posts"
+        },
+        {
+          "cat": "College Football",
+          "topic": "Sagapolutele",
+          "vol": "6,410 posts"
+        }
+      ],
+      "label": "Week 2 • FCS West",
+      "subtitle": "2026 Pac-12 Dynasty • OC Adrian Mercer",
+      "record": "1–2 (0–1 Pac-12)",
+      "matchup": "Final • W 58–17",
+      "simulationNotice": "Fictional dynasty coverage; simulated posts and engagement, not real reporting.",
+      "seasonId": "2026",
+      "asOfWeek": 2,
+      "phase": "postgame",
+      "gameId": "game-5303d072cbf06b45",
+      "coverImage": "public/images/12DD9463-F107-4EBE-829B-95E77AD38091.jpeg",
+      "articles": [
+        {
+          "id": "CAL26-W02-cover",
+          "kicker": "COVER STORY",
+          "headline": "Finding His Rhythm",
+          "author": "@NinaTorresCFB",
+          "deck": "Jaron-Keawe Sagapolutele commands Adrian Mercer's Multiple Pro-Spread in a 58–17 statement win over FCS West, throwing five touchdowns with zero turnovers.",
+          "tag": "CAL26-W02",
+          "date": "September 12, 2026",
+          "body": [
+            "BERKELEY — Behind sophomore quarterback Jaron-Keawe Sagapolutele, the Golden Bears rolled past FCS West 58–17, piling up 647 total yards (8.5 per play), 27 first downs, and an 85% red-zone efficiency mark.",
+            "After throwing four combined interceptions against Virginia and UCLA, Sagapolutele delivered the clean game Mercer demanded—finishing 23-of-34 passing for 377 yards, five touchdowns, and zero interceptions.",
+            "Ian Strong added another 186 receiving yards, Chase Hendricks caught two touchdowns, and Adam Mohammed hit 104 rushing yards before resting in the second half with foot pain. Ashten Emory (63 yds, 2 TD) and Carter Vargas (94 yds, 1 TD incl. a 78-yd score) closed it out."
+          ],
+          "contentStatus": "full",
+          "pullQuote": "Five touchdowns, bigger expectations. The next step is proving it against a Pac-12 front.",
+          "pullQuoteAttribution": "Marcus Bell, Fourth & Field",
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "outlet": "The Berkeley Beat",
+          "heroImage": "public/images/12DD9463-F107-4EBE-829B-95E77AD38091.jpeg",
+          "playerIds": [
+            "CAL26-001",
+            "CAL26-004",
+            "CAL26-005",
+            "CAL26-006",
+            "CAL26-010",
+            "CAL26-011"
+          ],
+          "recruitIds": []
+        }
+      ],
+      "socialPosts": [
+        {
+          "id": "w02-team-final",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@CalFootball",
+          "time": "Sep 12",
+          "text": "FINAL from California Memorial Stadium. First win of the @CoachMercer_Cal era. 647 total yards. 85% red zone. #GoBears",
+          "likes": 1842,
+          "reposts": 312,
+          "views": "48.2K",
+          "replies": [
+            {
+              "handle": "@OskiAfterDark",
+              "time": "Sep 12",
+              "text": "Somebody check if @CoachMercer_Cal left the playbook on rookie mode!!"
+            }
+          ],
+          "replyCount": 1,
+          "card": {
+            "type": "final_score",
+            "label": "FINAL • WEEK 2",
+            "venue": "California Memorial Stadium",
+            "awayTeam": "FCS WEST",
+            "awayScore": 17,
+            "homeTeam": "CALIFORNIA",
+            "homeScore": 58
+          },
+          "graphic": {
+            "kicker": "FINAL • WEEK 2",
+            "headline": "CAL 58 — FCS WEST 17",
+            "sub": "J. Sagapolutele: 23/34, 377 YDS, 5 TD, 0 INT"
+          },
+          "issueId": "CAL26-W02",
+          "gameId": "game-5303d072cbf06b45",
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "CAL26-W01",
+      "week": "Week 1",
+      "date": "September 5, 2026",
+      "headline": "Fourteen and Then Silence",
+      "subheadline": "Cal dominates possession and yardage in Pasadena, but three turnovers and three scoreless quarters hand UCLA a 20–14 win.",
+      "byline": "Nina Torres",
+      "outlet": "The Berkeley Beat",
+      "game": {
+        "opponent": "UCLA",
+        "homeTeam": "California",
+        "homeScore": 14,
+        "awayScore": 20,
+        "result": "L",
+        "location": "Rose Bowl • Pasadena, CA"
+      },
+      "featuredPlayer": {
+        "name": "Ian Strong",
+        "position": "WR",
+        "number": "9",
+        "stats": [
+          {
+            "label": "REC / YDS",
+            "value": "13 / 176",
+            "note": "63.8% of pass yards"
+          },
+          {
+            "label": "TD / LONG",
+            "value": "1 / 50",
+            "note": "Breakout game"
+          },
+          {
+            "label": "TEAM YDS",
+            "value": "329–212",
+            "note": "Outgained UCLA by 117"
+          },
+          {
+            "label": "TURNOVERS",
+            "value": "3–1",
+            "note": "25% red-zone rate"
+          }
+        ]
+      },
+      "pullQuote": "You can win total yards by 117, double your opponent's time of possession, and still leave Pasadena 0–2 if you go scoreless for 45 minutes.",
+      "pullQuoteAttribution": "Evan Cross, Balance Sheet",
+      "articleParagraphs": [
+        "PASADENA — A crisp 14–0 first quarter quieted the Rose Bowl, then the offense went silent. UCLA answered with 17 second-quarter points and a third-quarter field goal while Cal produced zero points over the final three quarters—despite winning first downs (17–10), total offense (329–212), plays (83–51), and time of possession (33:07–14:53).",
+        "Senior WR Ian Strong exploded for 13 catches, 176 yards, and a touchdown, and true freshman RT Daniel McMorris made his first start in place of the injured Arop (quad strain), logging a pancake and zero sacks credited."
+      ],
+      "trending": [
+        {
+          "cat": "Pac-12",
+          "topic": "Cal 0-2",
+          "vol": "19.4K posts"
+        }
+      ],
+      "label": "Week 1 • UCLA",
+      "subtitle": "2026 Pac-12 Dynasty • OC Adrian Mercer",
+      "record": "0–2 (0–1 Pac-12)",
+      "matchup": "Final • L 14–20",
+      "simulationNotice": "Fictional dynasty coverage; simulated posts and engagement, not real reporting.",
+      "seasonId": "2026",
+      "asOfWeek": 1,
+      "phase": "postgame",
+      "gameId": "game-325b0e0d4474849f",
+      "coverImage": null,
+      "articles": [
+        {
+          "id": "CAL26-W01-cover",
+          "kicker": "COVER STORY",
+          "headline": "Fourteen and Then Silence",
+          "author": "@NinaTorresCFB",
+          "deck": "Cal dominates possession and yardage in Pasadena, but three turnovers and three scoreless quarters hand UCLA a 20–14 win.",
+          "tag": "CAL26-W01",
+          "date": "September 5, 2026",
+          "body": [
+            "PASADENA — A crisp 14–0 first quarter quieted the Rose Bowl, then the offense went silent. UCLA answered with 17 second-quarter points and a third-quarter field goal while Cal produced zero points over the final three quarters—despite winning first downs (17–10), total offense (329–212), plays (83–51), and time of possession (33:07–14:53).",
+            "Senior WR Ian Strong exploded for 13 catches, 176 yards, and a touchdown, and true freshman RT Daniel McMorris made his first start in place of the injured Arop (quad strain), logging a pancake and zero sacks credited."
+          ],
+          "contentStatus": "full",
+          "pullQuote": "You can win total yards by 117, double your opponent's time of possession, and still leave Pasadena 0–2 if you go scoreless for 45 minutes.",
+          "pullQuoteAttribution": "Evan Cross, Balance Sheet",
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "outlet": "The Berkeley Beat",
+          "heroImage": null,
+          "playerIds": [
+            "CAL26-010",
+            "CAL26-033"
+          ],
+          "recruitIds": []
+        }
+      ],
+      "socialPosts": [
+        {
+          "id": "w01-final",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@CalFootball",
+          "time": "Sep 5",
+          "text": "FINAL from Pasadena. UCLA 20, California 14. Back home to Berkeley next week.",
+          "likes": 412,
+          "reposts": 88,
+          "views": "29.1K",
+          "replies": [
+            {
+              "handle": "@WestwoodHoopsAndFB",
+              "time": "Sep 5",
+              "text": "33 minutes of possession and ZERO points after the 1st quarter. Thanks for making the trip down ✌️"
+            }
+          ],
+          "replyCount": 1,
+          "card": {
+            "type": "final_score",
+            "label": "FINAL • WEEK 1",
+            "venue": "Rose Bowl • Pasadena, CA",
+            "awayTeam": "CALIFORNIA",
+            "awayScore": 14,
+            "homeTeam": "UCLA",
+            "homeScore": 20
+          },
+          "graphic": {
+            "kicker": "FINAL • WEEK 1",
+            "headline": "UCLA 20 — CAL 14",
+            "sub": "Cal 14/0/0/0 • UCLA 0/17/3/0 • 3 Turnovers"
+          },
+          "issueId": "CAL26-W01",
+          "gameId": "game-325b0e0d4474849f",
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "CAL26-W00",
+      "week": "Week 0",
+      "date": "August 29, 2026",
+      "headline": "A Blueprint Under Pressure",
+      "subheadline": "Virginia scores 16 fourth-quarter points to spoil Adrian Mercer's debut 33–21, even as Adam Mohammed wins Pac-12 Offensive Player of the Week.",
+      "byline": "Nina Torres",
+      "outlet": "The Berkeley Beat",
+      "game": {
+        "opponent": "Virginia",
+        "homeTeam": "California",
+        "homeScore": 21,
+        "awayScore": 33,
+        "result": "L",
+        "location": "Charlottesville, VA"
+      },
+      "featuredPlayer": {
+        "name": "Adam Mohammed",
+        "position": "RB",
+        "number": "24",
+        "stats": [
+          {
+            "label": "SCRIM YDS",
+            "value": "130",
+            "note": "27 total touches"
+          },
+          {
+            "label": "RUSHING",
+            "value": "19 / 62",
+            "note": "3 rushing touchdowns"
+          },
+          {
+            "label": "RECEIVING",
+            "value": "8 / 68",
+            "note": "Checkdown safety valve"
+          },
+          {
+            "label": "HONOR",
+            "value": "POTW",
+            "note": "Pac-12 Offensive POTW"
+          }
+        ]
+      },
+      "pullQuote": "I have to do better scheming the run game and putting our guys in better position to execute.",
+      "pullQuoteAttribution": "Adrian Mercer, Postgame Press Conference at Virginia",
+      "articleParagraphs": [
+        "CHARLOTTESVILLE — Virginia scored 16 fourth-quarter points to defeat Cal 33–21. There were encouraging signs: 297 passing yards, a tight end duo (Dorian Thomas 5/57, Mason Mini 2/57) that emerged as real weapons, and Adam Mohammed's Pac-12 Offensive Player of the Week performance (130 scrimmage yards, 3 rushing TDs).",
+        "Afterward, Mercer refused to hide behind his sophomore quarterback or his offensive line, taking personal blame: 'I need to be better prioritizing the down and distance.'"
+      ],
+      "trending": [
+        {
+          "cat": "Pac-12",
+          "topic": "Adam Mohammed",
+          "vol": "9,120 posts"
+        }
+      ],
+      "label": "Week 0 • Virginia",
+      "subtitle": "2026 Pac-12 Dynasty • OC Adrian Mercer",
+      "record": "0–1 (0–0 Pac-12)",
+      "matchup": "Final • L 21–33",
+      "simulationNotice": "Fictional dynasty coverage; simulated posts and engagement, not real reporting.",
+      "seasonId": "2026",
+      "asOfWeek": 0,
+      "phase": "postgame",
+      "gameId": "game-6db23d09ab0cfbc5",
+      "coverImage": null,
+      "articles": [
+        {
+          "id": "CAL26-W00-cover",
+          "kicker": "COVER STORY",
+          "headline": "A Blueprint Under Pressure",
+          "author": "@NinaTorresCFB",
+          "deck": "Virginia scores 16 fourth-quarter points to spoil Adrian Mercer's debut 33–21, even as Adam Mohammed wins Pac-12 Offensive Player of the Week.",
+          "tag": "CAL26-W00",
+          "date": "August 29, 2026",
+          "body": [
+            "CHARLOTTESVILLE — Virginia scored 16 fourth-quarter points to defeat Cal 33–21. There were encouraging signs: 297 passing yards, a tight end duo (Dorian Thomas 5/57, Mason Mini 2/57) that emerged as real weapons, and Adam Mohammed's Pac-12 Offensive Player of the Week performance (130 scrimmage yards, 3 rushing TDs).",
+            "Afterward, Mercer refused to hide behind his sophomore quarterback or his offensive line, taking personal blame: 'I need to be better prioritizing the down and distance.'"
+          ],
+          "contentStatus": "full",
+          "pullQuote": "I have to do better scheming the run game and putting our guys in better position to execute.",
+          "pullQuoteAttribution": "Adrian Mercer, Postgame Press Conference at Virginia",
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "outlet": "The Berkeley Beat",
+          "heroImage": null,
+          "playerIds": [
+            "CAL26-004",
+            "CAL26-016",
+            "CAL26-017"
+          ],
+          "recruitIds": []
+        }
+      ],
+      "socialPosts": [
+        {
+          "id": "w00-ova-comp",
+          "group": "Cal",
+          "category": "Cal",
+          "handle": "@CalFootball",
+          "time": "Aug 29",
+          "text": "FINAL from Charlottesville. Virginia 33, California 21. Adam Mohammed leads the Bears with 3 rushing TDs.",
+          "likes": 612,
+          "reposts": 114,
+          "views": "24.8K",
+          "replies": [
+            {
+              "handle": "@TightwadHill1897",
+              "time": "Aug 29",
+              "text": "47 rushing yards and 3/12 on third down. Welcome to FBS playcalling, Coach Mercer."
+            }
+          ],
+          "replyCount": 1,
+          "card": {
+            "type": "final_score",
+            "label": "FINAL • WEEK 0",
+            "venue": "Charlottesville, VA",
+            "awayTeam": "CALIFORNIA",
+            "awayScore": 21,
+            "homeTeam": "VIRGINIA",
+            "homeScore": 33
+          },
+          "issueId": "CAL26-W00",
+          "gameId": "game-6db23d09ab0cfbc5",
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "CAL26-PRE",
+      "week": "Preseason",
+      "date": "August 2026",
+      "headline": "The Berkeley Blueprint",
+      "subheadline": "Adrian Mercer brings his Multiple Pro-Spread V2.0 to California, betting on Jaron-Keawe Sagapolutele and a senior receiver window.",
+      "byline": "Elena Park",
+      "outlet": "The Berkeley Beat",
+      "game": {
+        "opponent": "Season Opener @ UVA",
+        "homeTeam": "California",
+        "homeScore": "0–0",
+        "awayScore": "84 OVR",
+        "result": "P",
+        "location": "Unranked • 3-Star Prestige"
+      },
+      "featuredPlayer": {
+        "name": "Adrian Mercer & Core Offense",
+        "position": "OC",
+        "number": "V2.0",
+        "stats": [
+          {
+            "label": "QB1 JKS",
+            "value": "84 OVR",
+            "note": "92 THP • 91 MAC"
+          },
+          {
+            "label": "WR1 STRONG",
+            "value": "89 OVR",
+            "note": "95 Catch-in-Traffic"
+          },
+          {
+            "label": "WR2 HENDRICKS",
+            "value": "87 OVR",
+            "note": "91 Short Route"
+          },
+          {
+            "label": "RB1 MOHAMMED",
+            "value": "83 OVR",
+            "note": "93 Acceleration"
+          }
+        ]
+      },
+      "pullQuote": "It's hard to say specifically really—we want a healthy mix of challenging him to make mistakes and figure things out, he's still only a sophomore.",
+      "pullQuoteAttribution": "Adrian Mercer, Inside the Headset Ep. 01",
+      "articleParagraphs": [
+        "BERKELEY — The Bears open 2026 unranked (84 OVR / 84 OFF / 84 DEF), with a live-armed sophomore quarterback, two senior receivers atop the room, and an experienced interior line.",
+        "On Episode 01 of Inside the Headset, Mercer laid out his vision verbatim: 'I think just the raw talent, his arm is live, he can put great touch on the intermediate levels given his age—the next step again is between the ears, fixing some of the mental lapses.'"
+      ],
+      "trending": [
+        {
+          "cat": "Preseason Poll",
+          "topic": "Ohio State #1",
+          "vol": "41.2K posts"
+        }
+      ],
+      "label": "Preseason",
+      "subtitle": "2026 Pac-12 Dynasty • OC Adrian Mercer",
+      "record": "0–0",
+      "matchup": "Unranked • 3-Star Prestige",
+      "simulationNotice": "Fictional dynasty coverage; simulated posts and engagement, not real reporting.",
+      "seasonId": "2026",
+      "asOfWeek": -1,
+      "phase": "preseason",
+      "gameId": null,
+      "coverImage": "public/images/ASSET-MERCER-REF-001_Adrian_Mercer_Likeness.jpeg",
+      "articles": [
+        {
+          "id": "CAL26-PRE-cover",
+          "kicker": "COVER STORY",
+          "headline": "The Berkeley Blueprint",
+          "author": "@ElenaParkRecruits",
+          "deck": "Adrian Mercer brings his Multiple Pro-Spread V2.0 to California, betting on Jaron-Keawe Sagapolutele and a senior receiver window.",
+          "tag": "CAL26-PRE",
+          "date": "August 2026",
+          "body": [
+            "BERKELEY — The Bears open 2026 unranked (84 OVR / 84 OFF / 84 DEF), with a live-armed sophomore quarterback, two senior receivers atop the room, and an experienced interior line.",
+            "On Episode 01 of Inside the Headset, Mercer laid out his vision verbatim: 'I think just the raw talent, his arm is live, he can put great touch on the intermediate levels given his age—the next step again is between the ears, fixing some of the mental lapses.'"
+          ],
+          "contentStatus": "full",
+          "pullQuote": "It's hard to say specifically really—we want a healthy mix of challenging him to make mistakes and figure things out, he's still only a sophomore.",
+          "pullQuoteAttribution": "Adrian Mercer, Inside the Headset Ep. 01",
+          "issueId": "CAL26-PRE",
+          "gameId": null,
+          "outlet": "Inside the Headset",
+          "heroImage": "public/images/ASSET-MERCER-REF-001_Adrian_Mercer_Likeness.jpeg",
+          "playerIds": [
+            "CAL26-001"
+          ],
+          "recruitIds": []
+        }
+      ],
+      "socialPosts": [
+        {
+          "id": "pre-headset",
+          "group": "Media",
+          "category": "Media",
+          "handle": "@ElenaParkRecruits",
+          "time": "Aug 24",
+          "text": "EPISODE 01 IS LIVE: Inside the Headset with @CoachMercer_Cal. Bookmarking these quotes to check back in October. 🎙️",
+          "likes": 488,
+          "reposts": 92,
+          "views": "12.9K",
+          "replies": [
+            {
+              "handle": "@BerkeleyBlues",
+              "time": "Aug 24",
+              "text": "Great interview. Let's see how it holds up on the road at Virginia."
+            }
+          ],
+          "replyCount": 1,
+          "issueId": "CAL26-PRE",
+          "gameId": null,
+          "image": null
+        }
+      ]
+    }
+  ],
+  "dataAsOfIssueId": "CAL26-W03-MID",
+  "assets": [
+    {
+      "id": "asset-a18b889e16ca893f",
+      "path": "public/images/ASSET-MERCER-REF-001_Adrian_Mercer_Likeness.jpeg",
+      "owners": [
+        "@CoachMercer_Cal",
+        "CAL26-PRE",
+        "CAL26-PRE-cover"
+      ]
+    },
+    {
+      "id": "asset-11d9087bf9bfd895",
+      "path": "public/images/19A0131F-F1E0-48C2-8E55-30FC8FEE28EE.jpeg",
+      "owners": [
+        "@CalFootball"
+      ]
+    },
+    {
+      "id": "asset-2be08fba38782d98",
+      "path": "public/images/IMG_4413.webp",
+      "owners": [
+        "@NinaTorresCFB"
+      ]
+    },
+    {
+      "id": "asset-415d10eb502b365f",
+      "path": "public/images/IMG_4432.png",
+      "owners": [
+        "@CalFilmRoom",
+        "@BerkeleyFootRpt"
+      ]
+    },
+    {
+      "id": "asset-8dc85392870bae32",
+      "path": "public/images/IMG_4412.webp",
+      "owners": [
+        "@MarcusBellCFB"
+      ]
+    },
+    {
+      "id": "asset-99d093d0346db63a",
+      "path": "public/images/IMG_4392.webp",
+      "owners": [
+        "@ElenaParkRecruits"
+      ]
+    },
+    {
+      "id": "asset-99e292b0506ceac6",
+      "path": "public/images/IMG_4434.png",
+      "owners": [
+        "@LeahBennettCFB"
+      ]
+    },
+    {
+      "id": "asset-8acba1ff0a6081d7",
+      "path": "public/images/IMG_4435.png",
+      "owners": [
+        "@BayAreaSportsGuy"
+      ]
+    },
+    {
+      "id": "asset-34982b132c54d16d",
+      "path": "public/images/IMG_4414.webp",
+      "owners": [
+        "@BerkeleyBlues"
+      ]
+    },
+    {
+      "id": "asset-6d42252a32efb847",
+      "path": "public/images/IMG_4402.webp",
+      "owners": [
+        "@OskiAfterDark",
+        "heritage"
+      ],
+      "caption": "Oski"
+    },
+    {
+      "id": "asset-46eed3147e22cf8f",
+      "path": "public/images/IMG_4419.webp",
+      "owners": [
+        "@StrawberryCynic"
+      ]
+    },
+    {
+      "id": "asset-6e93921481b24e91",
+      "path": "public/images/IMG_4407.webp",
+      "owners": [
+        "@TightwadHill1897"
+      ]
+    },
+    {
+      "id": "asset-457a42a12da62b45",
+      "path": "public/images/IMG_4411.webp",
+      "owners": [
+        "@BlueAndGold88",
+        "heritage"
+      ],
+      "caption": "Cal flag"
+    },
+    {
+      "id": "asset-ed5f61c58f23e2c9",
+      "path": "public/images/IMG_4425.webp",
+      "owners": [
+        "@BancroftBear"
+      ]
+    },
+    {
+      "id": "asset-0d2ff7fe9778f058",
+      "path": "public/images/IMG_4426.webp",
+      "owners": [
+        "@ShattuckSpirits"
+      ]
+    },
+    {
+      "id": "asset-410be567fdc799c5",
+      "path": "public/images/IMG_4398.webp",
+      "owners": [
+        "@CalBandDad"
+      ]
+    },
+    {
+      "id": "asset-01bd9c6bfc32870a",
+      "path": "public/images/IMG_4331.jpeg",
+      "owners": [
+        "@Pac12Saturday"
+      ]
+    },
+    {
+      "id": "asset-907dca9dc1758683",
+      "path": "public/images/1FD24B08-B219-442B-999C-80431E221BF1.jpeg",
+      "owners": [
+        "@Hayesfawcett3"
+      ]
+    },
+    {
+      "id": "asset-138a95fd37c816c9",
+      "path": "public/images/76907555-AD4E-461C-815F-9312A00187B2.jpeg",
+      "owners": [
+        "@BruceFeldmanCFB"
+      ]
+    },
+    {
+      "id": "asset-d5314c7507e48c67",
+      "path": "public/images/BA60A906-5053-47A7-98FA-AA939EEA9BE6.jpeg",
+      "owners": [
+        "@PeteThamel"
+      ]
+    },
+    {
+      "id": "asset-629b72c46363b79e",
+      "path": "public/images/C177A12C-4186-4036-846D-8C23EA2B2631.png",
+      "owners": [
+        "@BrettMcMurphy"
+      ]
+    },
+    {
+      "id": "asset-d8c42a58bc2a27f5",
+      "path": "public/images/9FF4B117-76B1-4CAF-BC6D-84CEDA59BD42.jpeg",
+      "owners": [
+        "@AriWasserman"
+      ]
+    },
+    {
+      "id": "asset-d1cb44f33f07277c",
+      "path": "public/images/33DE450A-D1AB-4754-BDF3-87B53A836BD9.jpeg",
+      "owners": [
+        "@SteveWiltfong"
+      ]
+    },
+    {
+      "id": "asset-dd6e985eb54f46f4",
+      "path": "public/images/6BCABDDA-AF47-43C5-A39F-D54514BF09B6.jpeg",
+      "owners": [
+        "@GregBiggins"
+      ]
+    },
+    {
+      "id": "asset-e082a072385d0e0d",
+      "path": "public/images/88C87FC5-0FF3-4207-BFF8-696A4921AFC1.jpeg",
+      "owners": [
+        "@JoshPateCFB"
+      ]
+    },
+    {
+      "id": "asset-1cebb3e63f368210",
+      "path": "public/images/5E2DABD9-1594-40D3-BB4A-8095980697BD.jpeg",
+      "owners": [
+        "@JoelKlatt"
+      ]
+    },
+    {
+      "id": "asset-8647403dd7a672f6",
+      "path": "public/images/1A4B46AD-64BB-4727-9538-FA1E26D2D213.jpeg",
+      "owners": [
+        "@On3Recruits"
+      ]
+    },
+    {
+      "id": "asset-e67279e8fe653449",
+      "path": "public/images/B975EDF3-2FFE-430A-BE75-10E484B2A5CE.jpeg",
+      "owners": [
+        "@PFF_College"
+      ]
+    },
+    {
+      "id": "asset-52de7269870848bf",
+      "path": "public/images/IMG_4423.webp",
+      "owners": [
+        "@MemorialManiac"
+      ]
+    },
+    {
+      "id": "asset-6ef315f3bba933a8",
+      "path": "public/images/IMG_4409.webp",
+      "owners": [
+        "@EastBayBear"
+      ]
+    },
+    {
+      "id": "asset-f050781c3e6edf08",
+      "path": "public/images/IMG_4420.webp",
+      "owners": [
+        "@TelegraphAveTailgate"
+      ]
+    },
+    {
+      "id": "asset-4f18755be95a6501",
+      "path": "public/images/IMG_4408.webp",
+      "owners": [
+        "@CalTrenchWatch"
+      ]
+    },
+    {
+      "id": "asset-05cb9b22e9ccaeca",
+      "path": "public/images/IMG_4418.webp",
+      "owners": [
+        "@SatherGateCinema",
+        "heritage"
+      ],
+      "caption": "Berkeley campus"
+    },
+    {
+      "id": "asset-34c1111c6e4cb704",
+      "path": "public/images/IMG_4396.webp",
+      "owners": [
+        "@BerkeleyDad2012"
+      ]
+    },
+    {
+      "id": "asset-ffd269877114aaec",
+      "path": "public/images/IMG_4406.webp",
+      "owners": [
+        "@GoldenBearFaithful"
+      ]
+    },
+    {
+      "id": "asset-7ab7b989f89b88c7",
+      "path": "public/images/IMG_4410.webp",
+      "owners": [
+        "@GoCA_StudentSec",
+        "heritage"
+      ],
+      "caption": "Cal fan section"
+    },
+    {
+      "id": "asset-e311318ac6ad1ad6",
+      "path": "public/images/IMG_4421.webp",
+      "owners": [
+        "@NorthsideBear26"
+      ]
+    },
+    {
+      "id": "asset-3b158622a19e6ecc",
+      "path": "public/images/IMG_4422.webp",
+      "owners": [
+        "@HearstAveRowdy"
+      ]
+    },
+    {
+      "id": "asset-5962a031bcb7c687",
+      "path": "public/images/IMG_4400.webp",
+      "owners": [
+        "@OskiGoldPup"
+      ]
+    },
+    {
+      "id": "asset-6421cfe9d7af1112",
+      "path": "public/images/IMG_4401.webp",
+      "owners": [
+        "@BearsHelmetDog"
+      ]
+    },
+    {
+      "id": "asset-c065381129de43f0",
+      "path": "public/images/IMG_4394.webp",
+      "owners": [
+        "@CalAlumni94"
+      ]
+    },
+    {
+      "id": "asset-c01d231e42102be4",
+      "path": "public/images/IMG_4395.webp",
+      "owners": [
+        "@ScarfAndStadium"
+      ]
+    },
+    {
+      "id": "asset-9acfd2dff6a5e54a",
+      "path": "public/images/IMG_4397.webp",
+      "owners": [
+        "@BlueGoldMom"
+      ]
+    },
+    {
+      "id": "asset-701ebd27bc5680e8",
+      "path": "public/images/IMG_4399.webp",
+      "owners": [
+        "@EastBayAlumna"
+      ]
+    },
+    {
+      "id": "asset-42fe13d15fbfdcae",
+      "path": "public/images/IMG_4393.webp",
+      "owners": [
+        "@StrawberrySection"
+      ]
+    },
+    {
+      "id": "asset-62c9819b8d189f49",
+      "path": "public/images/IMG_4416.webp",
+      "owners": [
+        "@MarinCountyBear"
+      ]
+    },
+    {
+      "id": "asset-a486834809d021ad",
+      "path": "public/images/IMG_4417.webp",
+      "owners": [
+        "@PacCoastBear"
+      ]
+    },
+    {
+      "id": "asset-82ed53924576985e",
+      "path": "public/images/IMG_4415.webp",
+      "owners": [
+        "@BerkeleyBeatDesk",
+        "heritage"
+      ],
+      "caption": "Berkeley Beat identity"
+    },
+    {
+      "id": "asset-d001101505ef984a",
+      "path": "public/images/IMG_4405.webp",
+      "owners": [
+        "@CalScriptLogo"
+      ]
+    },
+    {
+      "id": "asset-d43fc628051336a2",
+      "path": "public/images/IMG_4404.webp",
+      "owners": [
+        "@GoldenBearHistory"
+      ]
+    },
+    {
+      "id": "asset-6a5aa406b18f90ae",
+      "path": "public/images/IMG_4403.webp",
+      "owners": [
+        "@GoldHelmetCal",
+        "heritage"
+      ],
+      "caption": "Cal helmet detail"
+    },
+    {
+      "id": "asset-a151daa756a5ed74",
+      "path": "public/images/IMG_4424.webp",
+      "owners": [
+        "@BearTerritoryAlt"
+      ]
+    },
+    {
+      "id": "asset-fd40955123410f01",
+      "path": "public/images/IMG_4442.png",
+      "owners": [
+        "@GoldenBearWire"
+      ]
+    },
+    {
+      "id": "asset-fbed3b44d81357ff",
+      "path": "public/images/IMG_4433.png",
+      "owners": [
+        "@PacificGridiron"
+      ]
+    },
+    {
+      "id": "asset-57310c99afda393c",
+      "path": "public/images/IMG_4443.png",
+      "owners": [
+        "@TheCFBLedger"
+      ]
+    },
+    {
+      "id": "asset-862eb1a0f2f9885f",
+      "path": "public/images/IMG_4447.png",
+      "owners": [
+        "@CFBHistoryDesk"
+      ]
+    },
+    {
+      "id": "asset-415cc4180bd766ae",
+      "path": "public/images/IMG_4445.png",
+      "owners": [
+        "@ZeroAndThreeDucks"
+      ]
+    },
+    {
+      "id": "asset-f978d6596286fcf6",
+      "path": "public/images/IMG_4446.png",
+      "owners": [
+        "@DubsUpMeme"
+      ]
+    },
+    {
+      "id": "asset-19b78f2dadf03338",
+      "path": "public/images/IMG_4441.png",
+      "owners": [
+        "@CalMemeLab"
+      ]
+    },
+    {
+      "id": "asset-7b52ab5330718d85",
+      "path": "public/images/IMG_4440.png",
+      "owners": [
+        "@SickoCommittee"
+      ]
+    },
+    {
+      "id": "asset-d627787075a888e0",
+      "path": "public/images/IMG_4439.png",
+      "owners": [
+        "@TrollSportsWest"
+      ]
+    },
+    {
+      "id": "asset-a6069d75a3d41c81",
+      "path": "public/images/IMG_4438.png",
+      "owners": [
+        "@HotSeatMeter"
+      ]
+    },
+    {
+      "id": "asset-42188b8a5174b92b",
+      "path": "public/images/IMG_4437.png",
+      "owners": [
+        "@RecruitBaiter"
+      ]
+    },
+    {
+      "id": "asset-04a8725907a7e4b4",
+      "path": "public/images/12DD9463-F107-4EBE-829B-95E77AD38091.jpeg",
+      "owners": [
+        "CAL26-W02",
+        "CAL26-W02-cover"
+      ]
+    }
+  ]
+}
