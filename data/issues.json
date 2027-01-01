@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "2.1",
+  "schemaVersion": "2.2",
   "publication": {
     "name": "The Berkeley Beat",
     "season": 2026,
@@ -113,7 +113,8 @@
       "result": "L",
       "score": "21–33",
       "record": "0–1 (0–0)",
-      "id": "game-6db23d09ab0cfbc5"
+      "id": "game-6db23d09ab0cfbc5",
+      "seasonId": "2026"
     },
     {
       "week": 1,
@@ -122,7 +123,8 @@
       "result": "L",
       "score": "14–20",
       "record": "0–2 (0–1)",
-      "id": "game-325b0e0d4474849f"
+      "id": "game-325b0e0d4474849f",
+      "seasonId": "2026"
     },
     {
       "week": 2,
@@ -131,7 +133,8 @@
       "result": "W",
       "score": "58–17",
       "record": "1–2 (0–1)",
-      "id": "game-5303d072cbf06b45"
+      "id": "game-5303d072cbf06b45",
+      "seasonId": "2026"
     },
     {
       "week": 3,
@@ -140,7 +143,9 @@
       "result": "NEXT",
       "score": "Sat, Sep 19 • 2:15 PM ET",
       "record": "1–2 (0–1)",
-      "id": "game-99683724f51e7975"
+      "id": "game-99683724f51e7975",
+      "seasonId": "2026",
+      "gameDate": "2026-09-19"
     },
     {
       "week": 4,
@@ -149,7 +154,8 @@
       "result": "—",
       "score": "—",
       "record": "—",
-      "id": "game-650db245a77b7b87"
+      "id": "game-650db245a77b7b87",
+      "seasonId": "2026"
     },
     {
       "week": 5,
@@ -158,7 +164,8 @@
       "result": "—",
       "score": "TBD",
       "record": "—",
-      "id": "game-867ff849d94f7026"
+      "id": "game-867ff849d94f7026",
+      "seasonId": "2026"
     },
     {
       "week": 6,
@@ -167,7 +174,8 @@
       "result": "—",
       "score": "—",
       "record": "—",
-      "id": "game-06c6c7af9575074a"
+      "id": "game-06c6c7af9575074a",
+      "seasonId": "2026"
     },
     {
       "week": 7,
@@ -176,7 +184,8 @@
       "result": "—",
       "score": "TBD",
       "record": "—",
-      "id": "game-d9a8867e270f68d1"
+      "id": "game-d9a8867e270f68d1",
+      "seasonId": "2026"
     },
     {
       "week": 8,
@@ -185,7 +194,8 @@
       "result": "—",
       "score": "TBD",
       "record": "—",
-      "id": "game-8d41061dd2fbc458"
+      "id": "game-8d41061dd2fbc458",
+      "seasonId": "2026"
     },
     {
       "week": 9,
@@ -194,7 +204,8 @@
       "result": "—",
       "score": "TBD",
       "record": "—",
-      "id": "game-568baac33f2230d4"
+      "id": "game-568baac33f2230d4",
+      "seasonId": "2026"
     },
     {
       "week": 10,
@@ -203,7 +214,8 @@
       "result": "—",
       "score": "TBD",
       "record": "—",
-      "id": "game-ef8de0f394d63c55"
+      "id": "game-ef8de0f394d63c55",
+      "seasonId": "2026"
     },
     {
       "week": 11,
@@ -212,7 +224,8 @@
       "result": "—",
       "score": "TBD",
       "record": "—",
-      "id": "game-205289bb9618cd42"
+      "id": "game-205289bb9618cd42",
+      "seasonId": "2026"
     },
     {
       "week": 12,
@@ -221,7 +234,8 @@
       "result": "—",
       "score": "Big Game",
       "record": "—",
-      "id": "game-5ab2cd8bf38e4936"
+      "id": "game-5ab2cd8bf38e4936",
+      "seasonId": "2026"
     },
     {
       "week": 13,
@@ -230,7 +244,8 @@
       "result": "—",
       "score": "TBD",
       "record": "—",
-      "id": "game-50c5e8854331f4fb"
+      "id": "game-50c5e8854331f4fb",
+      "seasonId": "2026"
     }
   ],
   "roster": [
@@ -1811,7 +1826,8 @@
       "stars": "5★",
       "status": "TOP 5",
       "id": "recruit-a2e3e050cfa2edf0",
-      "calRank": "Cal #1 · Top five"
+      "calRank": "Cal #1 · Top five",
+      "classYear": 2027
     },
     {
       "name": "Brett Bosch",
@@ -1819,7 +1835,8 @@
       "stars": "4★",
       "status": "OPEN",
       "id": "recruit-f2a175519c556699",
-      "calRank": "LSU leads"
+      "calRank": "LSU leads",
+      "classYear": 2027
     },
     {
       "name": "Titus Davis",
@@ -1828,7 +1845,9 @@
       "status": "COMMITTED",
       "id": "recruit-367b03a91e5260c2",
       "calRank": "Verbal commitment",
-      "notes": "First confirmed 2027 verbal commitment."
+      "notes": "First confirmed 2027 verbal commitment.",
+      "classYear": 2027,
+      "hometown": "San Diego, CA"
     },
     {
       "name": "Darryl Addai",
@@ -1836,7 +1855,8 @@
       "stars": "3★",
       "status": "TOP 5",
       "id": "recruit-f81d72964ebd08af",
-      "calRank": "Cal #1"
+      "calRank": "Cal #1",
+      "classYear": 2027
     },
     {
       "name": "Gil Marshall",
@@ -1844,7 +1864,9 @@
       "stars": "3★",
       "status": "VISIT W4",
       "id": "recruit-a4b53eeaddc94c86",
-      "calRank": "Week 4 visit"
+      "calRank": "Week 4 visit",
+      "classYear": 2027,
+      "visitWeek": 4
     },
     {
       "name": "Sam Tafoya",
@@ -1852,7 +1874,9 @@
       "stars": "3★",
       "status": "VISIT W4",
       "id": "recruit-8d27e1aa3fce4529",
-      "calRank": "Week 4 visit"
+      "calRank": "Week 4 visit",
+      "classYear": 2027,
+      "visitWeek": 4
     },
     {
       "name": "Jeff Sauerbrun",
@@ -1860,7 +1884,9 @@
       "stars": "3★",
       "status": "VISIT W4",
       "id": "recruit-c8605599347871c4",
-      "calRank": "Cal leads · Week 4 visit"
+      "calRank": "Cal leads · Week 4 visit",
+      "classYear": 2027,
+      "visitWeek": 4
     }
   ],
   "milestones": [
@@ -1871,7 +1897,8 @@
       "id": "event-10e86229a38ae952",
       "playerIds": [],
       "recruitIds": [],
-      "gameId": "game-6db23d09ab0cfbc5"
+      "gameId": "game-6db23d09ab0cfbc5",
+      "issueId": "CAL26-W00"
     },
     {
       "week": "W0",
@@ -1880,7 +1907,8 @@
       "id": "event-04dad4a15c5297e1",
       "playerIds": [],
       "recruitIds": [],
-      "gameId": "game-6db23d09ab0cfbc5"
+      "gameId": "game-6db23d09ab0cfbc5",
+      "issueId": "CAL26-W00"
     },
     {
       "week": "W0",
@@ -1891,7 +1919,8 @@
         "CAL26-004"
       ],
       "recruitIds": [],
-      "gameId": "game-6db23d09ab0cfbc5"
+      "gameId": "game-6db23d09ab0cfbc5",
+      "issueId": "CAL26-W00"
     },
     {
       "week": "W0",
@@ -1902,7 +1931,8 @@
         "CAL26-004"
       ],
       "recruitIds": [],
-      "gameId": "game-6db23d09ab0cfbc5"
+      "gameId": "game-6db23d09ab0cfbc5",
+      "issueId": "CAL26-W00"
     },
     {
       "week": "W1",
@@ -1913,7 +1943,8 @@
         "CAL26-010"
       ],
       "recruitIds": [],
-      "gameId": "game-325b0e0d4474849f"
+      "gameId": "game-325b0e0d4474849f",
+      "issueId": "CAL26-W01"
     },
     {
       "week": "W1",
@@ -1924,7 +1955,8 @@
         "CAL26-033"
       ],
       "recruitIds": [],
-      "gameId": "game-325b0e0d4474849f"
+      "gameId": "game-325b0e0d4474849f",
+      "issueId": "CAL26-W01"
     },
     {
       "week": "W1",
@@ -1933,7 +1965,8 @@
       "id": "event-78bda0b89fe9594b",
       "playerIds": [],
       "recruitIds": [],
-      "gameId": "game-325b0e0d4474849f"
+      "gameId": "game-325b0e0d4474849f",
+      "issueId": "CAL26-W01"
     },
     {
       "week": "W2",
@@ -1942,7 +1975,8 @@
       "id": "event-b06aeb7bbaee685a",
       "playerIds": [],
       "recruitIds": [],
-      "gameId": "game-5303d072cbf06b45"
+      "gameId": "game-5303d072cbf06b45",
+      "issueId": "CAL26-W02"
     },
     {
       "week": "W2",
@@ -1953,7 +1987,9 @@
         "CAL26-001"
       ],
       "recruitIds": [],
-      "gameId": "game-5303d072cbf06b45"
+      "gameId": "game-5303d072cbf06b45",
+      "issueId": "CAL26-W02",
+      "assetId": "asset-04a8725907a7e4b4"
     },
     {
       "week": "W2",
@@ -1964,7 +2000,8 @@
         "CAL26-004"
       ],
       "recruitIds": [],
-      "gameId": "game-5303d072cbf06b45"
+      "gameId": "game-5303d072cbf06b45",
+      "issueId": "CAL26-W02"
     },
     {
       "week": "W2",
@@ -1975,7 +2012,8 @@
         "CAL26-006"
       ],
       "recruitIds": [],
-      "gameId": "game-5303d072cbf06b45"
+      "gameId": "game-5303d072cbf06b45",
+      "issueId": "CAL26-W02"
     },
     {
       "week": "W3 Cycle",
@@ -1986,7 +2024,8 @@
       "recruitIds": [
         "recruit-367b03a91e5260c2"
       ],
-      "gameId": "game-99683724f51e7975"
+      "gameId": "game-99683724f51e7975",
+      "issueId": "CAL26-W03-MID"
     },
     {
       "week": "W2",
@@ -1997,7 +2036,8 @@
         "CAL26-056"
       ],
       "recruitIds": [],
-      "gameId": "game-5303d072cbf06b45"
+      "gameId": "game-5303d072cbf06b45",
+      "issueId": "CAL26-W02"
     }
   ],
   "records": [
@@ -2006,105 +2046,135 @@
       "metric": "Pass Yards",
       "holder": "Jared Goff (2015)",
       "value": "4,719",
-      "current": "JKS: 950 (20.1%)"
+      "current": "JKS: 950 (20.1%)",
+      "id": "record-80f6d7f6ab0065f6",
+      "numericValue": 4719.0
     },
     {
       "scope": "Season",
       "metric": "Pass TDs",
       "holder": "Jared Goff (2015)",
       "value": "43",
-      "current": "JKS: 7 (16.3%)"
+      "current": "JKS: 7 (16.3%)",
+      "id": "record-4f5c5f47b24d40ab",
+      "numericValue": 43.0
     },
     {
       "scope": "Game",
       "metric": "Pass Yards",
       "holder": "Jared Goff",
       "value": "542",
-      "current": "JKS High: 377"
+      "current": "JKS High: 377",
+      "id": "record-391d9aca05d71ab3",
+      "numericValue": 542.0
     },
     {
       "scope": "Career",
       "metric": "Pass Yards",
       "holder": "Jared Goff",
       "value": "12,200",
-      "current": "JKS prov.: 4,404 (36.1%)"
+      "current": "JKS prov.: 4,404 (36.1%)",
+      "id": "record-979a68d99a9498b5",
+      "numericValue": 12200.0
     },
     {
       "scope": "Career",
       "metric": "NCAA Pass Eff.",
       "holder": "Aaron Rodgers",
       "value": "150.3",
-      "current": "JKS 2026: 140.4"
+      "current": "JKS 2026: 140.4",
+      "id": "record-0770013369b0299b",
+      "numericValue": 150.3
     },
     {
       "scope": "Season",
       "metric": "Pass Eff.",
       "holder": "Dave Barr",
       "value": "164.5",
-      "current": "JKS 2026: 140.4"
+      "current": "JKS 2026: 140.4",
+      "id": "record-ce33e5fb9a5961f9",
+      "numericValue": 164.5
     },
     {
       "scope": "Season",
       "metric": "Rec Yards",
       "holder": "Geoff McArthur",
       "value": "1,504",
-      "current": "Strong: 405 (26.9%)"
+      "current": "Strong: 405 (26.9%)",
+      "id": "record-536c1978be861648",
+      "numericValue": 1504.0
     },
     {
       "scope": "Season",
       "metric": "Receptions",
       "holder": "Jacob De Jesus",
       "value": "108",
-      "current": "Strong: 26 (24.1%)"
+      "current": "Strong: 26 (24.1%)",
+      "id": "record-b855fe062f28b54a",
+      "numericValue": 108.0
     },
     {
       "scope": "Career",
       "metric": "Receptions",
       "holder": "Keenan Allen",
       "value": "205",
-      "current": "—"
+      "current": "—",
+      "id": "record-766729ef284998f9",
+      "numericValue": 205.0
     },
     {
       "scope": "Season",
       "metric": "Rush Yards",
       "holder": "J.J. Arrington",
       "value": "2,018",
-      "current": "Mohammed: 223 (11.1%)"
+      "current": "Mohammed: 223 (11.1%)",
+      "id": "record-dd3425347029025b",
+      "numericValue": 2018.0
     },
     {
       "scope": "Season",
       "metric": "Rush TDs",
       "holder": "Arrington/Forsett/Best",
       "value": "15",
-      "current": "Mohammed: 3 (20.0%)"
+      "current": "Mohammed: 3 (20.0%)",
+      "id": "record-e742b5568ef2bf81",
+      "numericValue": 15.0
     },
     {
       "scope": "Game",
       "metric": "Rush Yards",
       "holder": "Jahvid Best",
       "value": "311",
-      "current": "Mohammed High: 104"
+      "current": "Mohammed High: 104",
+      "id": "record-663f32ec102030b5",
+      "numericValue": 311.0
     },
     {
       "scope": "Season",
       "metric": "Tackles",
       "holder": "Evan Weaver",
       "value": "182",
-      "current": "Mothudi/Wayne: 14 (W0–W1)"
+      "current": "Mothudi/Wayne: 14 (W0–W1)",
+      "id": "record-daa2c5f0513cc736",
+      "numericValue": 182.0
     },
     {
       "scope": "Season",
       "metric": "Sacks",
       "holder": "Ryan Riddle",
       "value": "14.5",
-      "current": "—"
+      "current": "—",
+      "id": "record-8b59fa05b0aa6a76",
+      "numericValue": 14.5
     },
     {
       "scope": "Season",
       "metric": "Interceptions",
       "holder": "Deltha O'Neal",
       "value": "9",
-      "current": "Fletcher/Lopa: 1"
+      "current": "Fletcher/Lopa: 1",
+      "id": "record-7984cf5bf84e8289",
+      "numericValue": 9.0
     }
   ],
   "storylineTracker": [
@@ -2114,7 +2184,13 @@
       "status": "Developing",
       "origin": "Preseason / Week 0 @ Virginia",
       "receipt": "Mercer vowed to 'prioritize down and distance' after 3/12 on 3rd downs at UVA and: \"Execution , we got too complacent once we had the league and we lost that aggressiveness , we still haven’t figured out the run game and that’s halted our offensive ceiling so far we need to figure that out.\" (UCLA postgame).",
-      "current": "W2 jumped to 85% red-zone TD rate & 647 yds vs FCS West. Arizona in Week 3 is the real FBS test."
+      "current": "W2 jumped to 85% red-zone TD rate & 647 yds vs FCS West. Arizona in Week 3 is the real FBS test.",
+      "articleIds": [
+        "CAL26-PRE-cover",
+        "CAL26-W00-cover",
+        "CAL26-W01-cover",
+        "CAL26-W03-MID-cover"
+      ]
     },
     {
       "id": "CAL26-A02",
@@ -2122,7 +2198,12 @@
       "status": "Escalating",
       "origin": "Inside the Headset Ep. 01",
       "receipt": "Mercer said the next step for JKS is 'between the ears—fixing mental lapses' and leadership.",
-      "current": "4 INTs in W0–W1 (2 UVA, 2 UCLA), then 377 yds, 5 TD, 0 INT vs FCS West. Total: 80/123 (65.0%), 950 yds, 7 TD / 4 INT, 140.4 rating."
+      "current": "4 INTs in W0–W1 (2 UVA, 2 UCLA), then 377 yds, 5 TD, 0 INT vs FCS West. Total: 80/123 (65.0%), 950 yds, 7 TD / 4 INT, 140.4 rating.",
+      "articleIds": [
+        "CAL26-PRE-cover",
+        "CAL26-W02-cover",
+        "CAL26-A03"
+      ]
     },
     {
       "id": "CAL26-A03",
@@ -2130,7 +2211,11 @@
       "status": "Active",
       "origin": "Preseason / Week 1 @ UCLA",
       "receipt": "Strong (89 OVR) exploded for 13/176/1 at UCLA (63.8% of pass yds) and 9/186/1 vs FCS West.",
-      "current": "26 rec, 405 yds, 2 TD through 3 games (42.6% of Cal's passing yards). Hendricks added 2 TDs in W2."
+      "current": "26 rec, 405 yds, 2 TD through 3 games (42.6% of Cal's passing yards). Hendricks added 2 TDs in W2.",
+      "articleIds": [
+        "CAL26-W01-cover",
+        "CAL26-A03"
+      ]
     },
     {
       "id": "CAL26-A04",
@@ -2138,7 +2223,11 @@
       "status": "Active",
       "origin": "Preseason / Week 1 @ UCLA",
       "receipt": "Natural LT Jacob Arop (RT1, guarding left-handed JKS's blindside) strained his quad before UCLA; true freshman Daniel McMorris started in his place (1 pancake, 0 sacks credited).",
-      "current": "Redshirt decision for McMorris and Arop's recovery timeline remain open storylines entering Week 3 vs Arizona."
+      "current": "Redshirt decision for McMorris and Arop's recovery timeline remain open storylines entering Week 3 vs Arizona.",
+      "articleIds": [
+        "CAL26-W01-cover",
+        "CAL26-A03"
+      ]
     },
     {
       "id": "CAL26-A05",
@@ -2146,7 +2235,12 @@
       "status": "Under Scrutiny",
       "origin": "Week 0 @ Virginia",
       "receipt": "Mercer: 'I have to do better scheming the run game.' Cal posted 47 yds (UVA) and 53 yds (UCLA).",
-      "current": "W2 posted 270 yds (Mohammed 20/104, Emory 63/2 TD, Vargas 94/1 TD incl. 78-yd run). Mohammed rested 2H with foot pain."
+      "current": "W2 posted 270 yds (Mohammed 20/104, Emory 63/2 TD, Vargas 94/1 TD incl. 78-yd run). Mohammed rested 2H with foot pain.",
+      "articleIds": [
+        "CAL26-W00-cover",
+        "CAL26-W02-cover",
+        "CAL26-W03-MID-cover"
+      ]
     },
     {
       "id": "CAL26-A06",
@@ -2154,14 +2248,21 @@
       "status": "Active",
       "origin": "Week 1 Recruiting Dossier",
       "receipt": "Titus Davis (3★ RT, San Diego) & Darryl Addai (3★ LG) ranked Cal #1; 5★ OT Manu Raines (#22 Nat / #2 State) sat at #8.",
-      "current": "Davis committed (first 2027 verbal). Raines trimmed to Top 5 (Cal, Nebraska, Texas, Oregon, BYU)."
+      "current": "Davis committed (first 2027 verbal). Raines trimmed to Top 5 (Cal, Nebraska, Texas, Oregon, BYU).",
+      "articleIds": [
+        "CAL26-A06",
+        "CAL26-W03-MID-cover"
+      ]
     },
     {
       "id": "CAL26-ITH-01",
       "title": "Inside the Headset Ep. 01 — Verbatim Archive",
       "status": "Locked",
       "origin": "Preseason Podcast (Elena Park & Marcus Bell)",
-      "receipt": "Mercer (verbatim): 'I think just the raw talent his arm is live , he can put great touch on the intermediate levels given his age, the next step again is between the ears fixing some of the mental lapses being able to progress through reads and read the game better, I think growing as a leader for him as well I’m excited to see his growth this year'"
+      "receipt": "Mercer (verbatim): 'I think just the raw talent his arm is live , he can put great touch on the intermediate levels given his age, the next step again is between the ears fixing some of the mental lapses being able to progress through reads and read the game better, I think growing as a leader for him as well I’m excited to see his growth this year'",
+      "articleIds": [
+        "CAL26-PRE-cover"
+      ]
     }
   ],
   "opponentScouting": {
@@ -4824,5 +4925,996 @@
         "CAL26-W02-cover"
       ]
     }
-  ]
+  ],
+  "intel": {
+    "seasonId": "2026",
+    "playerGameStats": [
+      {
+        "playerId": "CAL26-001",
+        "gameId": "game-6db23d09ab0cfbc5",
+        "metrics": {
+          "completions": 24,
+          "attempts": 41,
+          "passYards": 297,
+          "passTD": 0,
+          "interceptionsThrown": 2,
+          "passRating": 109.6
+        },
+        "source": "24/41 (58.5%), 297 yds, 0 TD, 2 INT • 3 sacks (109.6 rtg)",
+        "issueId": "CAL26-W00"
+      },
+      {
+        "playerId": "CAL26-001",
+        "gameId": "game-325b0e0d4474849f",
+        "metrics": {
+          "completions": 33,
+          "attempts": 48,
+          "passYards": 276,
+          "passTD": 2,
+          "interceptionsThrown": 2,
+          "passRating": 122.4
+        },
+        "source": "33/48 (68.8%), 276 yds, 2 TD, 2 INT (122.4 rtg)",
+        "issueId": "CAL26-W01"
+      },
+      {
+        "playerId": "CAL26-001",
+        "gameId": "game-5303d072cbf06b45",
+        "metrics": {
+          "completions": 23,
+          "attempts": 34,
+          "passYards": 377,
+          "passTD": 5,
+          "interceptionsThrown": 0,
+          "passRating": 209.3,
+          "rushAttempts": 2,
+          "rushYards": 9
+        },
+        "source": "23/34 (67.6%), 377 yds, 5 TD, 0 INT • long 66 (209.3 rtg); public roster advanced: W2 rush 2/9",
+        "issueId": "CAL26-W02"
+      },
+      {
+        "playerId": "CAL26-002",
+        "gameId": "game-5303d072cbf06b45",
+        "metrics": {
+          "completions": 0,
+          "attempts": 3,
+          "interceptionsThrown": 1
+        },
+        "source": "0/3 passing, 1 INT",
+        "issueId": "CAL26-W02"
+      },
+      {
+        "playerId": "CAL26-004",
+        "gameId": "game-6db23d09ab0cfbc5",
+        "metrics": {
+          "rushAttempts": 19,
+          "rushYards": 62,
+          "rushTD": 3,
+          "receptions": 8,
+          "recYards": 68
+        },
+        "source": "19 car / 62 yds (3.26) / 3 TD • 8 rec / 68 yds (130 scrim)",
+        "issueId": "CAL26-W00"
+      },
+      {
+        "playerId": "CAL26-004",
+        "gameId": "game-325b0e0d4474849f",
+        "metrics": {
+          "rushAttempts": 27,
+          "rushYards": 57,
+          "rushTD": 0,
+          "receptions": 5,
+          "recYards": 25,
+          "recTD": 1
+        },
+        "source": "27 car / 57 yds (2.11) / 0 TD • 5 rec / 25 yds / 1 TD",
+        "issueId": "CAL26-W01"
+      },
+      {
+        "playerId": "CAL26-004",
+        "gameId": "game-5303d072cbf06b45",
+        "metrics": {
+          "rushAttempts": 20,
+          "rushYards": 104,
+          "rushTD": 0,
+          "receptions": 2,
+          "recYards": 22
+        },
+        "source": "20 car / 104 yds (5.20) / 0 TD (long 31) • 2 rec / 22 yds (long 14)",
+        "issueId": "CAL26-W02"
+      },
+      {
+        "playerId": "CAL26-005",
+        "gameId": "game-6db23d09ab0cfbc5",
+        "metrics": {
+          "rushAttempts": 2,
+          "rushYards": 3
+        },
+        "source": "2 car / 3 yds",
+        "issueId": "CAL26-W00"
+      },
+      {
+        "playerId": "CAL26-005",
+        "gameId": "game-325b0e0d4474849f",
+        "metrics": {
+          "rushAttempts": 2,
+          "rushYards": 8,
+          "receptions": 2,
+          "recYards": 0
+        },
+        "source": "2 car / 8 yds • 2 rec / 0 yds",
+        "issueId": "CAL26-W01"
+      },
+      {
+        "playerId": "CAL26-005",
+        "gameId": "game-5303d072cbf06b45",
+        "metrics": {
+          "rushAttempts": 13,
+          "rushYards": 63,
+          "rushTD": 2
+        },
+        "source": "13 car / 63 yds (4.85) / 2 TD (long 24)",
+        "issueId": "CAL26-W02"
+      },
+      {
+        "playerId": "CAL26-006",
+        "gameId": "game-325b0e0d4474849f",
+        "metrics": {
+          "rushAttempts": 2,
+          "rushYards": -4
+        },
+        "source": "2 car / -4 yds",
+        "issueId": "CAL26-W01"
+      },
+      {
+        "playerId": "CAL26-006",
+        "gameId": "game-5303d072cbf06b45",
+        "metrics": {
+          "rushAttempts": 4,
+          "rushYards": 94,
+          "rushTD": 1
+        },
+        "source": "4 car / 94 yds (23.50) / 1 TD (78-yd long)",
+        "issueId": "CAL26-W02"
+      },
+      {
+        "playerId": "CAL26-010",
+        "gameId": "game-6db23d09ab0cfbc5",
+        "metrics": {
+          "receptions": 4,
+          "recYards": 43,
+          "recTD": 0
+        },
+        "source": "4 rec / 43 yds / 0 TD",
+        "issueId": "CAL26-W00"
+      },
+      {
+        "playerId": "CAL26-010",
+        "gameId": "game-325b0e0d4474849f",
+        "metrics": {
+          "receptions": 13,
+          "recYards": 176,
+          "recTD": 1
+        },
+        "source": "13 rec / 176 yds / 1 TD (long 50)",
+        "issueId": "CAL26-W01"
+      },
+      {
+        "playerId": "CAL26-010",
+        "gameId": "game-5303d072cbf06b45",
+        "metrics": {
+          "receptions": 9,
+          "recYards": 186,
+          "recTD": 1
+        },
+        "source": "9 rec / 186 yds / 1 TD (long 66)",
+        "issueId": "CAL26-W02"
+      },
+      {
+        "playerId": "CAL26-011",
+        "gameId": "game-6db23d09ab0cfbc5",
+        "metrics": {
+          "receptions": 4,
+          "recYards": 50
+        },
+        "source": "4 rec / 50 yds (long 26)",
+        "issueId": "CAL26-W00"
+      },
+      {
+        "playerId": "CAL26-011",
+        "gameId": "game-325b0e0d4474849f",
+        "metrics": {
+          "receptions": 3,
+          "recYards": 17,
+          "rushAttempts": 1,
+          "rushYards": -1
+        },
+        "source": "3 rec / 17 yds • 1 rush / -1 yd",
+        "issueId": "CAL26-W01"
+      },
+      {
+        "playerId": "CAL26-011",
+        "gameId": "game-5303d072cbf06b45",
+        "metrics": {
+          "receptions": 3,
+          "recYards": 62,
+          "recTD": 2
+        },
+        "source": "3 rec / 62 yds / 2 TD (long 47)",
+        "issueId": "CAL26-W02"
+      },
+      {
+        "playerId": "CAL26-013",
+        "gameId": "game-6db23d09ab0cfbc5",
+        "metrics": {
+          "receptions": 1,
+          "recYards": 22
+        },
+        "source": "1 rec / 22 yds • 1 KR/18, 2 PR/17",
+        "issueId": "CAL26-W00"
+      },
+      {
+        "playerId": "CAL26-013",
+        "gameId": "game-325b0e0d4474849f",
+        "metrics": {
+          "receptions": 5,
+          "recYards": 18
+        },
+        "source": "5 rec / 18 yds • 1 tackle",
+        "issueId": "CAL26-W01"
+      },
+      {
+        "playerId": "CAL26-013",
+        "gameId": "game-5303d072cbf06b45",
+        "metrics": {
+          "receptions": 2,
+          "recYards": 29,
+          "recTD": 1
+        },
+        "source": "2 rec / 29 yds / 1 TD (long 17)",
+        "issueId": "CAL26-W02"
+      },
+      {
+        "playerId": "CAL26-016",
+        "gameId": "game-6db23d09ab0cfbc5",
+        "metrics": {
+          "receptions": 2,
+          "recYards": 57
+        },
+        "source": "2 rec / 57 yds (long 29, 33 RAC)",
+        "issueId": "CAL26-W00"
+      },
+      {
+        "playerId": "CAL26-016",
+        "gameId": "game-325b0e0d4474849f",
+        "metrics": {
+          "receptions": 3,
+          "recYards": 22,
+          "pancakes": 1
+        },
+        "source": "3 rec / 22 yds • 1 pancake",
+        "issueId": "CAL26-W01"
+      },
+      {
+        "playerId": "CAL26-016",
+        "gameId": "game-5303d072cbf06b45",
+        "metrics": {
+          "receptions": 5,
+          "recYards": 54,
+          "recTD": 1
+        },
+        "source": "5 rec / 54 yds / 1 TD (long 25)",
+        "issueId": "CAL26-W02"
+      },
+      {
+        "playerId": "CAL26-017",
+        "gameId": "game-6db23d09ab0cfbc5",
+        "metrics": {
+          "receptions": 5,
+          "recYards": 57
+        },
+        "source": "5 rec / 57 yds (long 17)",
+        "issueId": "CAL26-W00"
+      },
+      {
+        "playerId": "CAL26-017",
+        "gameId": "game-325b0e0d4474849f",
+        "metrics": {
+          "receptions": 2,
+          "recYards": 18
+        },
+        "source": "2 rec / 18 yds (long 10)",
+        "issueId": "CAL26-W01"
+      },
+      {
+        "playerId": "CAL26-017",
+        "gameId": "game-5303d072cbf06b45",
+        "metrics": {
+          "receptions": 2,
+          "recYards": 24
+        },
+        "source": "2 rec / 24 yds (long 18)",
+        "issueId": "CAL26-W02"
+      },
+      {
+        "playerId": "CAL26-020",
+        "gameId": "game-325b0e0d4474849f",
+        "metrics": {
+          "pancakes": 1,
+          "sacksAllowed": 0
+        },
+        "source": "1 pancake, 0 sacks",
+        "issueId": "CAL26-W01"
+      },
+      {
+        "playerId": "CAL26-021",
+        "gameId": "game-6db23d09ab0cfbc5",
+        "metrics": {
+          "pancakes": 1,
+          "sacksAllowed": 0
+        },
+        "source": "1 pancake, 0 sacks",
+        "issueId": "CAL26-W00"
+      },
+      {
+        "playerId": "CAL26-022",
+        "gameId": "game-325b0e0d4474849f",
+        "metrics": {
+          "sacksAllowed": 1
+        },
+        "source": "W1: 1 sack allowed",
+        "issueId": "CAL26-W01"
+      },
+      {
+        "playerId": "CAL26-023",
+        "gameId": "game-6db23d09ab0cfbc5",
+        "metrics": {
+          "pancakes": 1
+        },
+        "source": "W0: 1 pancake • W1: 1 sack allowed",
+        "issueId": "CAL26-W00"
+      },
+      {
+        "playerId": "CAL26-023",
+        "gameId": "game-325b0e0d4474849f",
+        "metrics": {
+          "sacksAllowed": 1
+        },
+        "source": "W0: 1 pancake • W1: 1 sack allowed",
+        "issueId": "CAL26-W01"
+      },
+      {
+        "playerId": "CAL26-033",
+        "gameId": "game-325b0e0d4474849f",
+        "metrics": {
+          "pancakes": 1,
+          "sacksAllowed": 0,
+          "starts": 1
+        },
+        "source": "1st start • 1 pancake, 0 sacks credited",
+        "issueId": "CAL26-W01"
+      },
+      {
+        "playerId": "CAL26-035",
+        "gameId": "game-6db23d09ab0cfbc5",
+        "metrics": {
+          "tackles": 4
+        },
+        "source": "4 tkl",
+        "issueId": "CAL26-W00"
+      },
+      {
+        "playerId": "CAL26-035",
+        "gameId": "game-325b0e0d4474849f",
+        "metrics": {
+          "tackles": 6
+        },
+        "source": "6 tkl",
+        "issueId": "CAL26-W01"
+      },
+      {
+        "playerId": "CAL26-049",
+        "gameId": "game-6db23d09ab0cfbc5",
+        "metrics": {
+          "tackles": 8,
+          "passDeflections": 1
+        },
+        "source": "8 solo tkl, 1 PD",
+        "issueId": "CAL26-W00"
+      },
+      {
+        "playerId": "CAL26-049",
+        "gameId": "game-325b0e0d4474849f",
+        "metrics": {
+          "tackles": 6,
+          "tfl": 1,
+          "sacks": 0.5
+        },
+        "source": "6 tkl (5 solo), 1 TFL, 0.5 sack",
+        "issueId": "CAL26-W01"
+      },
+      {
+        "playerId": "CAL26-052",
+        "gameId": "game-6db23d09ab0cfbc5",
+        "metrics": {
+          "tackles": 7,
+          "passDeflections": 1
+        },
+        "source": "7 tkl (6 solo), 1 PD",
+        "issueId": "CAL26-W00"
+      },
+      {
+        "playerId": "CAL26-052",
+        "gameId": "game-325b0e0d4474849f",
+        "metrics": {
+          "tackles": 7
+        },
+        "source": "7 tkl (4 solo)",
+        "issueId": "CAL26-W01"
+      },
+      {
+        "playerId": "CAL26-056",
+        "gameId": "game-6db23d09ab0cfbc5",
+        "metrics": {
+          "tackles": 7,
+          "interceptions": 1
+        },
+        "source": "7 tkl, 1 INT (5 yds)",
+        "issueId": "CAL26-W00"
+      },
+      {
+        "playerId": "CAL26-056",
+        "gameId": "game-325b0e0d4474849f",
+        "metrics": {
+          "tackles": 5
+        },
+        "source": "5 tkl (1 solo, 4 ast)",
+        "issueId": "CAL26-W01"
+      },
+      {
+        "playerId": "CAL26-060",
+        "gameId": "game-6db23d09ab0cfbc5",
+        "metrics": {
+          "tackles": 6,
+          "tfl": 1,
+          "sacks": 1,
+          "passDeflections": 1
+        },
+        "source": "6 tkl, 1 TFL, 1 sack, 1 PD",
+        "issueId": "CAL26-W00"
+      },
+      {
+        "playerId": "CAL26-060",
+        "gameId": "game-325b0e0d4474849f",
+        "metrics": {
+          "tackles": 3,
+          "interceptions": 1
+        },
+        "source": "3 tkl, 1 INT (11 yds)",
+        "issueId": "CAL26-W01"
+      }
+    ],
+    "playerSeasonStats": [
+      {
+        "playerId": "CAL26-001",
+        "throughGameId": "game-5303d072cbf06b45",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "3-game passing sample",
+        "metrics": {
+          "completions": 80,
+          "attempts": 123,
+          "passYards": 950,
+          "passTD": 7,
+          "interceptionsThrown": 4,
+          "passRating": 140.4
+        },
+        "source": "80/123 (65.0%) • 950 YDS • 7 TD • 4 INT • 140.4 RTG"
+      },
+      {
+        "playerId": "CAL26-002",
+        "throughGameId": "game-5303d072cbf06b45",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "W2 recorded passing",
+        "metrics": {
+          "completions": 0,
+          "attempts": 3,
+          "interceptionsThrown": 1
+        },
+        "source": "W2: 0/3 passing, 1 INT"
+      },
+      {
+        "playerId": "CAL26-004",
+        "throughGameId": "game-5303d072cbf06b45",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "3-game sample",
+        "metrics": {
+          "rushAttempts": 66,
+          "rushYards": 223,
+          "rushTD": 3,
+          "receptions": 15,
+          "recYards": 115,
+          "recTD": 1
+        },
+        "source": "3G: 66 car, 223 yds, 3 TD • 15 rec, 115 yds, 1 TD (338 scrim, 81 touches, 4 TD)"
+      },
+      {
+        "playerId": "CAL26-005",
+        "throughGameId": "game-5303d072cbf06b45",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "W0–W2 recorded",
+        "metrics": {
+          "rushAttempts": 17,
+          "rushYards": 74,
+          "rushTD": 2,
+          "receptions": 2,
+          "recYards": 0
+        },
+        "source": "W0–W2: 17 car, 74 yds (4.35 YPC), 2 TD • 2 rec, 0 yds"
+      },
+      {
+        "playerId": "CAL26-006",
+        "throughGameId": "game-5303d072cbf06b45",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "W1–W2 recorded",
+        "metrics": {
+          "rushAttempts": 6,
+          "rushYards": 90,
+          "rushTD": 1
+        },
+        "source": "W1–W2: 6 car, 90 yds, 1 TD (78-yd long)"
+      },
+      {
+        "playerId": "CAL26-010",
+        "throughGameId": "game-5303d072cbf06b45",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "W0–W2 recorded",
+        "metrics": {
+          "receptions": 26,
+          "recYards": 405,
+          "recTD": 2
+        },
+        "source": "26 rec • 405 yds • 2 TD (15.58 avg • 135.0 YPG)"
+      },
+      {
+        "playerId": "CAL26-011",
+        "throughGameId": "game-5303d072cbf06b45",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "W0–W2 recorded",
+        "metrics": {
+          "receptions": 10,
+          "recYards": 129,
+          "recTD": 2
+        },
+        "source": "W0–W2: 10 rec, 129 yds, 2 TD"
+      },
+      {
+        "playerId": "CAL26-013",
+        "throughGameId": "game-5303d072cbf06b45",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "W0–W2 recorded",
+        "metrics": {
+          "receptions": 8,
+          "recYards": 69,
+          "recTD": 1
+        },
+        "source": "W0–W2: 8 rec, 69 yds, 1 TD"
+      },
+      {
+        "playerId": "CAL26-016",
+        "throughGameId": "game-5303d072cbf06b45",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "W0–W2 recorded",
+        "metrics": {
+          "receptions": 10,
+          "recYards": 133,
+          "recTD": 1
+        },
+        "source": "W0–W2: 10 rec, 133 yds, 1 TD"
+      },
+      {
+        "playerId": "CAL26-017",
+        "throughGameId": "game-5303d072cbf06b45",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "W0–W2 recorded",
+        "metrics": {
+          "receptions": 9,
+          "recYards": 99,
+          "recTD": 0
+        },
+        "source": "W0–W2: 9 rec, 99 yds, 0 TD"
+      },
+      {
+        "playerId": "CAL26-035",
+        "throughGameId": "game-325b0e0d4474849f",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "W0–W1 only; partial season",
+        "metrics": {
+          "tackles": 10
+        },
+        "source": "W0–W1: 10 tkl"
+      },
+      {
+        "playerId": "CAL26-038",
+        "throughGameId": "game-325b0e0d4474849f",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "W0–W1 only; partial season",
+        "metrics": {
+          "tackles": 6
+        },
+        "source": "W0–W1: 6 tkl"
+      },
+      {
+        "playerId": "CAL26-041",
+        "throughGameId": "game-325b0e0d4474849f",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "W0–W1 only; partial season",
+        "metrics": {
+          "tackles": 8,
+          "tfl": 1,
+          "sacks": 0.5
+        },
+        "source": "W0–W1: 8 tkl • 1 TFL • 0.5 sack"
+      },
+      {
+        "playerId": "CAL26-042",
+        "throughGameId": "game-325b0e0d4474849f",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "W0–W1 only; partial season",
+        "metrics": {
+          "tackles": 7,
+          "tfl": 1,
+          "sacks": 1
+        },
+        "source": "W0–W1: 7 tkl • 1 TFL • 1 sack"
+      },
+      {
+        "playerId": "CAL26-049",
+        "throughGameId": "game-325b0e0d4474849f",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "W0–W1 only; partial season",
+        "metrics": {
+          "tackles": 14,
+          "tfl": 1,
+          "sacks": 0.5,
+          "passDeflections": 1
+        },
+        "source": "W0–W1: 14 tkl • 1 TFL • 0.5 sack • 1 PD"
+      },
+      {
+        "playerId": "CAL26-052",
+        "throughGameId": "game-325b0e0d4474849f",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "W0–W1 only; partial season",
+        "metrics": {
+          "tackles": 14,
+          "passDeflections": 1
+        },
+        "source": "W0–W1: 14 tkl • 1 PD"
+      },
+      {
+        "playerId": "CAL26-055",
+        "throughGameId": "game-325b0e0d4474849f",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "W0–W1 only; partial season",
+        "metrics": {
+          "tackles": 8
+        },
+        "source": "W0–W1: 8 tkl"
+      },
+      {
+        "playerId": "CAL26-056",
+        "throughGameId": "game-325b0e0d4474849f",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "W0–W1 only; partial season",
+        "metrics": {
+          "tackles": 12,
+          "interceptions": 1
+        },
+        "source": "W0–W1: 12 tkl • 1 INT"
+      },
+      {
+        "playerId": "CAL26-060",
+        "throughGameId": "game-325b0e0d4474849f",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "W0–W1 only; partial season",
+        "metrics": {
+          "tackles": 9,
+          "tfl": 1,
+          "sacks": 1,
+          "interceptions": 1
+        },
+        "source": "W0–W1: 9 tkl • 1 TFL • 1 sack • 1 INT"
+      },
+      {
+        "playerId": "CAL26-064",
+        "throughGameId": "game-325b0e0d4474849f",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "W0–W1 only; partial season",
+        "metrics": {
+          "tackles": 7
+        },
+        "source": "W0–W1: 7 tkl"
+      },
+      {
+        "playerId": "CAL26-067",
+        "throughGameId": "game-325b0e0d4474849f",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "W0–W1 only; partial season",
+        "metrics": {
+          "xpMade": 5,
+          "xpAttempts": 5,
+          "fgMade": 0,
+          "fgAttempts": 1
+        },
+        "source": "W0–W1: 5/5 XP, 0/1 FG"
+      },
+      {
+        "playerId": "CAL26-069",
+        "throughGameId": "game-325b0e0d4474849f",
+        "asOfIssueId": "CAL26-W03-MID",
+        "coverage": "W0–W1 only; partial season",
+        "metrics": {
+          "punts": 8,
+          "puntYards": 325
+        },
+        "source": "W0–W1: 8 punts, 325 yds (40.6 avg)"
+      }
+    ],
+    "gameStats": [
+      {
+        "gameId": "game-6db23d09ab0cfbc5",
+        "classification": "FBS",
+        "metrics": {
+          "pointsFor": 21,
+          "pointsAgainst": 33,
+          "passYards": 297,
+          "thirdMade": 3,
+          "thirdAttempts": 12,
+          "totalYards": 344,
+          "rushYards": 47,
+          "turnovers": 2,
+          "redZonePctRecorded": 75
+        },
+        "source": "W0 cover; public storyline CAL26-A01; schedule; W0–W1 336.5 YPG × 2 − W1 329 = 344; rush = 344−297; W0–W1 5 turnovers − W1 3; teamProfile.seasonStats explicitly reports game red-zone percentage",
+        "issueId": "CAL26-W00"
+      },
+      {
+        "gameId": "game-325b0e0d4474849f",
+        "classification": "FBS",
+        "metrics": {
+          "pointsFor": 14,
+          "pointsAgainst": 20,
+          "passYards": 276,
+          "totalYards": 329,
+          "rushYards": 53,
+          "oppTotalYards": 212,
+          "plays": 83,
+          "oppPlays": 51,
+          "firstDowns": 17,
+          "oppFirstDowns": 10,
+          "topSeconds": 1987,
+          "oppTopSeconds": 893,
+          "turnovers": 3,
+          "oppTurnovers": 1,
+          "redZonePctRecorded": 25
+        },
+        "source": "W1 cover and feature; roster passing log; rush yards = 329−276; teamProfile.seasonStats explicitly reports game red-zone percentage",
+        "issueId": "CAL26-W01"
+      },
+      {
+        "gameId": "game-5303d072cbf06b45",
+        "classification": "FCS",
+        "metrics": {
+          "pointsFor": 58,
+          "pointsAgainst": 17,
+          "passYards": 377,
+          "rushYards": 270,
+          "totalYards": 647,
+          "firstDowns": 27,
+          "turnovers": 2,
+          "oppTurnovers": 3,
+          "redZonePctRecorded": 85
+        },
+        "source": "W2 cover; W3 cover; public teamProfile.seasonStats; teamProfile.seasonStats explicitly reports game red-zone percentage",
+        "issueId": "CAL26-W02"
+      }
+    ],
+    "teamSeasonStats": [
+      {
+        "asOfIssueId": "CAL26-W03-MID",
+        "metrics": {
+          "pointsFor": 93,
+          "pointsAgainst": 70,
+          "totalYards": 1320,
+          "passYards": 950,
+          "rushYards": 370,
+          "rushAttempts": 101,
+          "thirdMade": 16,
+          "thirdAttempts": 45,
+          "fourthMade": 5,
+          "fourthAttempts": 12,
+          "redZoneTD": 10,
+          "redZoneTrips": 15,
+          "turnovers": 7
+        },
+        "source": "teamProfile.seasonStats (3 games)"
+      }
+    ],
+    "lineage": [
+      {
+        "playerId": "CAL26-001",
+        "seasonId": "2026",
+        "asOfIssueId": "CAL26-PRE",
+        "source": "Preseason cover and public roster Mercer QB Lineage #1"
+      }
+    ],
+    "recordMappings": [
+      {
+        "recordId": "record-80f6d7f6ab0065f6",
+        "playerId": "CAL26-001",
+        "metric": "passYards"
+      },
+      {
+        "recordId": "record-4f5c5f47b24d40ab",
+        "playerId": "CAL26-001",
+        "metric": "passTD"
+      },
+      {
+        "recordId": "record-391d9aca05d71ab3",
+        "playerId": "CAL26-001",
+        "metric": "passYards"
+      },
+      {
+        "recordId": "record-ce33e5fb9a5961f9",
+        "playerId": "CAL26-001",
+        "metric": "passRating"
+      },
+      {
+        "recordId": "record-536c1978be861648",
+        "playerId": "CAL26-010",
+        "metric": "recYards"
+      },
+      {
+        "recordId": "record-b855fe062f28b54a",
+        "playerId": "CAL26-010",
+        "metric": "receptions"
+      },
+      {
+        "recordId": "record-dd3425347029025b",
+        "playerId": "CAL26-004",
+        "metric": "rushYards"
+      },
+      {
+        "recordId": "record-e742b5568ef2bf81",
+        "playerId": "CAL26-004",
+        "metric": "rushTD"
+      },
+      {
+        "recordId": "record-663f32ec102030b5",
+        "playerId": "CAL26-004",
+        "metric": "rushYards"
+      },
+      {
+        "recordId": "record-daa2c5f0513cc736",
+        "playerId": "CAL26-049",
+        "metric": "tackles"
+      },
+      {
+        "recordId": "record-7984cf5bf84e8289",
+        "playerId": "CAL26-056",
+        "metric": "interceptions"
+      }
+    ],
+    "quotes": [
+      {
+        "id": "quote-e1eb9d064b3ac765",
+        "text": "It's hard to say specifically really—we want a healthy mix of challenging him to make mistakes and figure things out, he's still only a sophomore.",
+        "speaker": "Adrian Mercer, Inside the Headset Ep. 01",
+        "issueId": "CAL26-PRE",
+        "articleId": "CAL26-PRE-cover",
+        "playerIds": [
+          "CAL26-001"
+        ],
+        "gameId": null
+      },
+      {
+        "id": "quote-59c39f42a63a5b8b",
+        "text": "I have to do better scheming the run game and putting our guys in better position to execute.",
+        "speaker": "Adrian Mercer, Postgame Press Conference at Virginia",
+        "issueId": "CAL26-W00",
+        "articleId": "CAL26-W00-cover",
+        "playerIds": [
+          "CAL26-004",
+          "CAL26-016",
+          "CAL26-017"
+        ],
+        "gameId": "game-6db23d09ab0cfbc5"
+      },
+      {
+        "id": "quote-214f4ede6f979f28",
+        "text": "You can win total yards by 117, double your opponent's time of possession, and still leave Pasadena 0–2 if you go scoreless for 45 minutes.",
+        "speaker": "Evan Cross, Balance Sheet",
+        "issueId": "CAL26-W01",
+        "articleId": "CAL26-W01-cover",
+        "playerIds": [
+          "CAL26-010",
+          "CAL26-033"
+        ],
+        "gameId": "game-325b0e0d4474849f"
+      },
+      {
+        "id": "quote-f455e7091022b182",
+        "text": "Five touchdowns, bigger expectations. The next step is proving it against a Pac-12 front.",
+        "speaker": "Marcus Bell, Fourth & Field",
+        "issueId": "CAL26-W02",
+        "articleId": "CAL26-W02-cover",
+        "playerIds": [
+          "CAL26-001",
+          "CAL26-004",
+          "CAL26-005",
+          "CAL26-006",
+          "CAL26-010",
+          "CAL26-011"
+        ],
+        "gameId": "game-5303d072cbf06b45"
+      },
+      {
+        "id": "quote-2f4d156807415cb3",
+        "text": "Make the complex simple for our players and the simple complex for our opponents.",
+        "speaker": "Adrian Mercer, Offensive Coordinator (Preseason Blueprint)",
+        "issueId": "CAL26-W03-MID",
+        "articleId": "CAL26-W03-MID-cover",
+        "playerIds": [
+          "CAL26-006"
+        ],
+        "gameId": "game-99683724f51e7975"
+      },
+      {
+        "id": "quote-691f4a91a1f57532",
+        "text": "I need to be better prioritizing the down and distance and putting our guys in better position to execute.",
+        "speaker": "OC Adrian Mercer",
+        "issueId": "CAL26-W03-MID",
+        "postId": "w03-quote-card",
+        "gameId": "game-99683724f51e7975"
+      },
+      {
+        "id": "quote-3c1cf67d718fadf7",
+        "text": "I think just the raw talent, his arm is live, he can put great touch on the intermediate levels given his age—the next step again is between the ears, fixing some of the mental lapses.",
+        "speaker": "Adrian Mercer, Inside the Headset Ep. 01",
+        "issueId": "CAL26-PRE",
+        "playerIds": [
+          "CAL26-001"
+        ],
+        "articleId": "CAL26-PRE-cover"
+      },
+      {
+        "id": "quote-23d34a8b9bf268b0",
+        "text": "Execution , we got too complacent once we had the league and we lost that aggressiveness , we still haven’t figured out the run game and that’s halted our offensive ceiling so far we need to figure that out.",
+        "speaker": "Adrian Mercer, UCLA postgame (public storyline archive)",
+        "issueId": "CAL26-W03-MID",
+        "playerIds": [
+          "CAL26-004"
+        ],
+        "storylineId": "CAL26-A01",
+        "originalWeek": 1
+      }
+    ],
+    "opponentPreviews": [
+      {
+        "gameId": "game-99683724f51e7975",
+        "asOfIssueId": "CAL26-W03-MID",
+        "quarterback": "Noah Fifita",
+        "metrics": {
+          "completions": 65,
+          "attempts": 116,
+          "passYards": 766,
+          "passTD": 4,
+          "interceptionsThrown": 5
+        },
+        "source": "opponentScouting.offense",
+        "homeQuarterbackId": "CAL26-001"
+      }
+    ]
+  }
 }
