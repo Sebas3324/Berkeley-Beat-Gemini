@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Fourteen and then silence">
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" opacity=".07"/></pattern></defs>
+<rect width="1200" height="675" fill="#081c30"/><rect width="1200" height="675" fill="url(#g)"/><path d="M0 0H1200V12H0Z" fill="#fdb515"/><path d="M905 0H1200V150L1065 15Z" fill="#003262"/>
+<text x="62" y="57" font-size="23" fill="#FDB515" font-family="Arial, Helvetica, sans-serif" font-weight="800" text-anchor="start">THE BERKELEY BEAT  /  2026 • WEEK 1</text>
+<text x="62" y="125" font-size="59" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-weight="900" text-anchor="start">Fourteen and then silence</text>
+<text x="64" y="171" font-size="27" fill="#c5d6e6" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start">CAL AT UCLA • QUARTER SCORING</text>
+<path d="M64 205H1136" stroke="#D0DCE8" opacity=".4"/>
+<rect x="64" y="232" width="517" height="152" fill="#102f4e"/><rect x="64" y="232" width="7" height="152" fill="#FDB515"/>
+<text x="89" y="267" font-size="23" fill="#bfd2e6" font-family="Arial, Helvetica, sans-serif" font-weight="600" text-anchor="start">Q1</text>
+<text x="89" y="326" font-size="55" fill="#FDB515" font-family="Arial, Helvetica, sans-serif" font-weight="900" text-anchor="start">14–0</text>
+<text x="89" y="361" font-size="22" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start">Cal leads</text>
+<rect x="619" y="232" width="517" height="152" fill="#102f4e"/><rect x="619" y="232" width="7" height="152" fill="#FDB515"/>
+<text x="644" y="267" font-size="23" fill="#bfd2e6" font-family="Arial, Helvetica, sans-serif" font-weight="600" text-anchor="start">Q2</text>
+<text x="644" y="326" font-size="55" fill="#FDB515" font-family="Arial, Helvetica, sans-serif" font-weight="900" text-anchor="start">0–17</text>
+<text x="644" y="361" font-size="22" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start">UCLA takes lead</text>
+<rect x="64" y="407" width="517" height="152" fill="#102f4e"/><rect x="64" y="407" width="7" height="152" fill="#FDB515"/>
+<text x="89" y="442" font-size="23" fill="#bfd2e6" font-family="Arial, Helvetica, sans-serif" font-weight="600" text-anchor="start">Q3</text>
+<text x="89" y="501" font-size="55" fill="#FDB515" font-family="Arial, Helvetica, sans-serif" font-weight="900" text-anchor="start">0–3</text>
+<text x="89" y="536" font-size="22" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start">UCLA adds three</text>
+<rect x="619" y="407" width="517" height="152" fill="#102f4e"/><rect x="619" y="407" width="7" height="152" fill="#FDB515"/>
+<text x="644" y="442" font-size="23" fill="#bfd2e6" font-family="Arial, Helvetica, sans-serif" font-weight="600" text-anchor="start">Q4</text>
+<text x="644" y="501" font-size="55" fill="#FDB515" font-family="Arial, Helvetica, sans-serif" font-weight="900" text-anchor="start">0–0</text>
+<text x="644" y="536" font-size="22" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start">FINAL: UCLA 20, CAL 14</text>
+<text x="64" y="618" font-size="22" fill="#b9cce0" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start">Rose Bowl • Pasadena • September 5, 2026</text>
+<text x="1136" y="652" font-size="17" fill="#7891ab" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="end">ILLUSTRATIVE • SIMULATED DYNASTY</text>
+</svg>

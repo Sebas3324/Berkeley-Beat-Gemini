@@ -1,0 +1,1437 @@
+{
+  "version": 1,
+  "asOfIssueId": "CAL26-W03-MID",
+  "schools": [
+    {
+      "id": "cal",
+      "name": "California Golden Bears",
+      "conference": "Pac-12 (dynasty, 2026)",
+      "palette": {
+        "navy": "#003262",
+        "gold": "#FDB515",
+        "darkNavy": "#002347",
+        "paper": "#F5F2EA"
+      },
+      "stadium": "California Memorial Stadium",
+      "brandAssetIds": [
+        "asset-11d9087bf9bfd895",
+        "asset-d001101505ef984a",
+        "asset-d43fc628051336a2"
+      ],
+      "stockReferenceIds": [
+        "asset-6e93921481b24e91",
+        "asset-05cb9b22e9ccaeca",
+        "asset-7ab7b989f89b88c7",
+        "asset-6a5aa406b18f90ae"
+      ],
+      "sourceStatus": "Existing V4 artwork and small avatars; not an independently licensed high-resolution stock library.",
+      "uniformRules": "Verify current in-game uniforms, number and equipment. Preserve school identity when player transfers."
+    }
+  ],
+  "existingAssets": [
+    {
+      "id": "asset-a18b889e16ca893f",
+      "path": "public/images/ASSET-MERCER-REF-001_Adrian_Mercer_Likeness.jpeg",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@CoachMercer_Cal",
+        "CAL26-PRE",
+        "CAL26-PRE-cover",
+        "CAL26-W00-cover",
+        "CAL26-W00-archive-a-loss-but-not-a-lost-cause",
+        "CAL26-W00"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 139907,
+      "sha256": "b02e7160244b6eed1177a5d9c7a8b4fa5783097bcf677a229fba7fa0d0cfdc64",
+      "width": 676,
+      "height": 812,
+      "format": "JPEG"
+    },
+    {
+      "id": "asset-11d9087bf9bfd895",
+      "path": "public/images/19A0131F-F1E0-48C2-8E55-30FC8FEE28EE.jpeg",
+      "kind": "school-brand-small",
+      "description": "Cal football script badge",
+      "owners": [
+        "@CalFootball"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "small graphic/reference only; original rights/quality not checked",
+      "bytes": 22377,
+      "sha256": "7ea9329a2f686a4e4466f5faef49ecd502ce3d780409cf4961c88f331546ca89",
+      "width": 400,
+      "height": 400,
+      "format": "JPEG"
+    },
+    {
+      "id": "asset-2be08fba38782d98",
+      "path": "public/images/IMG_4413.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@NinaTorresCFB"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 12560,
+      "sha256": "7db8ec5f7e8010285a39a3b040f8d6bb751052869c4ac999a10253a4bdd96dca",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-415d10eb502b365f",
+      "path": "public/images/IMG_4432.png",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@CalFilmRoom",
+        "@BerkeleyFootRpt"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 129029,
+      "sha256": "2e3588b388c3880c3b6a12e97afcad17c21dbe93a39f34ee64aa0fb0104d42d2",
+      "width": 281,
+      "height": 280,
+      "format": "PNG"
+    },
+    {
+      "id": "asset-8dc85392870bae32",
+      "path": "public/images/IMG_4412.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@MarcusBellCFB"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 7088,
+      "sha256": "72361faef72c91d19dfe6df01258382a0260e11e7ea18bd5a320a15c3331d40e",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-99d093d0346db63a",
+      "path": "public/images/IMG_4392.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@ElenaParkRecruits"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 7240,
+      "sha256": "ac3b25b1df4711fcce88f195e7601eac19f9bafae5f2ccd7c4c6e8ecf426b74d",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-99e292b0506ceac6",
+      "path": "public/images/IMG_4434.png",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@LeahBennettCFB"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 179945,
+      "sha256": "09822e5a4ee134c6208b87f1adc832260d384e6d4754448e8e4f9101b80f5b39",
+      "width": 280,
+      "height": 281,
+      "format": "PNG"
+    },
+    {
+      "id": "asset-8acba1ff0a6081d7",
+      "path": "public/images/IMG_4435.png",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@BayAreaSportsGuy"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 177230,
+      "sha256": "fc3e8c2c78860da0704197fb9f4e1a94e62b984a6d3efc11b1dc541bcf8ca5ba",
+      "width": 280,
+      "height": 281,
+      "format": "PNG"
+    },
+    {
+      "id": "asset-34982b132c54d16d",
+      "path": "public/images/IMG_4414.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@BerkeleyBlues"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 8858,
+      "sha256": "1c5b0bd13b8d1bf3d6d590262cd8ee1e788c8e9d288786e529956d1329b9ffb8",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-6d42252a32efb847",
+      "path": "public/images/IMG_4402.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@OskiAfterDark",
+        "heritage"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 11880,
+      "sha256": "f13ec92efae7453a9777e853943b82f91cc341e8562a5d908decc97353092381",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-46eed3147e22cf8f",
+      "path": "public/images/IMG_4419.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@StrawberryCynic"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 3828,
+      "sha256": "2967556f1a4fcbcb02fcc2a808b51e0e34d3620ff7bb85020e40130dc5e27b92",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-6e93921481b24e91",
+      "path": "public/images/IMG_4407.webp",
+      "kind": "stock-reference-small",
+      "description": "Tightwad Hill/stadium environment",
+      "owners": [
+        "@TightwadHill1897"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "small graphic/reference only; original rights/quality not checked",
+      "bytes": 18492,
+      "sha256": "73fb1c18d160d695347502bfb69975e649a773524d7b6f1f083fb842859bf1cd",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-457a42a12da62b45",
+      "path": "public/images/IMG_4411.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@BlueAndGold88",
+        "heritage"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 9732,
+      "sha256": "1ba388c27b1100548b05a1751d67cc7ce446ffa99268cf3f1031a2e3eded6cbd",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-ed5f61c58f23e2c9",
+      "path": "public/images/IMG_4425.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@BancroftBear"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 19704,
+      "sha256": "2da465b8e4055c7f5529a798399670b2fa0402592b3f836e2050335461e2a072",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-0d2ff7fe9778f058",
+      "path": "public/images/IMG_4426.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@ShattuckSpirits"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 8964,
+      "sha256": "c6e20d4d9f9c410d874ef6bb8e4ac428486aca7950ea48b4344fb9d9d8dd6c89",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-410be567fdc799c5",
+      "path": "public/images/IMG_4398.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@CalBandDad"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 13322,
+      "sha256": "675b5fa504a82f359b4490f7b5ac2ab51d61f51f2e248ced2ceff056b9bd7510",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-01bd9c6bfc32870a",
+      "path": "public/images/IMG_4331.jpeg",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@Pac12Saturday"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 563014,
+      "sha256": "441547c2d76d88341f3db2c69a335a77c38f889ee7acbf119a56b97bb4dc0312",
+      "width": 2560,
+      "height": 1707,
+      "format": "JPEG"
+    },
+    {
+      "id": "asset-907dca9dc1758683",
+      "path": "public/images/1FD24B08-B219-442B-999C-80431E221BF1.jpeg",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@Hayesfawcett3"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 36467,
+      "sha256": "70d34fe62d1568f148e76f1afbfeee67abba07249f5121a5063f6f50d2a1d8ee",
+      "width": 394,
+      "height": 394,
+      "format": "JPEG"
+    },
+    {
+      "id": "asset-138a95fd37c816c9",
+      "path": "public/images/76907555-AD4E-461C-815F-9312A00187B2.jpeg",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@BruceFeldmanCFB"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 33360,
+      "sha256": "1b35e1cf0714f507b5289f9c62e35d07d989223777175a18324d085b3b68fa4b",
+      "width": 400,
+      "height": 400,
+      "format": "JPEG"
+    },
+    {
+      "id": "asset-d5314c7507e48c67",
+      "path": "public/images/BA60A906-5053-47A7-98FA-AA939EEA9BE6.jpeg",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@PeteThamel"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 21022,
+      "sha256": "0e24353b3d8579406ffee470a942b50d03c249275ccec46e44c9bd6ea7a76c5b",
+      "width": 398,
+      "height": 398,
+      "format": "JPEG"
+    },
+    {
+      "id": "asset-629b72c46363b79e",
+      "path": "public/images/C177A12C-4186-4036-846D-8C23EA2B2631.png",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@BrettMcMurphy"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 133879,
+      "sha256": "ff462e200767ae12eeeb638b959ca417aaa3543db08911e3bd3795e61c54629b",
+      "width": 256,
+      "height": 256,
+      "format": "PNG"
+    },
+    {
+      "id": "asset-d8c42a58bc2a27f5",
+      "path": "public/images/9FF4B117-76B1-4CAF-BC6D-84CEDA59BD42.jpeg",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@AriWasserman"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 50314,
+      "sha256": "391cbb1c76d608ce5aaafdc00d05fe3ddecfbcc4228634d1b393e5a9d3fdbe1a",
+      "width": 400,
+      "height": 400,
+      "format": "JPEG"
+    },
+    {
+      "id": "asset-d1cb44f33f07277c",
+      "path": "public/images/33DE450A-D1AB-4754-BDF3-87B53A836BD9.jpeg",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@SteveWiltfong"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 24262,
+      "sha256": "0a62ca55b14c8a67c07e1b7516f59bd951d1de6d43b32c4ab20ad137693555b4",
+      "width": 400,
+      "height": 400,
+      "format": "JPEG"
+    },
+    {
+      "id": "asset-dd6e985eb54f46f4",
+      "path": "public/images/6BCABDDA-AF47-43C5-A39F-D54514BF09B6.jpeg",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@GregBiggins"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 24301,
+      "sha256": "b72c7ec1e0320a0fe034d029f25933bb2fffaa77afa46fa34bee6e7bd0b3e54a",
+      "width": 400,
+      "height": 400,
+      "format": "JPEG"
+    },
+    {
+      "id": "asset-e082a072385d0e0d",
+      "path": "public/images/88C87FC5-0FF3-4207-BFF8-696A4921AFC1.jpeg",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@JoshPateCFB"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 23172,
+      "sha256": "8bb08e5b8bbb311f054ee45c73568462216f6028a4f7c10bd6311d75ea78ebf4",
+      "width": 400,
+      "height": 400,
+      "format": "JPEG"
+    },
+    {
+      "id": "asset-1cebb3e63f368210",
+      "path": "public/images/5E2DABD9-1594-40D3-BB4A-8095980697BD.jpeg",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@JoelKlatt"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 25990,
+      "sha256": "903284f20d19b2ccf38684c6281e4b31afd539aa0fca8e5f2afee1421cef8690",
+      "width": 400,
+      "height": 400,
+      "format": "JPEG"
+    },
+    {
+      "id": "asset-8647403dd7a672f6",
+      "path": "public/images/1A4B46AD-64BB-4727-9538-FA1E26D2D213.jpeg",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@On3Recruits"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 10696,
+      "sha256": "464e7874a2da4bc8b7a535b1d0ce6a5240a5573b31401db7ed5690b7d50038d7",
+      "width": 400,
+      "height": 400,
+      "format": "JPEG"
+    },
+    {
+      "id": "asset-e67279e8fe653449",
+      "path": "public/images/B975EDF3-2FFE-430A-BE75-10E484B2A5CE.jpeg",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@PFF_College"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 5524,
+      "sha256": "81c456af2bd7787bb4081378239a9f80f870b9204bb2367b9d18f363229c4963",
+      "width": 320,
+      "height": 320,
+      "format": "JPEG"
+    },
+    {
+      "id": "asset-52de7269870848bf",
+      "path": "public/images/IMG_4423.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@MemorialManiac"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 10812,
+      "sha256": "7d5d13432d6c9f6d373d02409a3297cdd44a2d6c6e3c3d728d77470bad33ea28",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-6ef315f3bba933a8",
+      "path": "public/images/IMG_4409.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@EastBayBear"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 8904,
+      "sha256": "6eac82fb3bec17b6e4d90c824fbfa1348374929fc4223f99c829b3d3c8a10e92",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-f050781c3e6edf08",
+      "path": "public/images/IMG_4420.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@TelegraphAveTailgate"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 9820,
+      "sha256": "ba1c14d74cb01c0b1d70b6a2146a840f96569a280ea0f7c6993e823e79d07fc1",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-4f18755be95a6501",
+      "path": "public/images/IMG_4408.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@CalTrenchWatch"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 19508,
+      "sha256": "22ea3ca9c915682ec9a4e444d6d7eede2475ae3cf62a377137a0b9d021cbe71b",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-05cb9b22e9ccaeca",
+      "path": "public/images/IMG_4418.webp",
+      "kind": "stock-reference-small",
+      "description": "Sather Gate campus",
+      "owners": [
+        "@SatherGateCinema",
+        "heritage"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "small graphic/reference only; original rights/quality not checked",
+      "bytes": 20452,
+      "sha256": "e005136efb958cb9c472fe1c49f872282ae5db346d438a68f85ccdab3ac803ac",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-34c1111c6e4cb704",
+      "path": "public/images/IMG_4396.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@BerkeleyDad2012"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 13538,
+      "sha256": "6711f1b2af875e4c984983d298f2450816de8b8ccbef9598b2865fee88390478",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-ffd269877114aaec",
+      "path": "public/images/IMG_4406.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@GoldenBearFaithful"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 16542,
+      "sha256": "6484873ba87acfc77a8e002eddc9a7ea493c636e6f4aef29fe81831a71daea09",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-7ab7b989f89b88c7",
+      "path": "public/images/IMG_4410.webp",
+      "kind": "stock-reference-small",
+      "description": "Cal student section",
+      "owners": [
+        "@GoCA_StudentSec",
+        "heritage",
+        "CAL26-W00-3b-one-game-isn-t-a-verdict",
+        "CAL26-W01-3b-how-long-does-it-take"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "small graphic/reference only; original rights/quality not checked",
+      "bytes": 17658,
+      "sha256": "68a9d186c05576d49174e8da79c7e369f8457b01ad7a520ef30b4f497f3f8007",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-e311318ac6ad1ad6",
+      "path": "public/images/IMG_4421.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@NorthsideBear26"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 9294,
+      "sha256": "6a99101e4bd5e44af4806fc91beffd5dfb6b5972f03936f06df14cd2491abf82",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-3b158622a19e6ecc",
+      "path": "public/images/IMG_4422.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@HearstAveRowdy"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 11946,
+      "sha256": "a62b32d93909671021d531e558f8bee3898bc8d6271134cbea53caeb440ff6cc",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-5962a031bcb7c687",
+      "path": "public/images/IMG_4400.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@OskiGoldPup"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 17788,
+      "sha256": "2ff237b052f20a83b36fa4d4d5ae37e381ebff170c1b16d3c44be41ff7fce60a",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-6421cfe9d7af1112",
+      "path": "public/images/IMG_4401.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@BearsHelmetDog"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 17440,
+      "sha256": "eef724ee43678fbe5aac913340678574876fdeae04c98753727176e8bfedbc6e",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-c065381129de43f0",
+      "path": "public/images/IMG_4394.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@CalAlumni94"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 12664,
+      "sha256": "baece6007713acc4fea393c0ff2148f55796c35d17398f9bc115ed9a04073e2e",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-c01d231e42102be4",
+      "path": "public/images/IMG_4395.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@ScarfAndStadium"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 12208,
+      "sha256": "e0d1beb17b7ac969cdefc1059c7a71532849a7138a732ed5db767ea2816a71da",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-9acfd2dff6a5e54a",
+      "path": "public/images/IMG_4397.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@BlueGoldMom"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 10840,
+      "sha256": "a3252f2684bd5a84500c3fc991bdb7b3f24e5d267b39c63797ea74621c872719",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-701ebd27bc5680e8",
+      "path": "public/images/IMG_4399.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@EastBayAlumna"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 20874,
+      "sha256": "499ce0d1ceb2bd268de0483d32d6b9c7414e18957335bf63405ca1455597258b",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-42fe13d15fbfdcae",
+      "path": "public/images/IMG_4393.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@StrawberrySection"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 16542,
+      "sha256": "4a64ff6b39dae9c570c75d7714a281b2d62ae2a6b3c5544bcd6e8e35ed32e4e6",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-62c9819b8d189f49",
+      "path": "public/images/IMG_4416.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@MarinCountyBear"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 8860,
+      "sha256": "537a256fbcb98e017a82fc4862bbd7ecd365c0f09911f934a3fbc74a77b55da1",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-a486834809d021ad",
+      "path": "public/images/IMG_4417.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@PacCoastBear"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 9502,
+      "sha256": "7997b2a493228292a45304f670717fbd9926eb7d73c44877539a2c167b73d6e4",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-82ed53924576985e",
+      "path": "public/images/IMG_4415.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@BerkeleyBeatDesk",
+        "heritage"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 7556,
+      "sha256": "0a1e621f49ecce13cc4890e2020972c379a94a8335029f6b0f4b3a7e57a5bedb",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-d001101505ef984a",
+      "path": "public/images/IMG_4405.webp",
+      "kind": "school-brand-small",
+      "description": "Cal script graphic",
+      "owners": [
+        "@CalScriptLogo"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "small graphic/reference only; original rights/quality not checked",
+      "bytes": 13446,
+      "sha256": "fc3a883c74f78d12ac8fcc36f0b9d26374c0c53c58ec4188420d51218329cacd",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-d43fc628051336a2",
+      "path": "public/images/IMG_4404.webp",
+      "kind": "school-brand-small",
+      "description": "Golden Bear silhouette",
+      "owners": [
+        "@GoldenBearHistory"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "small graphic/reference only; original rights/quality not checked",
+      "bytes": 6738,
+      "sha256": "fd6857f210e96634260dcca9f1ddbee6f5ccb4e4ec8096d6ee52b18522f8df42",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-6a5aa406b18f90ae",
+      "path": "public/images/IMG_4403.webp",
+      "kind": "stock-reference-small",
+      "description": "Cal helmet detail",
+      "owners": [
+        "@GoldHelmetCal",
+        "heritage"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "small graphic/reference only; original rights/quality not checked",
+      "bytes": 11296,
+      "sha256": "e50266f723fe9184f6773cbe1c58f8031da26314cf08baa47c29fa79945d5851",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-a151daa756a5ed74",
+      "path": "public/images/IMG_4424.webp",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@BearTerritoryAlt"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 11446,
+      "sha256": "f9a9a25da1b5cdca5762d831c3ac02ba53eeda44892c842e16b064064616c9af",
+      "width": 256,
+      "height": 256,
+      "format": "WEBP"
+    },
+    {
+      "id": "asset-fd40955123410f01",
+      "path": "public/images/IMG_4442.png",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@GoldenBearWire"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 133440,
+      "sha256": "8964a442101743cf53321b280b318a0f9958f71aa518e17b4a1db5e6533675e2",
+      "width": 280,
+      "height": 280,
+      "format": "PNG"
+    },
+    {
+      "id": "asset-fbed3b44d81357ff",
+      "path": "public/images/IMG_4433.png",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@PacificGridiron"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 147164,
+      "sha256": "8406ba268640e2140658478ef1c3f00bb4694e13aad8a114894c2f3d10ad8c1e",
+      "width": 280,
+      "height": 281,
+      "format": "PNG"
+    },
+    {
+      "id": "asset-57310c99afda393c",
+      "path": "public/images/IMG_4443.png",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@TheCFBLedger"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 114422,
+      "sha256": "0b60639326242829a959d01d604475a065d67d1f60df60efb32478094e83ba20",
+      "width": 281,
+      "height": 281,
+      "format": "PNG"
+    },
+    {
+      "id": "asset-862eb1a0f2f9885f",
+      "path": "public/images/IMG_4447.png",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@CFBHistoryDesk"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 168273,
+      "sha256": "7b24745aab19d2acd87d6ea9976e4964961887a5412bc83637f9b3e045f5d919",
+      "width": 280,
+      "height": 280,
+      "format": "PNG"
+    },
+    {
+      "id": "asset-415cc4180bd766ae",
+      "path": "public/images/IMG_4445.png",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@ZeroAndThreeDucks"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 164923,
+      "sha256": "f9d66d5b1bbb8ed12c92d356e8b19def3c9bc3342f2290fc61698792cb928b38",
+      "width": 280,
+      "height": 280,
+      "format": "PNG"
+    },
+    {
+      "id": "asset-f978d6596286fcf6",
+      "path": "public/images/IMG_4446.png",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@DubsUpMeme"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 171415,
+      "sha256": "c221ec2dc64bbbb7486d347e5505b87157d07cd4620f9aeb43b07b56c0bbe1e7",
+      "width": 280,
+      "height": 280,
+      "format": "PNG"
+    },
+    {
+      "id": "asset-19b78f2dadf03338",
+      "path": "public/images/IMG_4441.png",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@CalMemeLab"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 153290,
+      "sha256": "a23f29ef7136f8410119a8178418d163d2ec02a8e9601c80fc6389c48ea25799",
+      "width": 280,
+      "height": 280,
+      "format": "PNG"
+    },
+    {
+      "id": "asset-7b52ab5330718d85",
+      "path": "public/images/IMG_4440.png",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@SickoCommittee"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 161000,
+      "sha256": "4a2036ac53708877a58e34a525b6cdfa670b83db043a240c0b645429f27e9372",
+      "width": 280,
+      "height": 280,
+      "format": "PNG"
+    },
+    {
+      "id": "asset-d627787075a888e0",
+      "path": "public/images/IMG_4439.png",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@TrollSportsWest"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 141101,
+      "sha256": "379b41d27df60da3049668755ffbae305b2108436901c2114a893125348db901",
+      "width": 281,
+      "height": 281,
+      "format": "PNG"
+    },
+    {
+      "id": "asset-a6069d75a3d41c81",
+      "path": "public/images/IMG_4438.png",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@HotSeatMeter"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 152697,
+      "sha256": "95f06763860a8e4eca6cfed7c093b3dd05c911555f7eb0ef226ce95f4a7b955b",
+      "width": 281,
+      "height": 281,
+      "format": "PNG"
+    },
+    {
+      "id": "asset-42188b8a5174b92b",
+      "path": "public/images/IMG_4437.png",
+      "kind": "existing-avatar",
+      "description": "Existing V4 asset",
+      "owners": [
+        "@RecruitBaiter"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 165873,
+      "sha256": "748b3af1ae406ef4400ad765870aa22f927d981d8f1d11d3951b53b75dd4de1b",
+      "width": 281,
+      "height": 280,
+      "format": "PNG"
+    },
+    {
+      "id": "asset-04a8725907a7e4b4",
+      "path": "public/images/12DD9463-F107-4EBE-829B-95E77AD38091.jpeg",
+      "kind": "existing-editorial",
+      "description": "Existing V4 asset",
+      "owners": [
+        "CAL26-W02",
+        "CAL26-W02-cover",
+        "CAL26-W02-3b-a-quarterback-coming-into-focus"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 730621,
+      "sha256": "96b31823c726e3fe3bb225e88f361685f6971d01f21eecfe9684f32c87174e3f",
+      "width": 1790,
+      "height": 2240,
+      "format": "JPEG"
+    },
+    {
+      "id": "asset-29b092eb20487010",
+      "path": "public/images/bb3b-w01-score.svg",
+      "kind": "existing-editorial",
+      "description": "Existing V4 asset",
+      "owners": [
+        "CAL26-W01-cover",
+        "CAL26-W01"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 3674,
+      "sha256": "82e24e98055686c8fe4317593fe21243d6f186a2b41a5090430957a210447ef9"
+    },
+    {
+      "id": "asset-b0da30afed5ced41",
+      "path": "public/images/ART-CAL-2026-W00-001-Adam-Mohammed.png",
+      "kind": "existing-editorial",
+      "description": "Existing V4 asset",
+      "owners": [
+        "CAL26-W00-3b-three-touchdowns-one-defeat"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 2552929,
+      "sha256": "6d63699bfcc004e1acfef67d2feefcb5ff22c250a7e0114a512f3f25a994541b",
+      "width": 1122,
+      "height": 1402,
+      "format": "PNG"
+    },
+    {
+      "id": "asset-93074fd03701de58",
+      "path": "public/images/bb3b-w00-balance.svg",
+      "kind": "existing-editorial",
+      "description": "Existing V4 asset",
+      "owners": [
+        "CAL26-W00-3b-nowhere-to-run",
+        "CAL26-W00-archive-the-first-lesson"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 2767,
+      "sha256": "1a4719b8b4ae4bbfba4f862117c7a4ed00645beb8588938304cfcf6bef6b106e"
+    },
+    {
+      "id": "asset-00c82f9d9b88cb35",
+      "path": "public/images/bb3b-w00-qb.svg",
+      "kind": "existing-editorial",
+      "description": "Existing V4 asset",
+      "owners": [
+        "CAL26-W00-3b-what-jks-showed-in-charlottesville"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 3698,
+      "sha256": "3aab66349fb209d5a640db1b55188d78bdce97b2a288be48c3e86099dad50f5a"
+    },
+    {
+      "id": "asset-8286a53d14902955",
+      "path": "public/images/bb3b-w00-te.svg",
+      "kind": "existing-editorial",
+      "description": "Existing V4 asset",
+      "owners": [
+        "CAL26-W00-3b-making-room-for-the-tight-ends"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 2762,
+      "sha256": "7f4ebe59856d86557f5cd2d1d63a7ddb7f4309d1668709d2d255dd1134e6a042"
+    },
+    {
+      "id": "asset-270d2cb120fcca63",
+      "path": "public/images/bb3b-w01-eff.svg",
+      "kind": "existing-editorial",
+      "description": "Existing V4 asset",
+      "owners": [
+        "CAL26-W01-3b-the-offense-between-the-twenties"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 3716,
+      "sha256": "f6b5d2da71c89cd7a58e5362536cf90f811c30e4f2f060e9d85827e5c9723b3c"
+    },
+    {
+      "id": "asset-ec950bc77b69c0a3",
+      "path": "public/images/bb3b-w01-scheme.svg",
+      "kind": "existing-editorial",
+      "description": "Existing V4 asset",
+      "owners": [
+        "CAL26-W01-3b-finding-answers-before-the-snap"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 4689,
+      "sha256": "72e7793784c19cf89933676fac6d8f6b7d68d0f100d4a2571eec4350308b616a"
+    },
+    {
+      "id": "asset-066623126b92d23a",
+      "path": "public/images/bb3b-w01-strong.svg",
+      "kind": "existing-editorial",
+      "description": "Existing V4 asset",
+      "owners": [
+        "CAL26-W01-3b-finding-ian-strong"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 2340,
+      "sha256": "da9ac2e10ef6091cbba84c480f355b1461ec0fdd169f66c70b3f45e2a562dd04"
+    },
+    {
+      "id": "asset-a139a52affc240f5",
+      "path": "public/images/bb3b-w01-line.svg",
+      "kind": "existing-editorial",
+      "description": "Existing V4 asset",
+      "owners": [
+        "CAL26-W01-3b-the-problem-up-front"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 2309,
+      "sha256": "28b0a1f5892f141aafd8a35fb66a8a7aa1e351bd1f1c09f80aee09ac1385c77f"
+    },
+    {
+      "id": "asset-5179deb6a3293d21",
+      "path": "public/images/bb3b-w02-strong.svg",
+      "kind": "existing-editorial",
+      "description": "Existing V4 asset",
+      "owners": [
+        "CAL26-W02-3b-the-strong-connection"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 2789,
+      "sha256": "85e49b97b2aab0ce0c068e869c9372c059281891c3e8de81b58ffc0ea67c05b3"
+    },
+    {
+      "id": "asset-c029f36a0fb67eb2",
+      "path": "public/images/bb3b-w02-split.svg",
+      "kind": "existing-editorial",
+      "description": "Existing V4 asset",
+      "owners": [
+        "CAL26-W02-3b-how-much-can-we-take-from-this",
+        "CAL26-W02-3b-the-other-half-of-the-offense"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 3240,
+      "sha256": "4d17893092bb4587d555d710f849b61b7672bc9bb152e315adc130f5f46022d4"
+    },
+    {
+      "id": "asset-116c681ba1a5487e",
+      "path": "public/images/bb3b-w02-preview.svg",
+      "kind": "existing-editorial",
+      "description": "Existing V4 asset",
+      "owners": [
+        "CAL26-W02-3b-now-comes-the-test"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 3683,
+      "sha256": "ae408da9af66c6f68fd0c920880e813161e3e552c17edcc0c705e9064fba1442"
+    },
+    {
+      "id": "asset-56e8b955039898dd",
+      "path": "public/images/1CF8CD22-51BA-4B7C-A847-092FCBDB8961.jpeg",
+      "kind": "existing-editorial",
+      "description": "Existing V4 asset",
+      "owners": [
+        "CAL26-W03-MID-cover"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 671800,
+      "sha256": "6be4f333e6c9b432665354da0c4fd07f69e10e255eb82ca5f56f1b640328f84f",
+      "width": 1536,
+      "height": 864,
+      "format": "JPEG"
+    },
+    {
+      "id": "asset-bb9eb48b0a16504a",
+      "path": "public/images/4138B4F5-4D9F-4046-9657-A55D6E2FC7B6.jpeg",
+      "kind": "existing-editorial",
+      "description": "Existing V4 asset",
+      "owners": [
+        "CAL26-A06"
+      ],
+      "status": "existing-website-asset",
+      "deploymentState": "already-in-V4-not-copied",
+      "reuse": "preserve existing context; no automatic player identity assignment",
+      "bytes": 916972,
+      "sha256": "988fba626078900fe00486e1a7a99256c4c1328fddfc2835e6d1f3ecb5f94cb3",
+      "width": 1790,
+      "height": 2240,
+      "format": "JPEG"
+    }
+  ],
+  "stagedArtwork": [
+    {
+      "id": "drive-1olB0BWq8NNM7F18XQ9N7k6w0K4MmRe8V",
+      "path": "public/images/custom/cal/2026/week-03/w03-heisman-revised.png",
+      "kind": "national",
+      "status": "published",
+      "subject": "Heisman watch",
+      "width": 1440,
+      "height": 900,
+      "sha256": "cf1240374b232167cc431e885d0430b28d31985a9ca1063744e7cae907908baa",
+      "use": "historical editorial artwork only"
+    },
+    {
+      "id": "drive-1Pof4UXBKHyOXqoktrgnvfrBFpcGCQb8S",
+      "path": "public/images/custom/cal/2026/week-03/w03-jks-revised.png",
+      "kind": "quarterback",
+      "status": "published",
+      "subject": "Jaron-Keawe Sagapolutele",
+      "width": 1440,
+      "height": 900,
+      "sha256": "474c443841aced6458763d6468133db145519599925c48fd793b7baac2013c02",
+      "use": "historical editorial artwork only"
+    },
+    {
+      "id": "drive-1_WQdF4_V6WjBcJl6a2EYhLBW_vCFWoCw",
+      "path": "public/images/custom/cal/2026/week-03/w03-strong.png",
+      "kind": "player",
+      "status": "published",
+      "subject": "Ian Strong",
+      "width": 1600,
+      "height": 1000,
+      "sha256": "231f762ddf3ed360f11f5f8455da04594da38434f6c08b0f5a5834919af4e3f6",
+      "use": "historical editorial artwork only"
+    },
+    {
+      "id": "drive-109YVtZRuzSt7sH2GOslXKI1PQ6zPSmwW",
+      "path": "public/images/custom/cal/2026/week-03/w03-rushing.png",
+      "kind": "analysis",
+      "status": "published",
+      "subject": "Cal rushing offense",
+      "width": 1600,
+      "height": 1000,
+      "sha256": "83777bf836afb74619038526a8b13b61bbf4b00755b90300da95d12a8321bb30",
+      "use": "historical editorial artwork only"
+    },
+    {
+      "id": "drive-1tzLmWOz9lF3ZkOVb3E2f37wtoNvvlJ1i",
+      "path": "public/images/custom/cal/2026/week-03/w03-pac12.png",
+      "kind": "conference",
+      "status": "published",
+      "subject": "Pac-12",
+      "width": 1600,
+      "height": 1000,
+      "sha256": "43634236033d387576fd6cfa327b96a99511d73201ee37e1bda85735038912b1",
+      "use": "historical editorial artwork only"
+    },
+    {
+      "id": "drive-1G23g5SPe3hmz-9DOBDtmw8vUNY_CURsP",
+      "path": "public/images/custom/cal/2026/week-03/art-cal-2026-w03-saturday-after-dark-final.png",
+      "kind": "podcast",
+      "status": "published",
+      "subject": "Saturday After Dark",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "00ec26bc1b869b8da74fe18c5477457701bf99628149f6f5bc0e74e1cc76278d",
+      "use": "historical editorial artwork only"
+    },
+    {
+      "id": "drive-1DEvZdD8_KaAjUts3c02zJm8wj3PelPIO",
+      "path": "public/images/custom/cal/2026/week-03/art-cal-2026-w03-raines-top5-user-approved.png",
+      "kind": "recruiting",
+      "status": "user-approved",
+      "subject": "Manu Raines",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "a65c8db65765a588cfe2e8fc03733d5dcb669995a713a08abc638c1e79edb632",
+      "use": "historical editorial artwork only"
+    },
+    {
+      "id": "drive-1P7ScFyujj0LqVHRQ2R2gcH8BvWgGtLTC",
+      "path": "public/images/custom/cal/2026/week-03/tsr-cal-2026-w03-jks-five-touchdown-club-approved.png",
+      "kind": "collectible",
+      "status": "user-approved",
+      "subject": "Jaron-Keawe Sagapolutele",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "62309524f973edc860fbd48a7817051d59d7269698ed47cbfd0f68081c842983",
+      "use": "historical editorial artwork only"
+    }
+  ],
+  "playerPhotoAssignments": [],
+  "templateCatalog": "data/creative-templates.json"
+}

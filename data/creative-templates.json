@@ -1,0 +1,369 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "beat-01",
+      "seriesId": "beat",
+      "masthead": "Berkeley Dispatch",
+      "layout": "photo-led news",
+      "palette": {
+        "background": "#003262",
+        "accent": "#FDB515"
+      },
+      "font": "Georgia, serif",
+      "aspectRatio": "16:9",
+      "imageRole": "stadium/approved subject",
+      "dataRules": "school branding",
+      "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+      "required": [
+        "headline",
+        "schoolId"
+      ],
+      "optional": [
+        "subtitle",
+        "statLabel",
+        "statValue",
+        "photoAssetId"
+      ],
+      "customArtworkPrecedence": true
+    },
+    {
+      "id": "beat-02",
+      "seriesId": "beat",
+      "masthead": "Berkeley Dispatch",
+      "layout": "paper headline",
+      "palette": {
+        "background": "#003262",
+        "accent": "#FDB515"
+      },
+      "font": "Georgia, serif",
+      "aspectRatio": "16:9",
+      "imageRole": "none-or-approved-context",
+      "dataRules": "school branding",
+      "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+      "required": [
+        "headline",
+        "schoolId"
+      ],
+      "optional": [
+        "subtitle",
+        "statLabel",
+        "statValue",
+        "photoAssetId"
+      ],
+      "customArtworkPrecedence": true
+    },
+    {
+      "id": "qb-01",
+      "seriesId": "qb",
+      "masthead": "Quarterback Watch",
+      "layout": "portrait + stat rail",
+      "palette": {
+        "background": "#0B2038",
+        "accent": "#FDB515"
+      },
+      "font": "system-ui, sans-serif",
+      "aspectRatio": "16:9",
+      "imageRole": "approved QB portrait/action",
+      "dataRules": "verified stat",
+      "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+      "required": [
+        "headline",
+        "schoolId"
+      ],
+      "optional": [
+        "subtitle",
+        "statLabel",
+        "statValue",
+        "photoAssetId"
+      ],
+      "customArtworkPrecedence": true
+    },
+    {
+      "id": "qb-02",
+      "seriesId": "qb",
+      "masthead": "Quarterback Watch",
+      "layout": "stat card",
+      "palette": {
+        "background": "#0B2038",
+        "accent": "#FDB515"
+      },
+      "font": "system-ui, sans-serif",
+      "aspectRatio": "16:9",
+      "imageRole": "none-or-approved-context",
+      "dataRules": "verified stat",
+      "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+      "required": [
+        "headline",
+        "schoolId"
+      ],
+      "optional": [
+        "subtitle",
+        "statLabel",
+        "statValue",
+        "photoAssetId"
+      ],
+      "customArtworkPrecedence": true
+    },
+    {
+      "id": "film-01",
+      "seriesId": "film",
+      "masthead": "The Film Room",
+      "layout": "diagram + headline",
+      "palette": {
+        "background": "#16382C",
+        "accent": "#D5C998"
+      },
+      "font": "system-ui, sans-serif",
+      "aspectRatio": "16:9",
+      "imageRole": "approved schematic only",
+      "dataRules": "explicitly illustrative",
+      "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+      "required": [
+        "headline",
+        "schoolId"
+      ],
+      "optional": [
+        "subtitle",
+        "statLabel",
+        "statValue",
+        "photoAssetId"
+      ],
+      "customArtworkPrecedence": true
+    },
+    {
+      "id": "film-02",
+      "seriesId": "film",
+      "masthead": "The Film Room",
+      "layout": "film-note",
+      "palette": {
+        "background": "#16382C",
+        "accent": "#D5C998"
+      },
+      "font": "system-ui, sans-serif",
+      "aspectRatio": "16:9",
+      "imageRole": "none-or-approved-context",
+      "dataRules": "explicitly illustrative",
+      "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+      "required": [
+        "headline",
+        "schoolId"
+      ],
+      "optional": [
+        "subtitle",
+        "statLabel",
+        "statValue",
+        "photoAssetId"
+      ],
+      "customArtworkPrecedence": true
+    },
+    {
+      "id": "recruit-01",
+      "seriesId": "recruit",
+      "masthead": "The Bennett Report",
+      "layout": "recruit profile + stage",
+      "palette": {
+        "background": "#F5F2EA",
+        "accent": "#003262"
+      },
+      "font": "system-ui, sans-serif",
+      "aspectRatio": "16:9",
+      "imageRole": "approved recruit photo",
+      "dataRules": "no implied commitment",
+      "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+      "required": [
+        "headline",
+        "schoolId"
+      ],
+      "optional": [
+        "subtitle",
+        "statLabel",
+        "statValue",
+        "photoAssetId"
+      ],
+      "customArtworkPrecedence": true
+    },
+    {
+      "id": "recruit-02",
+      "seriesId": "recruit",
+      "masthead": "The Bennett Report",
+      "layout": "recruiting status",
+      "palette": {
+        "background": "#F5F2EA",
+        "accent": "#003262"
+      },
+      "font": "system-ui, sans-serif",
+      "aspectRatio": "16:9",
+      "imageRole": "none-or-approved-context",
+      "dataRules": "no implied commitment",
+      "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+      "required": [
+        "headline",
+        "schoolId"
+      ],
+      "optional": [
+        "subtitle",
+        "statLabel",
+        "statValue",
+        "photoAssetId"
+      ],
+      "customArtworkPrecedence": true
+    },
+    {
+      "id": "numbers-01",
+      "seriesId": "numbers",
+      "masthead": "The Balance Sheet",
+      "layout": "stat-first split",
+      "palette": {
+        "background": "#101C2D",
+        "accent": "#FDB515"
+      },
+      "font": "system-ui, sans-serif",
+      "aspectRatio": "16:9",
+      "imageRole": "verified statistic",
+      "dataRules": "sample/denominator",
+      "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+      "required": [
+        "headline",
+        "schoolId"
+      ],
+      "optional": [
+        "subtitle",
+        "statLabel",
+        "statValue",
+        "photoAssetId"
+      ],
+      "customArtworkPrecedence": true
+    },
+    {
+      "id": "numbers-02",
+      "seriesId": "numbers",
+      "masthead": "The Balance Sheet",
+      "layout": "chartless data card",
+      "palette": {
+        "background": "#101C2D",
+        "accent": "#FDB515"
+      },
+      "font": "system-ui, sans-serif",
+      "aspectRatio": "16:9",
+      "imageRole": "none-or-approved-context",
+      "dataRules": "sample/denominator",
+      "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+      "required": [
+        "headline",
+        "schoolId"
+      ],
+      "optional": [
+        "subtitle",
+        "statLabel",
+        "statValue",
+        "photoAssetId"
+      ],
+      "customArtworkPrecedence": true
+    },
+    {
+      "id": "pac-01",
+      "seriesId": "pac",
+      "masthead": "West Coast Notebook",
+      "layout": "regional matchup",
+      "palette": {
+        "background": "#173855",
+        "accent": "#D3E1E9"
+      },
+      "font": "system-ui, sans-serif",
+      "aspectRatio": "16:9",
+      "imageRole": "approved team brand",
+      "dataRules": "verified teams/standings",
+      "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+      "required": [
+        "headline",
+        "schoolId"
+      ],
+      "optional": [
+        "subtitle",
+        "statLabel",
+        "statValue",
+        "photoAssetId"
+      ],
+      "customArtworkPrecedence": true
+    },
+    {
+      "id": "pac-02",
+      "seriesId": "pac",
+      "masthead": "West Coast Notebook",
+      "layout": "conference brief",
+      "palette": {
+        "background": "#173855",
+        "accent": "#D3E1E9"
+      },
+      "font": "system-ui, sans-serif",
+      "aspectRatio": "16:9",
+      "imageRole": "none-or-approved-context",
+      "dataRules": "verified teams/standings",
+      "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+      "required": [
+        "headline",
+        "schoolId"
+      ],
+      "optional": [
+        "subtitle",
+        "statLabel",
+        "statValue",
+        "photoAssetId"
+      ],
+      "customArtworkPrecedence": true
+    },
+    {
+      "id": "opinion-01",
+      "seriesId": "opinion",
+      "masthead": "Callahan on Cal",
+      "layout": "newspaper headline",
+      "palette": {
+        "background": "#282C34",
+        "accent": "#FDB515"
+      },
+      "font": "Georgia, serif",
+      "aspectRatio": "16:9",
+      "imageRole": "approved author thumbnail",
+      "dataRules": "opinion",
+      "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+      "required": [
+        "headline",
+        "schoolId"
+      ],
+      "optional": [
+        "subtitle",
+        "statLabel",
+        "statValue",
+        "photoAssetId"
+      ],
+      "customArtworkPrecedence": true
+    },
+    {
+      "id": "opinion-02",
+      "seriesId": "opinion",
+      "masthead": "Callahan on Cal",
+      "layout": "column on paper",
+      "palette": {
+        "background": "#282C34",
+        "accent": "#FDB515"
+      },
+      "font": "Georgia, serif",
+      "aspectRatio": "16:9",
+      "imageRole": "none-or-approved-context",
+      "dataRules": "opinion",
+      "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+      "required": [
+        "headline",
+        "schoolId"
+      ],
+      "optional": [
+        "subtitle",
+        "statLabel",
+        "statValue",
+        "photoAssetId"
+      ],
+      "customArtworkPrecedence": true
+    }
+  ]
+}

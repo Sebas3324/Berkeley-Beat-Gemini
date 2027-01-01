@@ -23406,6 +23406,4003 @@
         "issueId": "CAL26-W03-MID",
         "label": "Retrospective V4 expansion through Week 3; no Arizona result"
       }
-    ]
+    ],
+    "foundation": {
+      "audience": {
+        "@CoachMercer_Cal": 110,
+        "@CalFootball": 55207,
+        "@NinaTorresCFB": 18061,
+        "@CalFilmRoom": 4716,
+        "@MarcusBellCFB": 8871,
+        "@ElenaParkRecruits": 6683,
+        "@LeahBennettCFB": 13525,
+        "@BayAreaSportsGuy": 4825,
+        "@BerkeleyBlues": 4428,
+        "@OskiAfterDark": 2710,
+        "@StrawberryCynic": 492,
+        "@TightwadHill1897": 380,
+        "@BlueAndGold88": 401,
+        "@BancroftBear": 290,
+        "@ShattuckSpirits": 826,
+        "@CalBandDad": 504,
+        "@Pac12Saturday": 1255,
+        "@WestCoastCFB": 10468,
+        "@Pac12FilmJunkie": 3954,
+        "@FarmFaithful": 711,
+        "@WestwoodHoopsAndFB": 363,
+        "@TrojanConquest": 161,
+        "@ZonaZooRed": 538,
+        "@ProvoBlueNation": 218,
+        "@DuckTrackPanic": 161,
+        "@UteDefenseFirst": 182,
+        "@CFB_Matrix": 825,
+        "@SEC_Skeptic": 7375,
+        "@Hayesfawcett3": 4300,
+        "@BruceFeldmanCFB": 6445,
+        "@PeteThamel": 5495,
+        "@BrettMcMurphy": 5516,
+        "@AriWasserman": 7162,
+        "@SteveWiltfong": 4613,
+        "@GregBiggins": 1366,
+        "@BrandonHuffman": 3058,
+        "@JoshPateCFB": 3929,
+        "@JoelKlatt": 6351,
+        "@On3Recruits": 7392,
+        "@PFF_College": 1374,
+        "@MemorialManiac": 142,
+        "@EastBayBear": 266,
+        "@TelegraphAveTailgate": 76,
+        "@CalTrenchWatch": 678,
+        "@SatherGateCinema": 673,
+        "@BerkeleyDad2012": 854,
+        "@TucsonHeatCFB": 586,
+        "@PaloAltoSnob": 512,
+        "@PalousePopcorn": 2892,
+        "@BeavsInTheRain": 863,
+        "@GoldenBearFaithful": 3494,
+        "@GoCA_StudentSec": 505,
+        "@NorthsideBear26": 123,
+        "@HearstAveRowdy": 876,
+        "@OskiGoldPup": 694,
+        "@BearsHelmetDog": 322,
+        "@CalAlumni94": 824,
+        "@ScarfAndStadium": 353,
+        "@BlueGoldMom": 164,
+        "@EastBayAlumna": 654,
+        "@StrawberrySection": 524,
+        "@MarinCountyBear": 849,
+        "@PacCoastBear": 597,
+        "@BerkeleyBeatDesk": 2466,
+        "@CalScriptLogo": 392,
+        "@GoldenBearHistory": 212,
+        "@GoldHelmetCal": 636,
+        "@BearTerritoryAlt": 924,
+        "@BerkeleyFootRpt": 6863,
+        "@GoldenBearWire": 3063,
+        "@PacificGridiron": 10629,
+        "@TheCFBLedger": 1088,
+        "@CFBHistoryDesk": 5576,
+        "@ZeroAndThreeDucks": 908,
+        "@DubsUpMeme": 876,
+        "@CalMemeLab": 1440,
+        "@SickoCommittee": 4458,
+        "@TrollSportsWest": 4254,
+        "@HotSeatMeter": 1644,
+        "@RecruitBaiter": 2919
+      },
+      "engagement": {
+        "w03-meme-oregon": {
+          "views": 4007,
+          "likes": 62,
+          "reposts": 7,
+          "additionalReplies": 0,
+          "viral": true
+        },
+        "w03-meme-oregon-legacy-0": {
+          "views": 29,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w03-meme-oregon-legacy-1": {
+          "views": 186,
+          "likes": 2,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w03-meme-hotseat": {
+          "views": 1544,
+          "likes": 19,
+          "reposts": 3,
+          "additionalReplies": 0
+        },
+        "w03-meme-hotseat-legacy-0": {
+          "views": 200,
+          "likes": 4,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w03-meme-hotseat-legacy-1": {
+          "views": 346,
+          "likes": 8,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w03-hayes-davis": {
+          "views": 1354,
+          "likes": 33,
+          "reposts": 3,
+          "additionalReplies": 0
+        },
+        "w03-hayes-davis-legacy-0": {
+          "views": 84,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w03-hayes-davis-legacy-1": {
+          "views": 205,
+          "likes": 2,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w03-pff-strong": {
+          "views": 765,
+          "likes": 6,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w03-pff-strong-legacy-0": {
+          "views": 21,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w03-pff-strong-legacy-1": {
+          "views": 151,
+          "likes": 4,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w03-josh-pate-oregon": {
+          "views": 1204,
+          "likes": 32,
+          "reposts": 2,
+          "additionalReplies": 0
+        },
+        "w03-josh-pate-oregon-legacy-0": {
+          "views": 226,
+          "likes": 2,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w03-josh-pate-oregon-legacy-1": {
+          "views": 30,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w03-bruce-feldman-jks": {
+          "views": 1030,
+          "likes": 40,
+          "reposts": 3,
+          "additionalReplies": 0
+        },
+        "w03-bruce-feldman-jks-legacy-0": {
+          "views": 223,
+          "likes": 5,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w03-raines-top5": {
+          "views": 2345,
+          "likes": 20,
+          "reposts": 3,
+          "additionalReplies": 0
+        },
+        "w03-raines-top5-legacy-0": {
+          "views": 4732,
+          "likes": 61,
+          "reposts": 7,
+          "additionalReplies": 0,
+          "viral": true
+        },
+        "w03-raines-top5-legacy-1": {
+          "views": 52,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w03-rushing-context": {
+          "views": 1384,
+          "likes": 12,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "w03-rushing-context-legacy-0": {
+          "views": 113,
+          "likes": 2,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w03-pac12-snapshot": {
+          "views": 148,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w03-pac12-snapshot-legacy-0": {
+          "views": 7,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w03-matchup-card": {
+          "views": 18195,
+          "likes": 321,
+          "reposts": 19,
+          "additionalReplies": 0
+        },
+        "w03-quote-card": {
+          "views": 912,
+          "likes": 7,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "w03-national-card": {
+          "views": 302,
+          "likes": 10,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "v4p-davis-report": {
+          "views": 4500,
+          "likes": 172,
+          "reposts": 21,
+          "additionalReplies": 0
+        },
+        "v4r-davis-a": {
+          "views": 90,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-davis-b": {
+          "views": 145,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-davis-c": {
+          "views": 487,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-davis-g": {
+          "views": 112,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-davis-i": {
+          "views": 211,
+          "likes": 7,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-davis-f": {
+          "views": 18,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-davis-d": {
+          "views": 74,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-davis-e": {
+          "views": 76,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-davis-h": {
+          "views": 10,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-davis-quote": {
+          "views": 2670,
+          "likes": 62,
+          "reposts": 8,
+          "additionalReplies": 0
+        },
+        "v4r-brick-a": {
+          "views": 407,
+          "likes": 10,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-brick-b": {
+          "views": 61,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-brick-c": {
+          "views": 2,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-brick-d": {
+          "views": 5,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-raines-watch": {
+          "views": 4615,
+          "likes": 57,
+          "reposts": 3,
+          "additionalReplies": 0
+        },
+        "v4r-raines-a": {
+          "views": 60,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-raines-c": {
+          "views": 62,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-raines-e": {
+          "views": 24,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-raines-b": {
+          "views": 5,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-raines-d": {
+          "views": 8,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-tailgate": {
+          "views": 54,
+          "likes": 2,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-helmet": {
+          "views": 441,
+          "likes": 19,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "v4p-fbs-test": {
+          "views": 3573,
+          "likes": 38,
+          "reposts": 2,
+          "additionalReplies": 0
+        },
+        "v4r-test-a": {
+          "views": 347,
+          "likes": 6,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-test-f": {
+          "views": 40,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-test-g": {
+          "views": 10,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-test-h": {
+          "views": 465,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-test-b": {
+          "views": 21,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-test-e": {
+          "views": 51,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-test-c": {
+          "views": 1,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-test-d": {
+          "views": 1,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-test-quote": {
+          "views": 206,
+          "likes": 3,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-test-i": {
+          "views": 15,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-test-k": {
+          "views": 44,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-test-j": {
+          "views": 2,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-jks": {
+          "views": 26,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-byu-oregon": {
+          "views": 4106,
+          "likes": 46,
+          "reposts": 3,
+          "additionalReplies": 0
+        },
+        "v4r-pac-a": {
+          "views": 28,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-pac-b": {
+          "views": 28,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-pac-e": {
+          "views": 575,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-pac-g": {
+          "views": 871,
+          "likes": 9,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-pac-c": {
+          "views": 2,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-pac-f": {
+          "views": 74,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-pac-h": {
+          "views": 69,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-pac-d": {
+          "views": 1,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-duck-quote": {
+          "views": 326,
+          "likes": 14,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "v4r-duck-a": {
+          "views": 50,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-duck-b": {
+          "views": 7,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-virginia-watch": {
+          "views": 8356,
+          "likes": 124,
+          "reposts": 15,
+          "additionalReplies": 0
+        },
+        "v4r-uva-a": {
+          "views": 125,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-uva-b": {
+          "views": 148,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-calband": {
+          "views": 535,
+          "likes": 6,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-bosch": {
+          "views": 206,
+          "likes": 6,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "v4r-bosch-a": {
+          "views": 48,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-bosch-b": {
+          "views": 6,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-q3-radio": {
+          "views": 4649,
+          "likes": 85,
+          "reposts": 12,
+          "additionalReplies": 0
+        },
+        "v4r-radio-f": {
+          "views": 410,
+          "likes": 4,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-radio-h": {
+          "views": 759,
+          "likes": 10,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-radio-g": {
+          "views": 59,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-casual": {
+          "views": 691,
+          "likes": 7,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "w02-team-final": {
+          "views": 12726,
+          "likes": 114,
+          "reposts": 11,
+          "additionalReplies": 0
+        },
+        "w02-team-final-legacy-0": {
+          "views": 173,
+          "likes": 2,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w02-3b-01": {
+          "views": 16561,
+          "likes": 693,
+          "reposts": 93,
+          "additionalReplies": 0
+        },
+        "w02-3b-01-legacy-0": {
+          "views": 825,
+          "likes": 9,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w02-3b-01-legacy-1": {
+          "views": 449,
+          "likes": 16,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w02-3b-02": {
+          "views": 3307,
+          "likes": 36,
+          "reposts": 6,
+          "additionalReplies": 0
+        },
+        "w02-3b-02-legacy-0": {
+          "views": 527,
+          "likes": 8,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w02-3b-03": {
+          "views": 4683,
+          "likes": 187,
+          "reposts": 12,
+          "additionalReplies": 0
+        },
+        "w02-3b-03-legacy-0": {
+          "views": 45,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w02-3b-04": {
+          "views": 3544,
+          "likes": 57,
+          "reposts": 3,
+          "additionalReplies": 0
+        },
+        "w02-3b-05": {
+          "views": 930,
+          "likes": 24,
+          "reposts": 2,
+          "additionalReplies": 0
+        },
+        "w02-3b-05-legacy-0": {
+          "views": 92,
+          "likes": 3,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w02-3b-06": {
+          "views": 2075,
+          "likes": 74,
+          "reposts": 10,
+          "additionalReplies": 0
+        },
+        "w02-3b-07": {
+          "views": 3087,
+          "likes": 71,
+          "reposts": 4,
+          "additionalReplies": 0
+        },
+        "w02-3b-08": {
+          "views": 517,
+          "likes": 22,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "w02-3b-08-legacy-0": {
+          "views": 112,
+          "likes": 2,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w02-3b-09": {
+          "views": 3138,
+          "likes": 26,
+          "reposts": 4,
+          "additionalReplies": 0
+        },
+        "w02-3b-10": {
+          "views": 72,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w02-3b-11": {
+          "views": 86,
+          "likes": 3,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w02-3b-12": {
+          "views": 1900,
+          "likes": 20,
+          "reposts": 2,
+          "additionalReplies": 0
+        },
+        "w02-3b-13": {
+          "views": 5215,
+          "likes": 57,
+          "reposts": 10,
+          "additionalReplies": 0
+        },
+        "w02-3b-14": {
+          "views": 6489,
+          "likes": 54,
+          "reposts": 2,
+          "additionalReplies": 0
+        },
+        "w02-3b-15": {
+          "views": 542,
+          "likes": 13,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "w02-3b-15-legacy-0": {
+          "views": 47,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w02-3b-16": {
+          "views": 167,
+          "likes": 2,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-receipt": {
+          "views": 10894,
+          "likes": 87,
+          "reposts": 12,
+          "additionalReplies": 0
+        },
+        "v4r-receipt-a": {
+          "views": 1206,
+          "likes": 40,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-receipt-b": {
+          "views": 37,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-receipt-c": {
+          "views": 43,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-receipt-d": {
+          "views": 3,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-vargas": {
+          "views": 307,
+          "likes": 2,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-dog": {
+          "views": 325,
+          "likes": 14,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "v4p-fcs-joke": {
+          "views": 3331,
+          "likes": 98,
+          "reposts": 10,
+          "additionalReplies": 0,
+          "viral": true
+        },
+        "v4r-beer-a": {
+          "views": 12,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-promise": {
+          "views": 1140,
+          "likes": 10,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w01-final": {
+          "views": 81319,
+          "likes": 1107,
+          "reposts": 79,
+          "additionalReplies": 0
+        },
+        "w01-final-legacy-0": {
+          "views": 76,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w01-3b-01": {
+          "views": 2517,
+          "likes": 22,
+          "reposts": 4,
+          "additionalReplies": 0
+        },
+        "w01-3b-01-legacy-0": {
+          "views": 61,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w01-3b-01-legacy-1": {
+          "views": 466,
+          "likes": 6,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w01-3b-02": {
+          "views": 14675,
+          "likes": 401,
+          "reposts": 65,
+          "additionalReplies": 0,
+          "viral": true
+        },
+        "w01-3b-02-legacy-0": {
+          "views": 475,
+          "likes": 8,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w01-3b-02-legacy-1": {
+          "views": 58,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w01-3b-03": {
+          "views": 8741,
+          "likes": 205,
+          "reposts": 9,
+          "additionalReplies": 0
+        },
+        "w01-3b-03-legacy-0": {
+          "views": 54,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w01-3b-03-legacy-1": {
+          "views": 414,
+          "likes": 4,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w01-3b-04": {
+          "views": 378,
+          "likes": 5,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "w01-3b-05": {
+          "views": 3546,
+          "likes": 69,
+          "reposts": 9,
+          "additionalReplies": 0
+        },
+        "w01-3b-06": {
+          "views": 11433,
+          "likes": 260,
+          "reposts": 11,
+          "additionalReplies": 0
+        },
+        "w01-3b-07": {
+          "views": 429,
+          "likes": 5,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "w01-3b-07-legacy-0": {
+          "views": 463,
+          "likes": 24,
+          "reposts": 4,
+          "additionalReplies": 0,
+          "viral": true
+        },
+        "w01-3b-08": {
+          "views": 259,
+          "likes": 5,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "w01-3b-09": {
+          "views": 421,
+          "likes": 7,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w01-3b-10": {
+          "views": 578,
+          "likes": 7,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "w01-3b-11": {
+          "views": 196,
+          "likes": 3,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w01-3b-12": {
+          "views": 211,
+          "likes": 6,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "w01-3b-12-legacy-0": {
+          "views": 18,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w01-3b-13": {
+          "views": 697,
+          "likes": 7,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "w01-3b-14": {
+          "views": 479,
+          "likes": 9,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "w01-3b-15": {
+          "views": 582,
+          "likes": 18,
+          "reposts": 2,
+          "additionalReplies": 0
+        },
+        "w01-3b-16": {
+          "views": 485,
+          "likes": 18,
+          "reposts": 3,
+          "additionalReplies": 0
+        },
+        "v4p-ucla-half": {
+          "views": 558,
+          "likes": 9,
+          "reposts": 2,
+          "additionalReplies": 0
+        },
+        "v4r-ucla-a": {
+          "views": 44,
+          "likes": 2,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-ucla-b": {
+          "views": 69,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-ucla-final": {
+          "views": 712,
+          "likes": 10,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "v4r-ucla-c": {
+          "views": 50,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-ucla-d": {
+          "views": 141,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-ucla-e": {
+          "views": 13,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-qb-predict": {
+          "views": 1368,
+          "likes": 21,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "v4r-prediction-a": {
+          "views": 175,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-prediction-b": {
+          "views": 28,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-radio": {
+          "views": 5887,
+          "likes": 47,
+          "reposts": 3,
+          "additionalReplies": 0
+        },
+        "v4r-radio-a": {
+          "views": 215,
+          "likes": 4,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-radio-b": {
+          "views": 587,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-radio-e": {
+          "views": 10,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-radio-c": {
+          "views": 37,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4r-radio-d": {
+          "views": 1,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "v4p-band": {
+          "views": 78,
+          "likes": 3,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w00-ova-comp": {
+          "views": 61759,
+          "likes": 498,
+          "reposts": 24,
+          "additionalReplies": 0
+        },
+        "w00-ova-comp-legacy-0": {
+          "views": 55,
+          "likes": 2,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w00-3b-01": {
+          "views": 2487,
+          "likes": 57,
+          "reposts": 5,
+          "additionalReplies": 0
+        },
+        "w00-3b-01-legacy-0": {
+          "views": 134,
+          "likes": 6,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w00-3b-01-legacy-1": {
+          "views": 442,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w00-3b-02": {
+          "views": 5607,
+          "likes": 111,
+          "reposts": 14,
+          "additionalReplies": 0
+        },
+        "w00-3b-02-legacy-0": {
+          "views": 211,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w00-3b-02-legacy-1": {
+          "views": 1047,
+          "likes": 8,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w00-3b-03": {
+          "views": 2368,
+          "likes": 19,
+          "reposts": 2,
+          "additionalReplies": 0
+        },
+        "w00-3b-03-legacy-0": {
+          "views": 50,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w00-3b-04": {
+          "views": 9605,
+          "likes": 363,
+          "reposts": 37,
+          "additionalReplies": 0
+        },
+        "w00-3b-04-legacy-0": {
+          "views": 787,
+          "likes": 17,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w00-3b-04-legacy-1": {
+          "views": 30,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w00-3b-05": {
+          "views": 58,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w00-3b-05-legacy-0": {
+          "views": 10,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w00-3b-06": {
+          "views": 1662,
+          "likes": 15,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "w00-3b-06-legacy-0": {
+          "views": 80,
+          "likes": 3,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w00-3b-07": {
+          "views": 3948,
+          "likes": 32,
+          "reposts": 3,
+          "additionalReplies": 0
+        },
+        "w00-3b-08": {
+          "views": 1867,
+          "likes": 22,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "w00-3b-09": {
+          "views": 146,
+          "likes": 6,
+          "reposts": 1,
+          "additionalReplies": 0
+        },
+        "w00-3b-10": {
+          "views": 8283,
+          "likes": 91,
+          "reposts": 13,
+          "additionalReplies": 0
+        },
+        "w00-3b-11": {
+          "views": 42,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w00-3b-12": {
+          "views": 6161,
+          "likes": 247,
+          "reposts": 36,
+          "additionalReplies": 0
+        },
+        "w00-3b-13": {
+          "views": 1452,
+          "likes": 26,
+          "reposts": 4,
+          "additionalReplies": 0
+        },
+        "w00-3b-14": {
+          "views": 84,
+          "likes": 3,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w00-3b-15": {
+          "views": 79,
+          "likes": 1,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w00-3b-15-legacy-0": {
+          "views": 8,
+          "likes": 0,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "w00-3b-16": {
+          "views": 99,
+          "likes": 5,
+          "reposts": 0,
+          "additionalReplies": 0
+        },
+        "pre-headset": {
+          "views": 1219,
+          "likes": 10,
+          "reposts": 2,
+          "additionalReplies": 0
+        },
+        "pre-headset-legacy-0": {
+          "views": 97,
+          "likes": 3,
+          "reposts": 0,
+          "additionalReplies": 0
+        }
+      },
+      "version": 1,
+      "creative": {
+        "templates": [
+          {
+            "id": "beat-01",
+            "seriesId": "beat",
+            "masthead": "Berkeley Dispatch",
+            "layout": "photo-led news",
+            "palette": {
+              "background": "#003262",
+              "accent": "#FDB515"
+            },
+            "font": "Georgia, serif",
+            "aspectRatio": "16:9",
+            "imageRole": "stadium/approved subject",
+            "dataRules": "school branding",
+            "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+            "required": [
+              "headline",
+              "schoolId"
+            ],
+            "optional": [
+              "subtitle",
+              "statLabel",
+              "statValue",
+              "photoAssetId"
+            ],
+            "customArtworkPrecedence": true
+          },
+          {
+            "id": "beat-02",
+            "seriesId": "beat",
+            "masthead": "Berkeley Dispatch",
+            "layout": "paper headline",
+            "palette": {
+              "background": "#003262",
+              "accent": "#FDB515"
+            },
+            "font": "Georgia, serif",
+            "aspectRatio": "16:9",
+            "imageRole": "none-or-approved-context",
+            "dataRules": "school branding",
+            "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+            "required": [
+              "headline",
+              "schoolId"
+            ],
+            "optional": [
+              "subtitle",
+              "statLabel",
+              "statValue",
+              "photoAssetId"
+            ],
+            "customArtworkPrecedence": true
+          },
+          {
+            "id": "qb-01",
+            "seriesId": "qb",
+            "masthead": "Quarterback Watch",
+            "layout": "portrait + stat rail",
+            "palette": {
+              "background": "#0B2038",
+              "accent": "#FDB515"
+            },
+            "font": "system-ui, sans-serif",
+            "aspectRatio": "16:9",
+            "imageRole": "approved QB portrait/action",
+            "dataRules": "verified stat",
+            "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+            "required": [
+              "headline",
+              "schoolId"
+            ],
+            "optional": [
+              "subtitle",
+              "statLabel",
+              "statValue",
+              "photoAssetId"
+            ],
+            "customArtworkPrecedence": true
+          },
+          {
+            "id": "qb-02",
+            "seriesId": "qb",
+            "masthead": "Quarterback Watch",
+            "layout": "stat card",
+            "palette": {
+              "background": "#0B2038",
+              "accent": "#FDB515"
+            },
+            "font": "system-ui, sans-serif",
+            "aspectRatio": "16:9",
+            "imageRole": "none-or-approved-context",
+            "dataRules": "verified stat",
+            "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+            "required": [
+              "headline",
+              "schoolId"
+            ],
+            "optional": [
+              "subtitle",
+              "statLabel",
+              "statValue",
+              "photoAssetId"
+            ],
+            "customArtworkPrecedence": true
+          },
+          {
+            "id": "film-01",
+            "seriesId": "film",
+            "masthead": "The Film Room",
+            "layout": "diagram + headline",
+            "palette": {
+              "background": "#16382C",
+              "accent": "#D5C998"
+            },
+            "font": "system-ui, sans-serif",
+            "aspectRatio": "16:9",
+            "imageRole": "approved schematic only",
+            "dataRules": "explicitly illustrative",
+            "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+            "required": [
+              "headline",
+              "schoolId"
+            ],
+            "optional": [
+              "subtitle",
+              "statLabel",
+              "statValue",
+              "photoAssetId"
+            ],
+            "customArtworkPrecedence": true
+          },
+          {
+            "id": "film-02",
+            "seriesId": "film",
+            "masthead": "The Film Room",
+            "layout": "film-note",
+            "palette": {
+              "background": "#16382C",
+              "accent": "#D5C998"
+            },
+            "font": "system-ui, sans-serif",
+            "aspectRatio": "16:9",
+            "imageRole": "none-or-approved-context",
+            "dataRules": "explicitly illustrative",
+            "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+            "required": [
+              "headline",
+              "schoolId"
+            ],
+            "optional": [
+              "subtitle",
+              "statLabel",
+              "statValue",
+              "photoAssetId"
+            ],
+            "customArtworkPrecedence": true
+          },
+          {
+            "id": "recruit-01",
+            "seriesId": "recruit",
+            "masthead": "The Bennett Report",
+            "layout": "recruit profile + stage",
+            "palette": {
+              "background": "#F5F2EA",
+              "accent": "#003262"
+            },
+            "font": "system-ui, sans-serif",
+            "aspectRatio": "16:9",
+            "imageRole": "approved recruit photo",
+            "dataRules": "no implied commitment",
+            "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+            "required": [
+              "headline",
+              "schoolId"
+            ],
+            "optional": [
+              "subtitle",
+              "statLabel",
+              "statValue",
+              "photoAssetId"
+            ],
+            "customArtworkPrecedence": true
+          },
+          {
+            "id": "recruit-02",
+            "seriesId": "recruit",
+            "masthead": "The Bennett Report",
+            "layout": "recruiting status",
+            "palette": {
+              "background": "#F5F2EA",
+              "accent": "#003262"
+            },
+            "font": "system-ui, sans-serif",
+            "aspectRatio": "16:9",
+            "imageRole": "none-or-approved-context",
+            "dataRules": "no implied commitment",
+            "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+            "required": [
+              "headline",
+              "schoolId"
+            ],
+            "optional": [
+              "subtitle",
+              "statLabel",
+              "statValue",
+              "photoAssetId"
+            ],
+            "customArtworkPrecedence": true
+          },
+          {
+            "id": "numbers-01",
+            "seriesId": "numbers",
+            "masthead": "The Balance Sheet",
+            "layout": "stat-first split",
+            "palette": {
+              "background": "#101C2D",
+              "accent": "#FDB515"
+            },
+            "font": "system-ui, sans-serif",
+            "aspectRatio": "16:9",
+            "imageRole": "verified statistic",
+            "dataRules": "sample/denominator",
+            "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+            "required": [
+              "headline",
+              "schoolId"
+            ],
+            "optional": [
+              "subtitle",
+              "statLabel",
+              "statValue",
+              "photoAssetId"
+            ],
+            "customArtworkPrecedence": true
+          },
+          {
+            "id": "numbers-02",
+            "seriesId": "numbers",
+            "masthead": "The Balance Sheet",
+            "layout": "chartless data card",
+            "palette": {
+              "background": "#101C2D",
+              "accent": "#FDB515"
+            },
+            "font": "system-ui, sans-serif",
+            "aspectRatio": "16:9",
+            "imageRole": "none-or-approved-context",
+            "dataRules": "sample/denominator",
+            "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+            "required": [
+              "headline",
+              "schoolId"
+            ],
+            "optional": [
+              "subtitle",
+              "statLabel",
+              "statValue",
+              "photoAssetId"
+            ],
+            "customArtworkPrecedence": true
+          },
+          {
+            "id": "pac-01",
+            "seriesId": "pac",
+            "masthead": "West Coast Notebook",
+            "layout": "regional matchup",
+            "palette": {
+              "background": "#173855",
+              "accent": "#D3E1E9"
+            },
+            "font": "system-ui, sans-serif",
+            "aspectRatio": "16:9",
+            "imageRole": "approved team brand",
+            "dataRules": "verified teams/standings",
+            "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+            "required": [
+              "headline",
+              "schoolId"
+            ],
+            "optional": [
+              "subtitle",
+              "statLabel",
+              "statValue",
+              "photoAssetId"
+            ],
+            "customArtworkPrecedence": true
+          },
+          {
+            "id": "pac-02",
+            "seriesId": "pac",
+            "masthead": "West Coast Notebook",
+            "layout": "conference brief",
+            "palette": {
+              "background": "#173855",
+              "accent": "#D3E1E9"
+            },
+            "font": "system-ui, sans-serif",
+            "aspectRatio": "16:9",
+            "imageRole": "none-or-approved-context",
+            "dataRules": "verified teams/standings",
+            "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+            "required": [
+              "headline",
+              "schoolId"
+            ],
+            "optional": [
+              "subtitle",
+              "statLabel",
+              "statValue",
+              "photoAssetId"
+            ],
+            "customArtworkPrecedence": true
+          },
+          {
+            "id": "opinion-01",
+            "seriesId": "opinion",
+            "masthead": "Callahan on Cal",
+            "layout": "newspaper headline",
+            "palette": {
+              "background": "#282C34",
+              "accent": "#FDB515"
+            },
+            "font": "Georgia, serif",
+            "aspectRatio": "16:9",
+            "imageRole": "approved author thumbnail",
+            "dataRules": "opinion",
+            "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+            "required": [
+              "headline",
+              "schoolId"
+            ],
+            "optional": [
+              "subtitle",
+              "statLabel",
+              "statValue",
+              "photoAssetId"
+            ],
+            "customArtworkPrecedence": true
+          },
+          {
+            "id": "opinion-02",
+            "seriesId": "opinion",
+            "masthead": "Callahan on Cal",
+            "layout": "column on paper",
+            "palette": {
+              "background": "#282C34",
+              "accent": "#FDB515"
+            },
+            "font": "Georgia, serif",
+            "aspectRatio": "16:9",
+            "imageRole": "none-or-approved-context",
+            "dataRules": "opinion",
+            "fallback": "type-only compact editorial thumbnail; never assign generic athlete to named subject",
+            "required": [
+              "headline",
+              "schoolId"
+            ],
+            "optional": [
+              "subtitle",
+              "statLabel",
+              "statValue",
+              "photoAssetId"
+            ],
+            "customArtworkPrecedence": true
+          }
+        ],
+        "assets": [
+          {
+            "id": "asset-a18b889e16ca893f",
+            "path": "public/images/ASSET-MERCER-REF-001_Adrian_Mercer_Likeness.jpeg",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 676,
+            "height": 812
+          },
+          {
+            "id": "asset-11d9087bf9bfd895",
+            "path": "public/images/19A0131F-F1E0-48C2-8E55-30FC8FEE28EE.jpeg",
+            "kind": "school-brand-small",
+            "description": "Cal football script badge",
+            "status": "existing-website-asset",
+            "width": 400,
+            "height": 400
+          },
+          {
+            "id": "asset-2be08fba38782d98",
+            "path": "public/images/IMG_4413.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-415d10eb502b365f",
+            "path": "public/images/IMG_4432.png",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 281,
+            "height": 280
+          },
+          {
+            "id": "asset-8dc85392870bae32",
+            "path": "public/images/IMG_4412.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-99d093d0346db63a",
+            "path": "public/images/IMG_4392.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-99e292b0506ceac6",
+            "path": "public/images/IMG_4434.png",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 280,
+            "height": 281
+          },
+          {
+            "id": "asset-8acba1ff0a6081d7",
+            "path": "public/images/IMG_4435.png",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 280,
+            "height": 281
+          },
+          {
+            "id": "asset-34982b132c54d16d",
+            "path": "public/images/IMG_4414.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-6d42252a32efb847",
+            "path": "public/images/IMG_4402.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-46eed3147e22cf8f",
+            "path": "public/images/IMG_4419.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-6e93921481b24e91",
+            "path": "public/images/IMG_4407.webp",
+            "kind": "stock-reference-small",
+            "description": "Tightwad Hill/stadium environment",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-457a42a12da62b45",
+            "path": "public/images/IMG_4411.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-ed5f61c58f23e2c9",
+            "path": "public/images/IMG_4425.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-0d2ff7fe9778f058",
+            "path": "public/images/IMG_4426.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-410be567fdc799c5",
+            "path": "public/images/IMG_4398.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-01bd9c6bfc32870a",
+            "path": "public/images/IMG_4331.jpeg",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 2560,
+            "height": 1707
+          },
+          {
+            "id": "asset-907dca9dc1758683",
+            "path": "public/images/1FD24B08-B219-442B-999C-80431E221BF1.jpeg",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 394,
+            "height": 394
+          },
+          {
+            "id": "asset-138a95fd37c816c9",
+            "path": "public/images/76907555-AD4E-461C-815F-9312A00187B2.jpeg",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 400,
+            "height": 400
+          },
+          {
+            "id": "asset-d5314c7507e48c67",
+            "path": "public/images/BA60A906-5053-47A7-98FA-AA939EEA9BE6.jpeg",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 398,
+            "height": 398
+          },
+          {
+            "id": "asset-629b72c46363b79e",
+            "path": "public/images/C177A12C-4186-4036-846D-8C23EA2B2631.png",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-d8c42a58bc2a27f5",
+            "path": "public/images/9FF4B117-76B1-4CAF-BC6D-84CEDA59BD42.jpeg",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 400,
+            "height": 400
+          },
+          {
+            "id": "asset-d1cb44f33f07277c",
+            "path": "public/images/33DE450A-D1AB-4754-BDF3-87B53A836BD9.jpeg",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 400,
+            "height": 400
+          },
+          {
+            "id": "asset-dd6e985eb54f46f4",
+            "path": "public/images/6BCABDDA-AF47-43C5-A39F-D54514BF09B6.jpeg",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 400,
+            "height": 400
+          },
+          {
+            "id": "asset-e082a072385d0e0d",
+            "path": "public/images/88C87FC5-0FF3-4207-BFF8-696A4921AFC1.jpeg",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 400,
+            "height": 400
+          },
+          {
+            "id": "asset-1cebb3e63f368210",
+            "path": "public/images/5E2DABD9-1594-40D3-BB4A-8095980697BD.jpeg",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 400,
+            "height": 400
+          },
+          {
+            "id": "asset-8647403dd7a672f6",
+            "path": "public/images/1A4B46AD-64BB-4727-9538-FA1E26D2D213.jpeg",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 400,
+            "height": 400
+          },
+          {
+            "id": "asset-e67279e8fe653449",
+            "path": "public/images/B975EDF3-2FFE-430A-BE75-10E484B2A5CE.jpeg",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 320,
+            "height": 320
+          },
+          {
+            "id": "asset-52de7269870848bf",
+            "path": "public/images/IMG_4423.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-6ef315f3bba933a8",
+            "path": "public/images/IMG_4409.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-f050781c3e6edf08",
+            "path": "public/images/IMG_4420.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-4f18755be95a6501",
+            "path": "public/images/IMG_4408.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-05cb9b22e9ccaeca",
+            "path": "public/images/IMG_4418.webp",
+            "kind": "stock-reference-small",
+            "description": "Sather Gate campus",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-34c1111c6e4cb704",
+            "path": "public/images/IMG_4396.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-ffd269877114aaec",
+            "path": "public/images/IMG_4406.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-7ab7b989f89b88c7",
+            "path": "public/images/IMG_4410.webp",
+            "kind": "stock-reference-small",
+            "description": "Cal student section",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-e311318ac6ad1ad6",
+            "path": "public/images/IMG_4421.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-3b158622a19e6ecc",
+            "path": "public/images/IMG_4422.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-5962a031bcb7c687",
+            "path": "public/images/IMG_4400.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-6421cfe9d7af1112",
+            "path": "public/images/IMG_4401.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-c065381129de43f0",
+            "path": "public/images/IMG_4394.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-c01d231e42102be4",
+            "path": "public/images/IMG_4395.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-9acfd2dff6a5e54a",
+            "path": "public/images/IMG_4397.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-701ebd27bc5680e8",
+            "path": "public/images/IMG_4399.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-42fe13d15fbfdcae",
+            "path": "public/images/IMG_4393.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-62c9819b8d189f49",
+            "path": "public/images/IMG_4416.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-a486834809d021ad",
+            "path": "public/images/IMG_4417.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-82ed53924576985e",
+            "path": "public/images/IMG_4415.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-d001101505ef984a",
+            "path": "public/images/IMG_4405.webp",
+            "kind": "school-brand-small",
+            "description": "Cal script graphic",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-d43fc628051336a2",
+            "path": "public/images/IMG_4404.webp",
+            "kind": "school-brand-small",
+            "description": "Golden Bear silhouette",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-6a5aa406b18f90ae",
+            "path": "public/images/IMG_4403.webp",
+            "kind": "stock-reference-small",
+            "description": "Cal helmet detail",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-a151daa756a5ed74",
+            "path": "public/images/IMG_4424.webp",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 256,
+            "height": 256
+          },
+          {
+            "id": "asset-fd40955123410f01",
+            "path": "public/images/IMG_4442.png",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 280,
+            "height": 280
+          },
+          {
+            "id": "asset-fbed3b44d81357ff",
+            "path": "public/images/IMG_4433.png",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 280,
+            "height": 281
+          },
+          {
+            "id": "asset-57310c99afda393c",
+            "path": "public/images/IMG_4443.png",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 281,
+            "height": 281
+          },
+          {
+            "id": "asset-862eb1a0f2f9885f",
+            "path": "public/images/IMG_4447.png",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 280,
+            "height": 280
+          },
+          {
+            "id": "asset-415cc4180bd766ae",
+            "path": "public/images/IMG_4445.png",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 280,
+            "height": 280
+          },
+          {
+            "id": "asset-f978d6596286fcf6",
+            "path": "public/images/IMG_4446.png",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 280,
+            "height": 280
+          },
+          {
+            "id": "asset-19b78f2dadf03338",
+            "path": "public/images/IMG_4441.png",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 280,
+            "height": 280
+          },
+          {
+            "id": "asset-7b52ab5330718d85",
+            "path": "public/images/IMG_4440.png",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 280,
+            "height": 280
+          },
+          {
+            "id": "asset-d627787075a888e0",
+            "path": "public/images/IMG_4439.png",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 281,
+            "height": 281
+          },
+          {
+            "id": "asset-a6069d75a3d41c81",
+            "path": "public/images/IMG_4438.png",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 281,
+            "height": 281
+          },
+          {
+            "id": "asset-42188b8a5174b92b",
+            "path": "public/images/IMG_4437.png",
+            "kind": "existing-avatar",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 281,
+            "height": 280
+          },
+          {
+            "id": "asset-04a8725907a7e4b4",
+            "path": "public/images/12DD9463-F107-4EBE-829B-95E77AD38091.jpeg",
+            "kind": "existing-editorial",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 1790,
+            "height": 2240
+          },
+          {
+            "id": "asset-29b092eb20487010",
+            "path": "public/images/bb3b-w01-score.svg",
+            "kind": "existing-editorial",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset"
+          },
+          {
+            "id": "asset-b0da30afed5ced41",
+            "path": "public/images/ART-CAL-2026-W00-001-Adam-Mohammed.png",
+            "kind": "existing-editorial",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 1122,
+            "height": 1402
+          },
+          {
+            "id": "asset-93074fd03701de58",
+            "path": "public/images/bb3b-w00-balance.svg",
+            "kind": "existing-editorial",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset"
+          },
+          {
+            "id": "asset-00c82f9d9b88cb35",
+            "path": "public/images/bb3b-w00-qb.svg",
+            "kind": "existing-editorial",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset"
+          },
+          {
+            "id": "asset-8286a53d14902955",
+            "path": "public/images/bb3b-w00-te.svg",
+            "kind": "existing-editorial",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset"
+          },
+          {
+            "id": "asset-270d2cb120fcca63",
+            "path": "public/images/bb3b-w01-eff.svg",
+            "kind": "existing-editorial",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset"
+          },
+          {
+            "id": "asset-ec950bc77b69c0a3",
+            "path": "public/images/bb3b-w01-scheme.svg",
+            "kind": "existing-editorial",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset"
+          },
+          {
+            "id": "asset-066623126b92d23a",
+            "path": "public/images/bb3b-w01-strong.svg",
+            "kind": "existing-editorial",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset"
+          },
+          {
+            "id": "asset-a139a52affc240f5",
+            "path": "public/images/bb3b-w01-line.svg",
+            "kind": "existing-editorial",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset"
+          },
+          {
+            "id": "asset-5179deb6a3293d21",
+            "path": "public/images/bb3b-w02-strong.svg",
+            "kind": "existing-editorial",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset"
+          },
+          {
+            "id": "asset-c029f36a0fb67eb2",
+            "path": "public/images/bb3b-w02-split.svg",
+            "kind": "existing-editorial",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset"
+          },
+          {
+            "id": "asset-116c681ba1a5487e",
+            "path": "public/images/bb3b-w02-preview.svg",
+            "kind": "existing-editorial",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset"
+          },
+          {
+            "id": "asset-56e8b955039898dd",
+            "path": "public/images/1CF8CD22-51BA-4B7C-A847-092FCBDB8961.jpeg",
+            "kind": "existing-editorial",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 1536,
+            "height": 864
+          },
+          {
+            "id": "asset-bb9eb48b0a16504a",
+            "path": "public/images/4138B4F5-4D9F-4046-9657-A55D6E2FC7B6.jpeg",
+            "kind": "existing-editorial",
+            "description": "Existing V4 asset",
+            "status": "existing-website-asset",
+            "width": 1790,
+            "height": 2240
+          },
+          {
+            "id": "drive-1olB0BWq8NNM7F18XQ9N7k6w0K4MmRe8V",
+            "path": "public/images/custom/cal/2026/week-03/w03-heisman-revised.png",
+            "kind": "national",
+            "subject": "Heisman watch",
+            "status": "published",
+            "width": 1440,
+            "height": 900
+          },
+          {
+            "id": "drive-1Pof4UXBKHyOXqoktrgnvfrBFpcGCQb8S",
+            "path": "public/images/custom/cal/2026/week-03/w03-jks-revised.png",
+            "kind": "quarterback",
+            "subject": "Jaron-Keawe Sagapolutele",
+            "status": "published",
+            "width": 1440,
+            "height": 900
+          },
+          {
+            "id": "drive-1_WQdF4_V6WjBcJl6a2EYhLBW_vCFWoCw",
+            "path": "public/images/custom/cal/2026/week-03/w03-strong.png",
+            "kind": "player",
+            "subject": "Ian Strong",
+            "status": "published",
+            "width": 1600,
+            "height": 1000
+          },
+          {
+            "id": "drive-109YVtZRuzSt7sH2GOslXKI1PQ6zPSmwW",
+            "path": "public/images/custom/cal/2026/week-03/w03-rushing.png",
+            "kind": "analysis",
+            "subject": "Cal rushing offense",
+            "status": "published",
+            "width": 1600,
+            "height": 1000
+          },
+          {
+            "id": "drive-1tzLmWOz9lF3ZkOVb3E2f37wtoNvvlJ1i",
+            "path": "public/images/custom/cal/2026/week-03/w03-pac12.png",
+            "kind": "conference",
+            "subject": "Pac-12",
+            "status": "published",
+            "width": 1600,
+            "height": 1000
+          },
+          {
+            "id": "drive-1G23g5SPe3hmz-9DOBDtmw8vUNY_CURsP",
+            "path": "public/images/custom/cal/2026/week-03/art-cal-2026-w03-saturday-after-dark-final.png",
+            "kind": "podcast",
+            "subject": "Saturday After Dark",
+            "status": "published",
+            "width": 1254,
+            "height": 1254
+          },
+          {
+            "id": "drive-1DEvZdD8_KaAjUts3c02zJm8wj3PelPIO",
+            "path": "public/images/custom/cal/2026/week-03/art-cal-2026-w03-raines-top5-user-approved.png",
+            "kind": "recruiting",
+            "subject": "Manu Raines",
+            "status": "user-approved",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "id": "drive-1P7ScFyujj0LqVHRQ2R2gcH8BvWgGtLTC",
+            "path": "public/images/custom/cal/2026/week-03/tsr-cal-2026-w03-jks-five-touchdown-club-approved.png",
+            "kind": "collectible",
+            "subject": "Jaron-Keawe Sagapolutele",
+            "status": "user-approved",
+            "width": 1086,
+            "height": 1448
+          }
+        ],
+        "identities": [
+          {
+            "id": "CAL26-001",
+            "name": "Jaron-Keawe Sagapolutele",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "QB",
+            "jersey": "3",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [
+              "drive-1Pof4UXBKHyOXqoktrgnvfrBFpcGCQb8S",
+              "drive-1P7ScFyujj0LqVHRQ2R2gcH8BvWgGtLTC",
+              "drive-1pUzGBA0uvNR0GNSh7_NxT1udNzQFhx3A"
+            ],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "3"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-002",
+            "name": "Jackson Brousseau",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "QB",
+            "jersey": "11",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "11"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-003",
+            "name": "Caminong",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "QB",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-004",
+            "name": "Adam Mohammed",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "HB",
+            "jersey": "24",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [
+              "drive-1RwkKeTEnhyjsp8Y0U_o5WTL71FO7YtPo"
+            ],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "24"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-005",
+            "name": "Ashten Emory",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "HB",
+            "jersey": "20",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "20"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-006",
+            "name": "Carter Vargas",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "HB",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-007",
+            "name": "A. League",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "HB",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-008",
+            "name": "Price",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "FB",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-009",
+            "name": "Weaver",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "FB",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-010",
+            "name": "Ian Strong",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "WR",
+            "jersey": "9",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [
+              "drive-1_WQdF4_V6WjBcJl6a2EYhLBW_vCFWoCw"
+            ],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "9"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-011",
+            "name": "Chase Hendricks",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "WR",
+            "jersey": "7",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "7"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-012",
+            "name": "Cooper Perry",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "WR",
+            "jersey": "10",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "10"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-013",
+            "name": "Kyion Grayes",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "WR",
+            "jersey": "6",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "6"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-014",
+            "name": "Jordan King",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "WR",
+            "jersey": "4",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "4"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-015",
+            "name": "Mark Hamper",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "WR",
+            "jersey": "15",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "15"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-016",
+            "name": "Mason Mini",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "TE",
+            "jersey": "85",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "85"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-017",
+            "name": "Dorian Thomas",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "TE",
+            "jersey": "0",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "0"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-018",
+            "name": "Taimane Purcell",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "TE",
+            "jersey": "22",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "22"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-019",
+            "name": "Rico Walker",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "TE",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-020",
+            "name": "Frederick Williams III",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "LT",
+            "jersey": "54",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "54"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-021",
+            "name": "Tyson Ruffins",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "LG",
+            "jersey": "56",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "56"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-022",
+            "name": "Swinney",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "C",
+            "jersey": "76",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "76"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-023",
+            "name": "S. Vatikani",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "RG",
+            "jersey": "71",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "71"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-024",
+            "name": "Jacob Arop",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "RT",
+            "jersey": "75",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "75"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-025",
+            "name": "Lewis",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "LT",
+            "jersey": "77",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "77"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-026",
+            "name": "Killings",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "LT",
+            "jersey": "79",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "79"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-027",
+            "name": "Tafai",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "LG",
+            "jersey": "51",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "51"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-028",
+            "name": "McPherson",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "LG",
+            "jersey": "50",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "50"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-029",
+            "name": "Robinson",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "C",
+            "jersey": "78",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "78"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-030",
+            "name": "Hasenhuetl",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "C",
+            "jersey": "65",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "65"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-031",
+            "name": "Rivera",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "RG",
+            "jersey": "58",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "58"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-032",
+            "name": "Fields",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "RG",
+            "jersey": "63",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "63"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-033",
+            "name": "Daniel McMorris",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "RT",
+            "jersey": "55",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "55"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-034",
+            "name": "Faamatuainu",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "RT",
+            "jersey": "52",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "52"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-035",
+            "name": "JD McKinley",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "DE",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-036",
+            "name": "Burrell",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "DE",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-037",
+            "name": "Journey",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "DE",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-038",
+            "name": "Solomon Williams",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "DE",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-039",
+            "name": "Canady",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "DE",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-040",
+            "name": "Shepphard",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "DE",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-041",
+            "name": "Derek Wilkins",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "DT",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-042",
+            "name": "J. Johnson",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "DT",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-043",
+            "name": "S. Saole-McKenzie",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "DT",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-044",
+            "name": "J. Williams",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "DT",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-045",
+            "name": "N. Telona",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "DT",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-046",
+            "name": "AJ Tuitele",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "WILL",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-047",
+            "name": "E. Okoye",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "WILL",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-048",
+            "name": "O. Okaka",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "SAM",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-049",
+            "name": "Kamar Mothudi",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "MIKE",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-050",
+            "name": "Jernigan",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "MIKE",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-051",
+            "name": "Hampton",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "MIKE",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-052",
+            "name": "Jayden Wayne",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "SAM",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-053",
+            "name": "Beadles",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "SAM",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-054",
+            "name": "Pierce",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "WILL",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-055",
+            "name": "Daniel Harris",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "CB",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-056",
+            "name": "Ricky Fletcher",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "CB",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-057",
+            "name": "J. Young",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "CB",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-058",
+            "name": "K. Hudson",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "CB",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-059",
+            "name": "M. Groves-Killebrew",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "CB",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-060",
+            "name": "Kingston Lopa",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "DB",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-061",
+            "name": "Sanford",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "DB",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-062",
+            "name": "Dunn",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "DB",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-063",
+            "name": "Manutai",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "DB",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-064",
+            "name": "Isaiah Crosby",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "DB",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-065",
+            "name": "Sidney",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "DB",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-066",
+            "name": "Hurst Jr.",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "DB",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-067",
+            "name": "Towns McGough",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "K",
+            "jersey": "33",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "33"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-068",
+            "name": "C. Meyer",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "K",
+            "jersey": "—",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "—"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "CAL26-069",
+            "name": "Angus Davies",
+            "recordType": "roster",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "P",
+            "jersey": "29",
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [
+              {
+                "schoolId": "cal",
+                "season": 2026,
+                "jersey": "29"
+              }
+            ],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "recruit-a2e3e050cfa2edf0",
+            "name": "Manu Raines",
+            "recordType": "recruit",
+            "schoolId": null,
+            "season": 2026,
+            "position": "RT",
+            "jersey": null,
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [
+              "drive-1DEvZdD8_KaAjUts3c02zJm8wj3PelPIO"
+            ],
+            "schoolHistory": [],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "recruit-f2a175519c556699",
+            "name": "Brett Bosch",
+            "recordType": "recruit",
+            "schoolId": null,
+            "season": 2026,
+            "position": "TE",
+            "jersey": null,
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "recruit-367b03a91e5260c2",
+            "name": "Titus Davis",
+            "recordType": "recruit",
+            "schoolId": "cal",
+            "season": 2026,
+            "position": "RT",
+            "jersey": null,
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [
+              "drive-1PQmX6UP9UcW0sKDtJMp8d0BaOk__HdIe"
+            ],
+            "schoolHistory": [],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "recruit-f81d72964ebd08af",
+            "name": "Darryl Addai",
+            "recordType": "recruit",
+            "schoolId": null,
+            "season": 2026,
+            "position": "LG",
+            "jersey": null,
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "recruit-a4b53eeaddc94c86",
+            "name": "Gil Marshall",
+            "recordType": "recruit",
+            "schoolId": null,
+            "season": 2026,
+            "position": "ATH/WR",
+            "jersey": null,
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "recruit-8d27e1aa3fce4529",
+            "name": "Sam Tafoya",
+            "recordType": "recruit",
+            "schoolId": null,
+            "season": 2026,
+            "position": "C",
+            "jersey": null,
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [],
+            "asOfIssueId": "CAL26-W03-MID"
+          },
+          {
+            "id": "recruit-c8605599347871c4",
+            "name": "Jeff Sauerbrun",
+            "recordType": "recruit",
+            "schoolId": null,
+            "season": 2026,
+            "position": "TE",
+            "jersey": null,
+            "canonicalPortraitId": null,
+            "approvedPhotoIds": [],
+            "contextArtworkIds": [],
+            "schoolHistory": [],
+            "asOfIssueId": "CAL26-W03-MID"
+          }
+        ],
+        "assignments": [],
+        "schoolBrandIds": [
+          "asset-11d9087bf9bfd895",
+          "asset-d001101505ef984a",
+          "asset-d43fc628051336a2"
+        ],
+        "stockIds": [
+          "asset-6e93921481b24e91",
+          "asset-05cb9b22e9ccaeca",
+          "asset-7ab7b989f89b88c7",
+          "asset-6a5aa406b18f90ae"
+        ]
+      },
+      "articleVisuals": {
+        "v4-raines": {
+          "templateId": "recruit-02",
+          "statLabel": "National prospect",
+          "statValue": "No. 22",
+          "contextAssetId": "drive-1DEvZdD8_KaAjUts3c02zJm8wj3PelPIO"
+        },
+        "v4-addai": {
+          "templateId": "recruit-02",
+          "statLabel": "Public board",
+          "statValue": "Cal #1"
+        },
+        "v4-visit-week": {
+          "templateId": "recruit-02",
+          "statLabel": "Week 4",
+          "statValue": "3 visits"
+        },
+        "v4-bosch": {
+          "templateId": "recruit-02",
+          "statLabel": "Recruitment",
+          "statValue": "LSU leads"
+        },
+        "v4-fbs-split": {
+          "templateId": "numbers-01",
+          "statLabel": "First two FBS games",
+          "statValue": "35 pts"
+        },
+        "v4-redzone": {
+          "templateId": "numbers-01",
+          "statLabel": "Red-zone TDs",
+          "statValue": "10/15"
+        },
+        "v4-fifita": {
+          "templateId": "beat-02",
+          "statLabel": "Fifita passing yards",
+          "statValue": "766"
+        },
+        "v4-pac-byu": {
+          "templateId": "pac-02",
+          "statLabel": "BYU",
+          "statValue": "3–0"
+        },
+        "v4-ranked-virginia": {
+          "templateId": "pac-02",
+          "statLabel": "Virginia",
+          "statValue": "No. 20"
+        }
+      },
+      "recruitTimeline": [
+        {
+          "id": "board-recruit-a2e3e050cfa2edf0-CAL26-W03-MID",
+          "recruitId": "recruit-a2e3e050cfa2edf0",
+          "issueId": "CAL26-W03-MID",
+          "status": "TOP 5",
+          "calRank": "Cal #1 · Top five"
+        },
+        {
+          "id": "board-recruit-f2a175519c556699-CAL26-W03-MID",
+          "recruitId": "recruit-f2a175519c556699",
+          "issueId": "CAL26-W03-MID",
+          "status": "OPEN",
+          "calRank": "LSU leads"
+        },
+        {
+          "id": "board-recruit-367b03a91e5260c2-CAL26-W03-MID",
+          "recruitId": "recruit-367b03a91e5260c2",
+          "issueId": "CAL26-W03-MID",
+          "status": "COMMITTED",
+          "calRank": "Verbal commitment"
+        },
+        {
+          "id": "board-recruit-f81d72964ebd08af-CAL26-W03-MID",
+          "recruitId": "recruit-f81d72964ebd08af",
+          "issueId": "CAL26-W03-MID",
+          "status": "TOP 5",
+          "calRank": "Cal #1"
+        },
+        {
+          "id": "board-recruit-a4b53eeaddc94c86-CAL26-W03-MID",
+          "recruitId": "recruit-a4b53eeaddc94c86",
+          "issueId": "CAL26-W03-MID",
+          "status": "VISIT W4",
+          "calRank": "Week 4 visit",
+          "visitWeek": 4
+        },
+        {
+          "id": "board-recruit-8d27e1aa3fce4529-CAL26-W03-MID",
+          "recruitId": "recruit-8d27e1aa3fce4529",
+          "issueId": "CAL26-W03-MID",
+          "status": "VISIT W4",
+          "calRank": "Week 4 visit",
+          "visitWeek": 4
+        },
+        {
+          "id": "board-recruit-c8605599347871c4-CAL26-W03-MID",
+          "recruitId": "recruit-c8605599347871c4",
+          "issueId": "CAL26-W03-MID",
+          "status": "VISIT W4",
+          "calRank": "Cal leads · Week 4 visit",
+          "visitWeek": 4
+        }
+      ],
+      "releaseHashes": {}
+    }
   }
 }

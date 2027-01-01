@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="The Strong connection">
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" opacity=".07"/></pattern></defs>
+<rect width="1200" height="675" fill="#081c30"/><rect width="1200" height="675" fill="url(#g)"/><path d="M0 0H1200V12H0Z" fill="#fdb515"/><path d="M905 0H1200V150L1065 15Z" fill="#003262"/>
+<text x="62" y="57" font-size="23" fill="#FDB515" font-family="Arial, Helvetica, sans-serif" font-weight="800" text-anchor="start">THE BERKELEY BEAT  /  2026 • WEEK 2</text>
+<text x="62" y="125" font-size="59" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-weight="900" text-anchor="start">The Strong connection</text>
+<text x="64" y="171" font-size="27" fill="#c5d6e6" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start">IAN STRONG • RECEIVING YARDS BY GAME</text>
+<path d="M64 205H1136" stroke="#D0DCE8" opacity=".4"/>
+<text x="64" y="262.0" font-size="26" fill="#f7f5f0" font-family="Arial, Helvetica, sans-serif" font-weight="600" text-anchor="start">Virginia</text>
+<text x="1136" y="262.0" font-size="30" fill="#FDB515" font-family="Arial, Helvetica, sans-serif" font-weight="800" text-anchor="end">4 REC • 43 YDS</text>
+<rect x="64" y="275.0" width="1072" height="14" rx="7" fill="#29445e"/><rect x="64" y="275.0" width="247.8" height="14" rx="7" fill="#FDB515"/>
+<text x="64" y="373.0" font-size="26" fill="#f7f5f0" font-family="Arial, Helvetica, sans-serif" font-weight="600" text-anchor="start">UCLA</text>
+<text x="1136" y="373.0" font-size="30" fill="#FDB515" font-family="Arial, Helvetica, sans-serif" font-weight="800" text-anchor="end">13 REC • 176 YDS</text>
+<rect x="64" y="386.0" width="1072" height="14" rx="7" fill="#29445e"/><rect x="64" y="386.0" width="1014.4" height="14" rx="7" fill="#FDB515"/>
+<text x="64" y="484.0" font-size="26" fill="#f7f5f0" font-family="Arial, Helvetica, sans-serif" font-weight="600" text-anchor="start">FCS West</text>
+<text x="1136" y="484.0" font-size="30" fill="#FDB515" font-family="Arial, Helvetica, sans-serif" font-weight="800" text-anchor="end">9 REC • 186 YDS</text>
+<rect x="64" y="497.0" width="1072" height="14" rx="7" fill="#29445e"/><rect x="64" y="497.0" width="1072.0" height="14" rx="7" fill="#FDB515"/>
+<text x="64" y="618" font-size="22" fill="#b9cce0" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start">405 yards • 26 receptions • 2 TD • 42.6% of JKS pass yards</text>
+<text x="1136" y="652" font-size="17" fill="#7891ab" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="end">ILLUSTRATIVE • SIMULATED DYNASTY</text>
+</svg>
