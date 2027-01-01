@@ -2,1024 +2,624 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="Berkeley Beat" />
-  <title>The Berkeley Beat</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>The Berkeley Beat — Cal Football Dynasty</title>
   <style>
     :root {
-      --primary: #003262;
-      --primary-dark: #002347;
-      --secondary: #FDB515;
-      --bg: #F7F5F0;
-      --card: #FFFFFF;
-      --text: #0F1419;
-      --muted: #536471;
-      --border: #E5E0D5;
-      --pill-bg: #EEF2F7;
-      --x-blue: #1D9BF0;
-      --x-bg: #FFFFFF;
-      --x-card: #FFFFFF;
-      --x-border: #EFF3F4;
-      --x-text: #0F1419;
-      --x-muted: #536471;
-      --x-hover: #F7F9F9;
-      --win: #15803D;
-      --loss: #B91C1C;
+      --cal-blue: #003262;
+      --cal-blue-deep: #001f3f;
+      --cal-gold: #FDB515;
+      --cal-gold-dim: #d99b10;
+      --bg: #070d18;
+      --surface: #0f172a;
+      --surface-2: #162036;
+      --border: rgba(253, 181, 21, 0.22);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --danger: #ef4444;
+      --win: #22c55e;
     }
-    body.x-dark {
-      --x-bg: #000000;
-      --x-card: #000000;
-      --x-border: #2F3336;
-      --x-text: #E7E9EA;
-      --x-muted: #71767B;
-      --x-hover: #16181C;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      padding-bottom: calc(74px + env(safe-area-inset-bottom));
-      line-height: 1.45;
-    }
-    body.social-mode.x-dark { background: #000000; color: #E7E9EA; }
-    body.social-mode:not(.x-dark) { background: #FFFFFF; }
 
-    header.app-header {
-      background: var(--primary);
-      color: #fff;
-      padding: calc(10px + env(safe-area-inset-top)) 14px 10px;
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background:
+        radial-gradient(circle at 15% 0%, rgba(0, 50, 98, 0.65) 0%, transparent 45%),
+        radial-gradient(circle at 90% 10%, rgba(253, 181, 21, 0.14) 0%, transparent 35%),
+        var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.45;
+      min-height: 100vh;
+      padding-bottom: 48px;
+    }
+
+    .app-shell {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 0 12px;
+    }
+
+    /* Top Masthead */
+    .masthead {
       position: sticky;
       top: 0;
       z-index: 40;
-      border-bottom: 3px solid var(--secondary);
+      background: rgba(7, 13, 24, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 2px solid var(--cal-gold);
+      padding: 12px 4px 10px;
+      margin-bottom: 14px;
+    }
+
+    .brand-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 8px;
-    }
-    .brand { display: flex; flex-direction: column; min-width: 0; }
-    .brand-title { font-family: Georgia, "Times New Roman", serif; font-size: 1.15rem; font-weight: 700; line-height: 1.1; }
-    .brand-sub { font-size: 0.62rem; color: var(--secondary); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 2px; font-weight: 700; }
-    select.issue-select {
-      background: #fff;
-      color: var(--primary);
-      border: 1.5px solid var(--secondary);
-      border-radius: 999px;
-      padding: 5px 11px;
-      font-size: 0.74rem;
-      font-weight: 800;
-      max-width: 165px;
-      cursor: pointer;
+      gap: 10px;
     }
 
-    main { max-width: 620px; margin: 0 auto; padding: 14px; }
-    body.social-mode main { padding: 0; max-width: 600px; }
-    .tab-panel { display: none; }
-    .tab-panel.active { display: block; }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      overflow: hidden;
-      margin-bottom: 14px;
-    }
-    .card-pad { padding: 16px; }
-    .kicker { font-size: 0.67rem; font-weight: 800; color: var(--primary); text-transform: uppercase; letter-spacing: 0.09em; margin-bottom: 5px; }
-    h1.headline { font-family: Georgia, serif; font-size: 1.6rem; line-height: 1.16; color: var(--primary); margin-bottom: 8px; }
-    h2.section-title { font-family: Georgia, serif; font-size: 1.25rem; color: var(--primary); margin-bottom: 4px; }
-    .subheadline { color: #4B5563; font-size: 0.92rem; margin-bottom: 12px; }
-    .byline { font-size: 0.78rem; color: var(--muted); border-top: 1px solid var(--border); padding-top: 10px; margin-bottom: 14px; }
-
-    /* Scoreboard */
-    .scoreboard {
-      background: var(--primary);
-      color: #fff;
-      padding: 18px 16px;
-      border-radius: 12px;
-      margin-bottom: 14px;
-    }
-    .sb-grid { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; text-align: center; gap: 8px; }
-    .sb-team { font-size: 0.85rem; font-weight: 600; opacity: 0.92; }
-    .sb-score { font-size: 2.1rem; font-weight: 800; line-height: 1.1; margin-top: 2px; }
-    .sb-final { font-size: 0.68rem; font-weight: 800; color: var(--secondary); text-transform: uppercase; letter-spacing: 0.1em; }
-    .sb-loc { text-align: center; font-size: 0.74rem; color: #CBD5E1; margin-top: 10px; }
-
-    .btn {
-      display: inline-flex; align-items: center; gap: 6px;
-      background: var(--primary); color: #fff; border: none;
-      border-radius: 8px; padding: 9px 14px; font-weight: 700; font-size: 0.84rem; cursor: pointer;
-    }
-    .btn-ghost { background: var(--pill-bg); color: var(--primary); }
-
-    /* Cover & Article */
-    .cover-wrap { background: #0f172a; min-height: 220px; display: flex; align-items: center; justify-content: center; }
-    .cover-wrap img { width: 100%; height: auto; display: block; object-fit: cover; }
-    .cover-fallback { color: #cbd5e1; text-align: center; padding: 36px 20px; font-size: 0.82rem; }
-    .article p { font-family: Georgia, serif; font-size: 0.98rem; margin-bottom: 14px; color: #1F2937; }
-    blockquote.pull-quote {
-      border-left: 4px solid var(--secondary); padding: 10px 14px; margin: 16px 0;
-      background: #FAF8F3; font-family: Georgia, serif; font-style: italic; font-size: 1.02rem; color: var(--primary);
-    }
-    blockquote.pull-quote cite { display: block; font-style: normal; font-family: -apple-system, sans-serif; font-size: 0.74rem; color: var(--muted); margin-top: 6px; }
-
-    /* Stats */
-    .stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 10px; }
-    .stat-box { background: #FAF8F3; border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
-    .stat-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); font-weight: 700; }
-    .stat-val { font-size: 1.35rem; font-weight: 800; color: var(--primary); margin: 2px 0; }
-    .stat-note { font-size: 0.73rem; color: var(--muted); }
-
-    /* Chips */
-    .chip-row { display: flex; gap: 7px; overflow-x: auto; padding: 0 0 10px; scrollbar-width: none; }
-    .chip-row::-webkit-scrollbar { display: none; }
-    .chip {
-      flex: 0 0 auto; background: #fff; border: 1px solid var(--border); color: var(--text);
-      padding: 6px 12px; border-radius: 999px; font-size: 0.77rem; font-weight: 700; cursor: pointer;
-    }
-    .chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
-
-    /* Consolidated Data Tables / Lists */
-    .data-row {
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
-      padding: 12px 14px; border-bottom: 1px solid var(--border);
-    }
-    .data-row:last-child { border-bottom: none; }
-    .data-row.clickable { cursor: pointer; transition: background 0.12s; }
-    .data-row.clickable:active { background: #F1F5F9; }
-    .row-main { flex: 1; min-width: 0; }
-    .row-title { font-weight: 800; font-size: 0.9rem; color: var(--text); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
-    .row-sub { font-size: 0.76rem; color: var(--muted); margin-top: 2px; }
-    .row-right { text-align: right; flex-shrink: 0; }
-    .ovr-badge {
-      display: inline-flex; align-items: center; justify-content: center;
-      min-width: 34px; height: 34px; border-radius: 8px;
-      background: var(--primary); color: var(--secondary);
-      font-weight: 900; font-size: 0.88rem;
-    }
-    .status-pill {
-      font-size: 0.65rem; font-weight: 800; padding: 3px 8px; border-radius: 999px;
-      text-transform: uppercase; letter-spacing: 0.04em;
-      background: var(--pill-bg); color: var(--primary);
-    }
-    .status-pill.win { background: #DCFCE7; color: var(--win); }
-    .status-pill.loss { background: #FEE2E2; color: var(--loss); }
-    .status-pill.next { background: #FEF3C7; color: #92400E; }
-
-    /* Storyline Card */
-    .story-card { padding: 13px 15px; border-bottom: 1px solid var(--border); }
-    .story-card:last-child { border-bottom: none; }
-    .story-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 4px; }
-    .story-title { font-weight: 800; font-size: 0.9rem; color: var(--primary); }
-    .story-receipt { font-size: 0.78rem; color: #374151; background: #FAF8F3; border-left: 3px solid var(--secondary); padding: 6px 9px; margin: 6px 0; border-radius: 0 6px 6px 0; }
-    .story-curr { font-size: 0.78rem; color: var(--muted); }
-
-    /* Player Profile Modal */
-    .modal-backdrop {
-      position: fixed; inset: 0; background: rgba(15, 23, 42, 0.68);
-      z-index: 100; display: none; align-items: flex-end; justify-content: center;
-      padding: 0;
-    }
-    .modal-backdrop.open { display: flex; }
-    .modal-sheet {
-      background: #FFFFFF; width: 100%; max-width: 540px;
-      border-radius: 18px 18px 0 0; overflow: hidden;
-      max-height: 86vh; overflow-y: auto;
-      padding-bottom: calc(20px + env(safe-area-inset-bottom));
-      box-shadow: 0 -8px 30px rgba(0,0,0,0.25);
-    }
-    .modal-hero {
-      background: linear-gradient(135deg, #002347, #003262);
-      color: #fff; padding: 18px 16px; display: flex; align-items: center; gap: 14px;
-      border-bottom: 3px solid var(--secondary); position: relative;
-    }
-    .modal-close {
-      position: absolute; top: 12px; right: 12px;
-      background: rgba(255,255,255,0.16); color: #fff; border: none;
-      border-radius: 999px; width: 30px; height: 30px; font-size: 1rem;
-      font-weight: 700; cursor: pointer;
-    }
-    .modal-avatar {
-      width: 66px; height: 66px; border-radius: 50%; flex-shrink: 0;
-      background: var(--secondary); color: var(--primary);
-      display: flex; align-items: center; justify-content: center;
-      font-weight: 900; font-size: 1.4rem; overflow: hidden;
-      border: 2px solid #fff;
-    }
-    .modal-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .modal-body { padding: 16px; }
-    .modal-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 800; margin-bottom: 4px; }
-    .modal-box { background: #FAF8F3; border: 1px solid var(--border); border-radius: 10px; padding: 11px 12px; margin-bottom: 10px; }
-
-    /* Desks */
-    .writer-card { display: flex; gap: 12px; align-items: flex-start; padding: 13px 16px; border-bottom: 1px solid var(--border); }
-    .writer-card:last-child { border-bottom: none; }
-    .writer-name { font-weight: 800; font-size: 0.92rem; display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
-    .writer-outlet { font-size: 0.74rem; color: var(--primary); font-weight: 700; }
-    .writer-bio { font-size: 0.81rem; color: #4B5563; margin-top: 3px; }
-    .pill { font-size: 0.66rem; font-weight: 700; padding: 2px 7px; border-radius: 999px; background: var(--pill-bg); color: var(--primary); }
-
-    /* Avatar System */
-    .pfp {
-      width: 40px; height: 40px; border-radius: 50%;
-      flex-shrink: 0; overflow: hidden; display: flex; align-items: center; justify-content: center;
-      font-weight: 800; font-size: 0.8rem; letter-spacing: 0.02em; color: #fff;
-      border: 1px solid rgba(0,0,0,0.08);
-    }
-    .pfp.sm { width: 32px; height: 32px; font-size: 0.68rem; }
-    .pfp img { width: 100%; height: 100%; object-fit: cover; display: block; }
-
-    /* X / Twitter UI */
-    .x-shell { background: var(--x-bg); color: var(--x-text); min-height: 100vh; }
-    .x-topbar {
-      display: flex; align-items: center; justify-content: space-between; gap: 8px;
-      padding: 8px 14px; border-bottom: 1px solid var(--x-border);
-      position: sticky; top: calc(56px + env(safe-area-inset-top)); z-index: 30;
-      background: var(--x-bg);
-    }
-    .x-tabs { display: flex; gap: 7px; overflow-x: auto; scrollbar-width: none; align-items: center; }
-    .x-tabs::-webkit-scrollbar { display: none; }
-    .x-tab {
-      flex: 0 0 auto; background: var(--x-hover); border: 1px solid var(--x-border);
-      color: var(--x-muted); font-size: 0.78rem; font-weight: 700;
-      padding: 6px 12px; border-radius: 999px; cursor: pointer;
-    }
-    .x-tab.active { background: var(--x-blue); color: #fff; border-color: var(--x-blue); }
-    .theme-btn {
-      flex-shrink: 0; background: var(--x-hover); border: 1px solid var(--x-border); color: var(--x-text);
-      border-radius: 999px; width: 32px; height: 32px; font-size: 0.9rem; cursor: pointer;
-      display: flex; align-items: center; justify-content: center;
-    }
-    .x-trending { display: flex; gap: 10px; overflow-x: auto; padding: 10px 14px; border-bottom: 1px solid var(--x-border); scrollbar-width: none; }
-    .x-trending::-webkit-scrollbar { display: none; }
-    .trend-item { flex: 0 0 auto; background: var(--x-hover); border: 1px solid var(--x-border); border-radius: 10px; padding: 7px 11px; min-width: 145px; }
-    .trend-cat { font-size: 0.65rem; color: var(--x-muted); font-weight: 600; }
-    .trend-topic { font-size: 0.82rem; font-weight: 800; color: var(--x-text); margin: 1px 0; }
-    .trend-vol { font-size: 0.66rem; color: var(--x-muted); }
-    .x-composer { display: flex; gap: 10px; padding: 12px 14px; border-bottom: 6px solid var(--x-border); }
-    .x-composer-body { flex: 1; min-width: 0; }
-    .x-composer textarea { width: 100%; border: none; background: transparent; color: var(--x-text); font-family: inherit; font-size: 0.96rem; resize: none; outline: none; min-height: 48px; }
-    .x-composer textarea::placeholder { color: var(--x-muted); }
-    .x-composer-foot { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--x-border); padding-top: 8px; margin-top: 4px; }
-    .x-post-btn { background: var(--x-blue); color: #fff; border: none; border-radius: 999px; padding: 6px 16px; font-weight: 800; font-size: 0.84rem; cursor: pointer; }
-    .x-tweet { padding: 12px 14px; border-bottom: 1px solid var(--x-border); display: flex; gap: 10px; align-items: flex-start; }
-    .x-tweet-col { flex: 1; min-width: 0; }
-    .x-head { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; line-height: 1.25; }
-    .x-name { font-weight: 800; font-size: 0.9rem; color: var(--x-text); }
-    .x-handle { font-size: 0.82rem; color: var(--x-muted); }
-    .x-time { font-size: 0.82rem; color: var(--x-muted); }
-    .v-blue { display: inline-flex; align-items: center; justify-content: center; width: 15px; height: 15px; border-radius: 50%; background: #1D9BF0; color: #fff; font-size: 0.6rem; font-weight: 900; }
-    .v-gold { display: inline-flex; align-items: center; justify-content: center; width: 15px; height: 15px; border-radius: 50%; background: #EAB308; color: #000; font-size: 0.6rem; font-weight: 900; }
-    .x-text { font-size: 0.93rem; color: var(--x-text); margin: 4px 0 6px; white-space: pre-wrap; }
-    .x-text .mention, .x-text .tag { color: var(--x-blue); }
-    .x-show-more { display: inline-block; background: none; border: none; color: var(--x-blue); font-size: 0.84rem; font-weight: 600; cursor: pointer; margin: 0 0 8px; padding: 0; }
-    .x-posted-from { font-size: 0.72rem; color: var(--x-muted); margin: 4px 0 2px; display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
-    .x-media { margin: 6px 0 8px; border-radius: 14px; overflow: hidden; border: 1px solid var(--x-border); background: #0f172a; }
-    .x-media img { width: 100%; max-height: 360px; object-fit: cover; display: block; }
-    .x-media-caption { font-size: 0.74rem; color: var(--x-muted); padding: 6px 10px; background: var(--x-hover); border-top: 1px solid var(--x-border); }
-    .x-graphic { background: linear-gradient(135deg, #001B36, #003262); color: #fff; border-radius: 14px; padding: 18px 14px; margin: 6px 0 8px; border: 1px solid var(--x-border); text-align: center; }
-    .x-graphic-kicker { font-size: 0.64rem; letter-spacing: 0.14em; color: var(--secondary); font-weight: 800; text-transform: uppercase; }
-    .x-graphic-title { font-size: 1.45rem; font-weight: 900; margin: 5px 0 3px; }
-    .x-graphic-sub { font-size: 0.78rem; color: #CBD5E1; }
-    .x-quote { border: 1px solid var(--x-border); border-radius: 12px; padding: 10px 12px; margin: 6px 0 8px; background: var(--x-hover); }
-    .x-quote-text { font-size: 0.85rem; color: var(--x-text); margin-top: 3px; }
-    .x-poll { margin: 6px 0 10px; display: flex; flex-direction: column; gap: 6px; }
-    .poll-opt { position: relative; border: 1px solid var(--x-blue); border-radius: 999px; padding: 7px 12px; font-size: 0.84rem; font-weight: 700; color: var(--x-blue); cursor: pointer; overflow: hidden; display: flex; justify-content: space-between; background: transparent; }
-    .poll-opt.voted { border-color: var(--x-border); color: var(--x-text); }
-    .poll-bar { position: absolute; left: 0; top: 0; bottom: 0; background: rgba(29, 155, 240, 0.22); z-index: 0; }
-    .poll-opt span { position: relative; z-index: 1; }
-    .poll-meta { font-size: 0.74rem; color: var(--x-muted); }
-    .x-actions { display: flex; justify-content: space-between; align-items: center; margin-top: 6px; color: var(--x-muted); max-width: 100%; }
-    .x-act { background: none; border: none; color: var(--x-muted); font-size: 0.76rem; display: inline-flex; align-items: center; gap: 4px; cursor: pointer; padding: 2px 0; }
-    .x-act svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 1.7; }
-    .x-act.liked { color: #F91880; }
-    .x-act.liked svg { fill: #F91880; stroke: #F91880; }
-    .x-act.reposted { color: #00BA7C; }
-    .x-act.bookmarked { color: var(--x-blue); }
-    .x-act.bookmarked svg { fill: var(--x-blue); stroke: var(--x-blue); }
-    .x-replies { margin-top: 8px; border-left: 2px solid var(--x-border); padding-left: 12px; }
-    .x-reply { display: flex; gap: 8px; padding: 8px 0; border-top: 1px solid var(--x-border); }
-    .x-reply-box { display: flex; gap: 8px; margin-top: 8px; }
-    .x-reply-box input { flex: 1; border: 1px solid var(--x-border); border-radius: 999px; padding: 7px 12px; font-size: 0.82rem; background: var(--x-hover); color: var(--x-text); outline: none; }
-    .x-reply-box button { background: var(--x-blue); color: #fff; border: none; border-radius: 999px; padding: 6px 13px; font-size: 0.78rem; font-weight: 800; cursor: pointer; }
-
-
-    /* Account Profile Modal (X / Twitter style) */
-    .acct-clickable { cursor: pointer; }
-    .acct-clickable:active { opacity: 0.72; }
-    .acct-modal-sheet {
-      background: var(--x-bg);
-      color: var(--x-text);
-      width: 100%;
-      max-width: 540px;
-      border-radius: 18px 18px 0 0;
-      overflow: hidden;
-      max-height: 88vh;
-      overflow-y: auto;
-      padding-bottom: calc(20px + env(safe-area-inset-bottom));
-      box-shadow: 0 -8px 30px rgba(0,0,0,0.32);
-    }
-    .acct-banner {
-      height: 84px;
-      position: relative;
-      display: flex;
-      justify-content: flex-end;
-      padding: 12px;
-    }
-    .acct-profile-head {
-      padding: 0 16px 14px;
-      border-bottom: 1px solid var(--x-border);
-      position: relative;
-    }
-    .acct-avatar-lg {
-      width: 72px;
-      height: 72px;
-      border-radius: 50%;
-      border: 3px solid var(--x-bg);
-      margin-top: -36px;
-      margin-bottom: 8px;
-      overflow: hidden;
+    .brand-left {
       display: flex;
       align-items: center;
-      justify-content: center;
-      font-weight: 900;
-      font-size: 1.35rem;
-      color: #fff;
-      background: #003262;
-    }
-    .acct-avatar-lg img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .acct-bio { font-size: 0.86rem; color: var(--x-text); margin-top: 6px; line-height: 1.4; }
-    .acct-meta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; font-size: 0.78rem; color: var(--x-muted); }
-    .acct-meta-row strong { color: var(--x-text); }
-    .acct-week-tag {
-      display: inline-block;
-      font-size: 0.65rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--x-blue);
-      background: rgba(29, 155, 240, 0.12);
-      padding: 2px 7px;
-      border-radius: 999px;
-      margin-bottom: 4px;
-    }
-    .acct-empty {
-      padding: 28px 18px;
-      text-align: center;
-      font-size: 0.86rem;
-      color: var(--x-muted);
+      gap: 10px;
     }
 
-    /* Bottom Nav */
-    nav.bottom-nav {
-      position: fixed; bottom: 0; left: 0; right: 0;
-      background: #FFFFFF; border-top: 1px solid var(--border);
-      display: grid; grid-template-columns: repeat(5, 1fr);
-      padding: 6px 0 calc(6px + env(safe-area-inset-bottom)); z-index: 50;
+    .cal-crest {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--cal-blue), #004b91);
+      border: 1.5px solid var(--cal-gold);
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-style: italic;
+      color: var(--cal-gold);
+      font-size: 16px;
+      letter-spacing: -0.5px;
+      box-shadow: 0 4px 14px rgba(0, 50, 98, 0.6);
+      overflow: hidden;
     }
-    body.social-mode.x-dark nav.bottom-nav { background: #000000; border-top-color: #2F3336; }
-    nav.bottom-nav button {
-      background: none; border: none; display: flex; flex-direction: column;
-      align-items: center; gap: 3px; font-size: 0.64rem; font-weight: 700;
-      color: var(--muted); padding: 4px 0; cursor: pointer; position: relative;
+
+    .cal-crest img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
     }
-    nav.bottom-nav button svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 1.9; }
-    nav.bottom-nav button.active { color: var(--primary); }
-    body.social-mode.x-dark nav.bottom-nav button.active { color: #FFFFFF; }
-    nav.bottom-nav button.active::before {
-      content: ""; position: absolute; top: -6px; width: 34px; height: 3px;
-      background: var(--secondary); border-radius: 0 0 3px 3px;
+
+    .brand-title {
+      font-size: 19px;
+      font-weight: 900;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      line-height: 1.05;
     }
+
+    .brand-title span { color: var(--cal-gold); }
+
+    .brand-sub {
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+
+    .issue-select {
+      background: var(--surface-2);
+      color: var(--cal-gold);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      outline: none;
+    }
+
+    /* Scoreboard Ticker Strip */
+    .ticker-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: linear-gradient(90deg, var(--cal-blue-deep), #0b2545);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--cal-gold);
+      border-radius: 10px;
+      padding: 8px 12px;
+      margin-bottom: 12px;
+      font-size: 12px;
+    }
+
+    .ticker-badge {
+      background: var(--cal-gold);
+      color: #07101f;
+      font-weight: 900;
+      font-size: 10px;
+      padding: 2px 7px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      transform: skewX(-10deg);
+      display: inline-block;
+      margin-right: 6px;
+    }
+
+    /* Main Nav Tabs */
+    .main-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .tab-btn {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, var(--cal-blue), #004480);
+      color: #fff;
+      border-color: var(--cal-gold);
+      box-shadow: 0 4px 14px rgba(0, 50, 98, 0.55);
+    }
+
+    /* Filter Pills (X Feed) */
+    .filter-pills {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+      scrollbar-width: none;
+    }
+    .filter-pills::-webkit-scrollbar { display: none; }
+
+    .pill {
+      white-space: nowrap;
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .pill.active {
+      background: var(--cal-gold);
+      color: #07101f;
+      border-color: var(--cal-gold);
+    }
+
+    /* Articles Editorial Cards */
+    .article-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      margin-bottom: 16px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+      position: relative;
+    }
+
+    .article-hero-wrap {
+      position: relative;
+      background: linear-gradient(135deg, var(--cal-blue-deep), #142a4a);
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      border-bottom: 2px solid var(--cal-gold);
+    }
+
+    .article-hero-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Memorabilia Frame Corners */
+    .frame-corner {
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      border: 2.5px solid var(--cal-gold);
+      pointer-events: none;
+      z-index: 3;
+    }
+    .frame-tl { top: 8px; left: 8px; border-right: none; border-bottom: none; }
+    .frame-tr { top: 8px; right: 8px; border-left: none; border-bottom: none; }
+
+    .article-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(7, 13, 24, 0.92) 0%, rgba(7, 13, 24, 0.25) 55%, transparent 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 14px;
+      z-index: 2;
+    }
+
+    .article-kicker {
+      align-self: flex-start;
+      background: var(--cal-gold);
+      color: #07101f;
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 4px;
+      transform: skewX(-8deg);
+      margin-bottom: 6px;
+    }
+
+    .article-headline {
+      font-size: 20px;
+      font-weight: 900;
+      line-height: 1.15;
+      color: #fff;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
+    }
+
+    .article-body {
+      padding: 14px;
+    }
+
+    .article-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .writer-tag {
+      color: var(--cal-gold);
+      font-weight: 800;
+    }
+
+    .article-deck {
+      font-size: 14px;
+      color: #e2e8f0;
+      margin-bottom: 10px;
+    }
+
+    .article-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 10px;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 11px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* Social Post Cards */
+    .post-card {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 13px;
+      margin-bottom: 12px;
+      transition: border-color 0.15s ease;
+    }
+
+    .post-card.is-cal {
+      border-left: 3px solid var(--cal-gold);
+    }
+
+    .post-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--cal-blue), #1e3a8a);
+      border: 1.5px solid var(--border);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 13px;
+      color: var(--cal-gold);
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .post-name {
+      font-weight: 800;
+      font-size: 14px;
+      color: #fff;
+    }
+
+    .post-handle {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .post-text {
+      font-size: 14.5px;
+      color: #f1f5f9;
+      margin-bottom: 10px;
+      white-space: pre-line;
+    }
+
+    .post-img {
+      width: 100%;
+      border-radius: 10px;
+      border: 1px solid var(--border-subtle);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .card-slot svg {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      display: block;
+      margin-bottom: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .post-metrics {
+      display: flex;
+      gap: 16px;
+      font-size: 12px;
+      color: var(--muted);
+      padding-top: 6px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .hidden { display: none !important; }
   </style>
 </head>
 <body>
-  <header class="app-header">
-    <div class="brand">
-      <span class="brand-title" id="pub-name">The Berkeley Beat</span>
-      <span class="brand-sub" id="pub-sub">2026 Season</span>
+  <div class="app-shell">
+    <!-- Sticky Masthead -->
+    <header class="masthead">
+      <div class="brand-row">
+        <div class="brand-left">
+          <div class="cal-crest">
+            <img src="public/images/cal_logo.png" alt="Cal" onerror="this.remove(); this.parentElement.textContent='CAL';" />
+          </div>
+          <div>
+            <div class="brand-title">The Berkeley <span>Beat</span></div>
+            <div class="brand-sub" id="issue-subtitle">2026 Pac-12 Dynasty • OC Adrian Mercer</div>
+          </div>
+        </div>
+        <select id="issue-switcher" class="issue-select" aria-label="Select Issue"></select>
+      </div>
+    </header>
+
+    <!-- Live Ticker / Matchup Strip -->
+    <div class="ticker-strip" id="ticker-strip">
+      <div><span class="ticker-badge">CAL</span> <strong id="ticker-record">1–2 (0–1 Pac-12)</strong></div>
+      <div id="ticker-matchup" style="color: var(--cal-gold); font-weight: 800;">W3 vs. Arizona</div>
     </div>
-    <select id="issue-select" class="issue-select" aria-label="Select Issue"></select>
-  </header>
 
-  <main>
-    <section id="tab-home" class="tab-panel active"></section>
-    <section id="tab-feature" class="tab-panel"></section>
-    <section id="tab-desks" class="tab-panel"></section>
-    <section id="tab-stats" class="tab-panel"></section>
-    <section id="tab-social" class="tab-panel"></section>
-  </main>
+    <!-- Primary Tabs -->
+    <nav class="main-tabs">
+      <button id="tab-articles" class="tab-btn active" onclick="switchTab('articles')">Articles &amp; Covers</button>
+      <button id="tab-feed" class="tab-btn" onclick="switchTab('feed')">X / Twitter Feed</button>
+    </nav>
 
-  <!-- Player Profile Modal -->
-  <div id="player-modal" class="modal-backdrop" onclick="if(event.target===this) closePlayerModal()">
-    <div class="modal-sheet">
-      <div class="modal-hero" id="modal-hero"></div>
-      <div class="modal-body" id="modal-body"></div>
-    </div>
+    <!-- ARTICLES TAB -->
+    <section id="articles-view"></section>
+
+    <!-- X / TWITTER FEED TAB -->
+    <section id="feed-view" class="hidden">
+      <div class="filter-pills" id="filter-pills">
+        <button class="pill active" onclick="setFeedFilter('All', this)">For You</button>
+        <button class="pill" onclick="setFeedFilter('Cal', this)">Cal</button>
+        <button class="pill" onclick="setFeedFilter('Media', this)">Media</button>
+        <button class="pill" onclick="setFeedFilter('Recruiting', this)">Recruiting</button>
+        <button class="pill" onclick="setFeedFilter('Pac-12', this)">Pac-12</button>
+      </div>
+      <div id="feed-list"></div>
+    </section>
   </div>
-
-
-  <!-- Account Profile Modal -->
-  <div id="account-modal" class="modal-backdrop" onclick="if(event.target===this) closeAccountModal()">
-    <div class="acct-modal-sheet" id="account-modal-sheet"></div>
-  </div>
-
-  <nav class="bottom-nav" role="tablist">
-    <button class="active" data-tab="home">
-      <svg viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1v-9.5z"/></svg>
-      <span>Home</span>
-    </button>
-    <button data-tab="feature">
-      <svg viewBox="0 0 24 24"><path d="M5 4h14a1 1 0 011 1v14a1 1 0 01-1 1H5a1 1 0 01-1-1V5a1 1 0 011-1z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
-      <span>Feature</span>
-    </button>
-    <button data-tab="desks">
-      <svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 100-8 4 4 0 000 8z"/><path d="M4 20c0-3.5 3.6-6 8-6s8 2.5 8 6"/></svg>
-      <span>Desks</span>
-    </button>
-    <button data-tab="stats">
-      <svg viewBox="0 0 24 24"><path d="M6 20V10M12 20V4M18 20v-7"/></svg>
-      <span>Stats</span>
-    </button>
-    <button data-tab="social">
-      <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
-      <span>X / Feed</span>
-    </button>
-  </nav>
 
   <script>
-    let appData = null;
-    let currentIssue = null;
-    let activeDesk = 'All';
-    let statsSubTab = 'Roster';
-    let rosterFilter = 'All';
-    let socialTab = 'For You';
-    let liked = JSON.parse(localStorage.getItem('bb_v3_likes') || '{}');
-    let reposted = JSON.parse(localStorage.getItem('bb_v3_rts') || '{}');
-    let bookmarked = JSON.parse(localStorage.getItem('bb_v3_bookmarks') || '{}');
-    let expandedPosts = {};
-    let pollVotes = JSON.parse(localStorage.getItem('bb_v3_polls') || '{}');
-    let customPosts = JSON.parse(localStorage.getItem('bb_v3_posts') || '[]');
-    let customReplies = JSON.parse(localStorage.getItem('bb_v3_replies') || '{}');
-    let isDark = localStorage.getItem('bb_v3_dark') === '1';
+    // 3-line image path normalizer: forces public/images/filename.ext and hides broken images
+    const normalizeImgPath = (p) => (!p ? '' : 'public/images/' + String(p).replace(/^(\.?\/)?(public\/)?images\//i, '').replace(/^\/+/, ''));
+    const hideBrokenImg = (img) => { img.style.display = 'none'; if (img.parentElement && img.parentElement.classList.contains('avatar')) img.parentElement.textContent = (img.alt || '?').slice(0, 2).toUpperCase(); };
+    const safeImgTag = (src, alt, cls = '') => src ? `<img src="${normalizeImgPath(src)}" alt="${alt || ''}" class="${cls}" loading="lazy" onerror="hideBrokenImg(this)" />` : '';
 
-    if (isDark) document.body.classList.add('x-dark');
-
-    function getAcct(handle) {
-      return (appData.accounts && appData.accounts[handle]) || {
-        name: handle, handle, initials: handle.replace('@','').slice(0,2).toUpperCase(),
-        color: '#003262', verified: false, badge: ''
-      };
-    }
-
-    function renderPfp(acct, small = false) {
-      const cls = small ? 'pfp sm' : 'pfp';
-      if (acct.pfp) {
-        return `<div class="${cls}" style="background:${acct.color || '#003262'}"><img src="${acct.pfp}" alt="${acct.name}" onerror="this.remove();this.parentNode.textContent='${acct.initials}';" /></div>`;
-      }
-      return `<div class="${cls}" style="background:${acct.color || '#003262'};color:${acct.textColor || '#fff'}">${acct.initials}</div>`;
-    }
-
-    function renderBadge(acct) {
-      if (!acct.verified) return '';
-      return acct.badge === 'gold'
-        ? `<span class="v-gold" title="Official">✓</span>`
-        : `<span class="v-blue" title="Verified">✓</span>`;
-    }
-
-    function formatTweetText(txt) {
-      return (txt || '')
-        .replace(/(@\w+)/g, '<span class="mention">$1</span>')
-        .replace(/(#\w+)/g, '<span class="tag">$1</span>');
-    }
+    let appData = { accounts: {}, issues: [] };
+    let currentIssueIndex = 0;
+    let currentFilter = 'All';
 
     function switchTab(tab) {
-      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-      document.getElementById('tab-' + tab).classList.add('active');
-      document.querySelectorAll('nav.bottom-nav button').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
-      document.body.classList.toggle('social-mode', tab === 'social');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      const isArticles = tab === 'articles';
+      document.getElementById('articles-view').classList.toggle('hidden', !isArticles);
+      document.getElementById('feed-view').classList.toggle('hidden', isArticles);
+      document.getElementById('tab-articles').classList.toggle('active', isArticles);
+      document.getElementById('tab-feed').classList.toggle('active', !isArticles);
     }
 
-    function setStatsSubTab(t) { statsSubTab = t; renderStats(currentIssue); }
-    function setRosterFilter(f) { rosterFilter = f; renderStats(currentIssue); }
-
-    function openPlayerModal(idx) {
-      const p = (appData.roster || [])[idx];
-      if (!p) return;
-      const initials = p.name.split(' ').map(w => w[0]).join('').slice(0, 2).toUpperCase();
-      document.getElementById('modal-hero').innerHTML = `
-        <button class="modal-close" onclick="closePlayerModal()" aria-label="Close">×</button>
-        <div class="modal-avatar">
-          ${p.photo ? `<img src="${p.photo}" alt="${p.name}" onerror="this.remove();this.parentNode.textContent='${initials}';" />` : initials}
-        </div>
-        <div style="flex:1;min-width:0;padding-right:28px;">
-          <div style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--secondary);font-weight:800;">
-            ${p.pos}${p.num && p.num !== '—' ? ' • #' + p.num : ''} • ${p.cls || '—'}
-          </div>
-          <div style="font-family:Georgia,serif;font-size:1.3rem;font-weight:700;line-height:1.15;">${p.name}</div>
-          <div style="font-size:0.78rem;opacity:0.9;margin-top:2px;">${p.role || ''}</div>
-        </div>
-      `;
-      const logRows = (p.gameLog || []).map(g => `
-        <div style="display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid var(--border);font-size:0.8rem;">
-          <div style="font-weight:800;color:var(--primary);min-width:86px;">${g.wk} ${g.opp}</div>
-          <div style="flex:1;color:var(--text);text-align:right;">${g.line}</div>
-        </div>
-      `).join('');
-      document.getElementById('modal-body').innerHTML = `
-        <div class="stat-grid" style="margin-top:0;margin-bottom:10px;">
-          <div class="stat-box">
-            <div class="stat-label">OVR / Archetype</div>
-            <div class="stat-val">${p.ovr || '—'}</div>
-            <div class="stat-note">${p.archetype || p.role || ''}</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-label">Physicals & Origin</div>
-            <div class="stat-val" style="font-size:1.0rem;">${p.height || '—'} / ${p.weight || '—'}</div>
-            <div class="stat-note">${p.hometown || 'Hometown not logged'}</div>
-          </div>
-        </div>
-        ${p.stars ? `<div class="modal-box"><div class="modal-label">Status / Accolades</div><div style="font-size:0.86rem;font-weight:700;color:var(--primary);">${p.stars}</div></div>` : ''}
-        ${p.bio ? `<div class="modal-box"><div class="modal-label">Player Bio</div><div style="font-size:0.84rem;color:var(--text);">${p.bio}</div></div>` : ''}
-        <div class="modal-box">
-          <div class="modal-label">Key Ratings</div>
-          <div style="font-size:0.84rem;font-weight:700;color:var(--primary);">${p.key || '—'}</div>
-        </div>
-        <div class="modal-box">
-          <div class="modal-label">2026 Season Totals</div>
-          <div style="font-size:0.88rem;font-weight:700;color:var(--text);">${p.seasonTotals || p.stats || 'No recorded stats yet.'}</div>
-          ${p.advanced && p.advanced !== '—' ? `<div style="font-size:0.78rem;color:var(--muted);margin-top:4px;"><strong>Advanced:</strong> ${p.advanced}</div>` : ''}
-        </div>
-        ${logRows ? `<div class="modal-box"><div class="modal-label">Game-by-Game Log</div>${logRows}</div>` : ''}
-      `;
-      document.getElementById('player-modal').classList.add('open');
+    function setFeedFilter(filter, btn) {
+      currentFilter = filter;
+      document.querySelectorAll('#filter-pills .pill').forEach(p => p.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      renderFeed(appData.issues[currentIssueIndex]);
     }
 
+    // Deterministic SVG card renderer (zero AI image bloat)
+    function renderCard(card) {
+      if (!card || !card.type) return '';
+      if (card.type === 'final_score') {
+        return `<svg viewBox="0 0 600 170" xmlns="http://www.w3.org/2000/svg">
+          <rect width="600" height="170" fill="#001f3f"/>
+          <rect y="0" width="600" height="6" fill="#FDB515"/>
+          <text x="24" y="34" fill="#FDB515" font-family="sans-serif" font-size="13" font-weight="900" letter-spacing="1.5">${card.label || 'FINAL SCORE'}</text>
+          <text x="576" y="34" text-anchor="end" fill="#94a3b8" font-family="sans-serif" font-size="12" font-weight="700">${card.venue || ''}</text>
+          <text x="24" y="88" fill="#ffffff" font-family="sans-serif" font-size="28" font-weight="900">${card.awayTeam || 'AWAY'}</text>
+          <text x="576" y="88" text-anchor="end" fill="#cbd5e1" font-family="sans-serif" font-size="32" font-weight="900">${card.awayScore ?? '-'}</text>
+          <line x1="24" y1="106" x2="576" y2="106" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+          <text x="24" y="144" fill="#FDB515" font-family="sans-serif" font-size="28" font-weight="900">${card.homeTeam || 'CALIFORNIA'}</text>
+          <text x="576" y="144" text-anchor="end" fill="#FDB515" font-family="sans-serif" font-size="32" font-weight="900">${card.homeScore ?? '-'}</text>
+        </svg>`;
+      }
+      if (card.type === 'h2h_comparison') {
+        const rows = (card.rows || []).map((r, i) => {
+          const y = 68 + i * 28;
+          return `<text x="24" y="${y}" fill="#ffffff" font-family="sans-serif" font-size="15" font-weight="800">${r.left}</text>
+                  <text x="300" y="${y}" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="12" font-weight="700">${r.stat}</text>
+                  <text x="576" y="${y}" text-anchor="end" fill="#FDB515" font-family="sans-serif" font-size="15" font-weight="800">${r.right}</text>`;
+        }).join('');
+        const h = Math.max(150, 74 + (card.rows || []).length * 28);
+        return `<svg viewBox="0 0 600 ${h}" xmlns="http://www.w3.org/2000/svg">
+          <rect width="600" height="${h}" fill="#0b1526"/>
+          <rect y="0" width="600" height="5" fill="#FDB515"/>
+          <text x="24" y="34" fill="#FDB515" font-family="sans-serif" font-size="13" font-weight="900">${card.title || 'HEAD-TO-HEAD'}</text>
+          ${rows}
+        </svg>`;
+      }
+      if (card.type === 'quote_receipt') {
+        return `<svg viewBox="0 0 600 155" xmlns="http://www.w3.org/2000/svg">
+          <rect width="600" height="155" fill="#0f172a"/>
+          <rect x="0" y="0" width="8" height="155" fill="#FDB515"/>
+          <text x="28" y="34" fill="#FDB515" font-family="sans-serif" font-size="12" font-weight="900" letter-spacing="1">${card.context || 'PRESS CONFERENCE RECEIPT'}</text>
+          <text x="28" y="72" fill="#f8fafc" font-family="sans-serif" font-size="16" font-weight="600">"${(card.quote || '').slice(0, 68)}"</text>
+          <text x="28" y="96" fill="#f8fafc" font-family="sans-serif" font-size="16" font-weight="600">${(card.quote || '').slice(68, 136)}</text>
+          <text x="28" y="132" fill="#94a3b8" font-family="sans-serif" font-size="13" font-weight="700">— ${card.speaker || 'OC Adrian Mercer'}</text>
+        </svg>`;
+      }
+      if (card.type === 'standings') {
+        const rows = (card.rows || []).map((r, i) => {
+          const y = 66 + i * 24;
+          return `<text x="24" y="${y}" fill="${r.highlight ? '#FDB515' : '#ffffff'}" font-family="sans-serif" font-size="13" font-weight="${r.highlight ? '900' : '600'}">${r.rank}. ${r.team}</text>
+                  <text x="576" y="${y}" text-anchor="end" fill="${r.highlight ? '#FDB515' : '#cbd5e1'}" font-family="sans-serif" font-size="13" font-weight="700">${r.record}</text>`;
+        }).join('');
+        const h = Math.max(150, 74 + (card.rows || []).length * 24);
+        return `<svg viewBox="0 0 600 ${h}" xmlns="http://www.w3.org/2000/svg">
+          <rect width="600" height="${h}" fill="#001f3f"/>
+          <rect y="0" width="600" height="5" fill="#FDB515"/>
+          <text x="24" y="34" fill="#FDB515" font-family="sans-serif" font-size="13" font-weight="900">${card.title || 'PAC-12 STANDINGS'}</text>
+          ${rows}
+        </svg>`;
+      }
+      return '';
+    }
 
-    function openAccountModal(handle) {
-      if (!appData) return;
-      const a = getAcct(handle);
-      const sheet = document.getElementById('account-modal-sheet');
-      const bannerColor = a.color || '#003262';
-      const avatarInner = a.pfp
-        ? `<img src="${a.pfp}" alt="${a.name}" onerror="this.remove();this.parentNode.textContent='${a.initials}';" />`
-        : `${a.initials}`;
-
-      // Collect all posts by this handle across customPosts and every issue in appData.issues
-      const collected = [];
-      (customPosts || []).forEach(p => {
-        if (p.handle === handle) {
-          collected.push({ ...p, _week: 'Composed' });
-        }
-      });
-      (appData.issues || []).forEach(iss => {
-        (iss.socialPosts || []).forEach(p => {
-          if (p.handle === handle) {
-            collected.push({ ...p, _week: iss.week || iss.id });
-          }
-        });
-      });
-
-      const postsHtml = collected.length ? collected.map(post => `
-        <article class="x-tweet" style="border-bottom:1px solid var(--x-border);">
-          ${renderPfp(a)}
-          <div class="x-tweet-col">
-            <div class="acct-week-tag">${post._week}</div>
-            <div class="x-head">
-              <span class="x-name">${a.name}</span>
-              ${renderBadge(a)}
-              <span class="x-handle">${a.handle}</span>
-              <span class="x-time">· ${post.time || ''}</span>
+    // Compact Articles Tab renderer
+    function renderArticles(issue) {
+      const container = document.getElementById('articles-view');
+      const articles = (issue && issue.articles) || [];
+      if (!articles.length) {
+        container.innerHTML = `<div class="post-card" style="text-align:center;color:var(--muted);">No feature articles published for this issue yet.</div>`;
+        return;
+      }
+      container.innerHTML = articles.map(a => `
+        <article class="article-card">
+          <div class="article-hero-wrap">
+            <span class="frame-corner frame-tl"></span>
+            <span class="frame-corner frame-tr"></span>
+            ${safeImgTag(a.heroImage, a.headline)}
+            <div class="article-overlay">
+              <span class="article-kicker">${a.kicker || 'CAL FEATURE'}</span>
+              <h2 class="article-headline">${a.headline}</h2>
             </div>
-            <div class="x-text">${formatTweetText(post.text)}${post.moreText ? '\n\n' + formatTweetText(post.moreText) : ''}</div>
-            ${post.image ? `<div class="x-media"><img src="${post.image}" alt="${post.imageCaption || 'Post attachment'}" onerror="this.closest('.x-media').style.display='none';" />${post.imageCaption ? `<div class="x-media-caption">${post.imageCaption}</div>` : ''}</div>` : ''}
-            ${post.graphic ? `<div class="x-graphic"><div class="x-graphic-kicker">${post.graphic.kicker}</div><div class="x-graphic-title">${post.graphic.headline}</div><div class="x-graphic-sub">${post.graphic.sub}</div></div>` : ''}
-            <div style="display:flex;gap:14px;font-size:0.74rem;color:var(--x-muted);margin-top:6px;">
-              <span>💬 ${(post.replies || []).length + (customReplies[post.id] || []).length}</span>
-              <span>🔁 ${post.reposts || 0}</span>
-              <span>❤️ ${post.likes || 0}</span>
-              <span>📊 ${post.views || '1.4K'}</span>
+          </div>
+          <div class="article-body">
+            <div class="article-meta">
+              <span class="writer-tag">${a.author || '@TheBerkeleyBeat'}</span>
+              <span>${a.readTime || '3 min read'}</span>
+            </div>
+            <p class="article-deck">${a.deck || ''}</p>
+            <div class="article-footer">
+              <span>${a.tag || 'The Berkeley Beat'}</span>
+              <span>${a.date || ''}</span>
             </div>
           </div>
         </article>
-      `).join('') : `<div class="acct-empty">No archived posts yet for <strong>${a.handle}</strong> in the current issues.<br/>Past &amp; future tweets will appear here automatically.</div>`;
-
-      sheet.innerHTML = `
-        <div class="acct-banner" style="background:linear-gradient(135deg, ${bannerColor}, #0F172A);">
-          <button class="modal-close" style="position:static;" onclick="closeAccountModal()" aria-label="Close">×</button>
-        </div>
-        <div class="acct-profile-head">
-          <div class="acct-avatar-lg" style="background:${bannerColor};color:${a.textColor || '#fff'}">${avatarInner}</div>
-          <div class="x-head" style="gap:5px;">
-            <span class="x-name" style="font-size:1.12rem;">${a.name}</span>
-            ${renderBadge(a)}
-          </div>
-          <div class="x-handle" style="font-size:0.86rem;">${a.handle}${a.outlet ? ' • ' + a.outlet : ''}</div>
-          ${a.lore ? `<div class="acct-bio">${a.lore}</div>` : ''}
-          <div class="acct-meta-row">
-            <span><strong>${collected.length}</strong> ${collected.length === 1 ? 'Post' : 'Posts'}</span>
-            ${a.style ? `<span>${a.style}</span>` : ''}
-          </div>
-        </div>
-        <div>
-          <div style="padding:10px 14px;border-bottom:1px solid var(--x-border);font-size:0.78rem;font-weight:800;color:var(--x-text);">Posts &amp; Archive</div>
-          ${postsHtml}
-        </div>
-      `;
-      document.getElementById('account-modal').classList.add('open');
+      `).join('');
     }
 
-    function closeAccountModal() {
-      document.getElementById('account-modal').classList.remove('open');
-    }
-
-    function closePlayerModal() {
-      document.getElementById('player-modal').classList.remove('open');
-    }
-
-    function toggleDark() {
-      isDark = !isDark;
-      document.body.classList.toggle('x-dark', isDark);
-      localStorage.setItem('bb_v3_dark', isDark ? '1' : '0');
-      renderSocial(currentIssue);
-    }
-
-    function toggleLike(id) { liked[id] = !liked[id]; localStorage.setItem('bb_v3_likes', JSON.stringify(liked)); renderSocial(currentIssue); }
-    function toggleRepost(id) { reposted[id] = !reposted[id]; localStorage.setItem('bb_v3_rts', JSON.stringify(reposted)); renderSocial(currentIssue); }
-    function toggleBookmark(id) { bookmarked[id] = !bookmarked[id]; localStorage.setItem('bb_v3_bookmarks', JSON.stringify(bookmarked)); renderSocial(currentIssue); }
-    function toggleExpand(id) { expandedPosts[id] = !expandedPosts[id]; renderSocial(currentIssue); }
-    function votePoll(postId, idx) { pollVotes[postId] = idx; localStorage.setItem('bb_v3_polls', JSON.stringify(pollVotes)); renderSocial(currentIssue); }
-
-    function postAsMercer() {
-      const box = document.getElementById('mercer-composer');
-      const text = (box.value || '').trim();
-      if (!text) return;
-      const id = 'mercer-' + Date.now();
-      const autoReplies = [
-        { handle: '@NinaTorresCFB', time: 'Just now', text: 'Coach, how much of that focus carries straight into Arizona week?' },
-        { handle: '@OskiAfterDark', time: 'Just now', text: 'Say less Coach. Keep calling the shots and let JKS cook.' },
-        { handle: '@BerkeleyBlues', time: 'Just now', text: 'Love the message. Just want to see clean red-zone execution against a Pac-12 defense.' }
-      ];
-      customPosts.unshift({ id, handle: '@CoachMercer_Cal', time: 'Just now', postedFrom: 'X for iPhone', group: 'Cal', text, likes: 124, reposts: 18, views: '2.1K', replies: autoReplies });
-      localStorage.setItem('bb_v3_posts', JSON.stringify(customPosts));
-      box.value = '';
-      renderSocial(currentIssue);
-    }
-
-    function addReply(postId) {
-      const inp = document.getElementById('ri-' + postId);
-      const text = (inp.value || '').trim();
-      if (!text) return;
-      if (!customReplies[postId]) customReplies[postId] = [];
-      customReplies[postId].push({ handle: '@CoachMercer_Cal', time: 'Just now', text });
-      localStorage.setItem('bb_v3_replies', JSON.stringify(customReplies));
-      renderSocial(currentIssue);
-    }
-
-    function setDesk(d) { activeDesk = d; renderDesks(); }
-    function setSocialTab(t) { socialTab = t; renderSocial(currentIssue); }
-
-    function renderHome(issue) {
-      document.getElementById('tab-home').innerHTML = `
-        <div class="scoreboard">
-          <div class="sb-grid">
-            <div><div class="sb-team">${issue.game.homeTeam}</div><div class="sb-score">${issue.game.homeScore}</div></div>
-            <div class="sb-final">${issue.game.result === 'P' ? 'Preview' : 'Final'}</div>
-            <div><div class="sb-team">${issue.game.opponent}</div><div class="sb-score">${issue.game.awayScore}</div></div>
-          </div>
-          <div class="sb-loc">${issue.game.location}</div>
-        </div>
-        <div class="card card-pad">
-          <div class="kicker">${issue.week} / ${issue.date}</div>
-          <h1 class="headline">${issue.headline}</h1>
-          <p class="subheadline">${issue.subheadline}</p>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button class="btn" onclick="switchTab('feature')">Read Feature →</button>
-            <button class="btn btn-ghost" onclick="switchTab('stats')">Roster & Stats Hub</button>
-            <button class="btn btn-ghost" onclick="switchTab('social')">X / Feed</button>
-          </div>
-        </div>
-        <div class="card card-pad">
-          <div class="kicker">Spotlight</div>
-          <div style="font-family:Georgia,serif;font-weight:700;font-size:1.22rem;color:var(--primary);">${issue.featuredPlayer.number !== 'V2.0' ? '#' + issue.featuredPlayer.number + ' ' : ''}${issue.featuredPlayer.name}</div>
-          <div class="stat-grid">
-            ${issue.featuredPlayer.stats.map(s => `<div class="stat-box"><div class="stat-label">${s.label}</div><div class="stat-val">${s.value}</div><div class="stat-note">${s.note}</div></div>`).join('')}
-          </div>
-        </div>
-      `;
-    }
-
-    function renderFeature(issue) {
-      const stories = appData.storylineTracker || [];
-      document.getElementById('tab-feature').innerHTML = `
-        <div class="card">
-          <div class="cover-wrap">
-            <img src="${issue.coverImage}" alt="${issue.headline}" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
-            <div class="cover-fallback" style="display:none;">Upload cover image at:<br /><strong>${issue.coverImage}</strong></div>
-          </div>
-          <div class="card-pad article">
-            <div class="kicker">${issue.week} / ${issue.date}</div>
-            <h1 class="headline">${issue.headline}</h1>
-            <p class="subheadline">${issue.subheadline}</p>
-            <div class="byline">By <strong>${issue.byline}</strong> • ${issue.outlet}</div>
-            ${issue.articleParagraphs.map((p, idx) => idx === 1
-              ? `<p>${p}</p><blockquote class="pull-quote">“${issue.pullQuote}”<cite>— ${issue.pullQuoteAttribution}</cite></blockquote>`
-              : `<p>${p}</p>`).join('')}
-          </div>
-        </div>
-        ${stories.length ? `
-          <div class="card">
-            <div class="card-pad" style="border-bottom:1px solid var(--border);">
-              <div class="kicker">Continuity & Accountability</div>
-              <h2 class="section-title">Active Storyline Receipts</h2>
-            </div>
-            ${stories.map(st => `
-              <div class="story-card">
-                <div class="story-head">
-                  <span class="story-title">${st.title}</span>
-                  <span class="status-pill">${st.status}</span>
-                </div>
-                <div style="font-size:0.72rem;color:var(--muted);">Origin: ${st.origin}</div>
-                <div class="story-receipt">${st.receipt}</div>
-                <div class="story-curr"><strong>Current:</strong> ${st.current}</div>
-              </div>
-            `).join('')}
-          </div>
-        ` : ''}
-      `;
-    }
-
-    function renderDesks() {
-      const list = Object.values(appData.accounts || {});
-      const desks = ['All', 'Media', 'Cal', 'Pac-12', 'Rivals', 'National'];
-      const filtered = activeDesk === 'All' ? list : list.filter(a => a.group === activeDesk);
-      document.getElementById('tab-desks').innerHTML = `
-        <div style="margin-bottom:8px;">
-          <div class="kicker">Account Directory & Lore</div>
-          <h2 class="section-title">Desks, Analysts & Fanbases</h2>
-        </div>
-        <div class="chip-row">${desks.map(d => `<button class="chip ${activeDesk === d ? 'active' : ''}" onclick="setDesk('${d}')">${d}</button>`).join('')}</div>
-        <div class="card">
-          ${filtered.map(a => `
-            <div class="writer-card acct-clickable" onclick="openAccountModal('${a.handle}')">
-              ${renderPfp(a)}
-              <div style="flex:1;min-width:0;">
-                <div class="writer-name">${a.name} ${renderBadge(a)} <span class="pill">${a.group}</span></div>
-                <div class="writer-outlet">${a.handle}${a.outlet ? ' • ' + a.outlet : ''}</div>
-                <div class="writer-bio">${a.lore || ''}</div>
-              </div>
-            </div>
-          `).join('')}
-        </div>
-      `;
-    }
-
-    function renderStats(issue) {
-      const subTabs = ['Roster', 'Schedule', 'Recruiting', 'Records', 'Overview'];
-      const roster = appData.roster || [];
-      const schedule = appData.schedule || [];
-      const recruiting = appData.recruitingBoard || [];
-      const records = appData.records || [];
-
-      let content = '';
-      if (statsSubTab === 'Roster') {
-        const groups = ['All', 'QB', 'HB', 'WR', 'TE', 'OL', 'DEF'];
-        const filtered = roster.map((p, idx) => ({ p, idx })).filter(({ p }) => {
-          if (rosterFilter === 'All') return true;
-          if (rosterFilter === 'OL') return ['LT','LG','C','RG','RT'].includes(p.pos);
-          if (rosterFilter === 'DEF') return ['DT','DE','MIKE','SAM','WILL','DB','CB','S'].includes(p.pos);
-          return p.pos === rosterFilter;
-        });
-        content = `
-          <div class="chip-row">
-            ${groups.map(g => `<button class="chip ${rosterFilter === g ? 'active' : ''}" onclick="setRosterFilter('${g}')">${g}</button>`).join('')}
-          </div>
-          <div class="card">
-            <div class="card-pad" style="border-bottom:1px solid var(--border);padding:12px 14px;">
-              <div class="kicker">Tap any player for full profile</div>
-              <div style="font-size:0.84rem;color:var(--muted);">Showing ${filtered.length} of ${roster.length} logged players</div>
-            </div>
-            ${filtered.map(({ p, idx }) => `
-              <div class="data-row clickable" onclick="openPlayerModal(${idx})">
-                <div class="row-main">
-                  <div class="row-title">${p.name} <span class="pill">${p.pos}</span> ${p.num && p.num !== '—' ? `<span style="font-size:0.74rem;color:var(--muted);">#${p.num}</span>` : ''}</div>
-                  <div class="row-sub">${p.cls || ''} • ${p.role || ''}</div>
-                  ${(p.seasonTotals || p.stats) && (p.seasonTotals || p.stats) !== '—' ? `<div style="font-size:0.74rem;color:var(--primary);font-weight:700;margin-top:2px;">${p.seasonTotals || p.stats}</div>` : ''}
-                </div>
-                <div class="row-right">
-                  <div class="ovr-badge">${p.ovr || '—'}</div>
-                </div>
-              </div>
-            `).join('')}
-          </div>
-        `;
-      } else if (statsSubTab === 'Schedule') {
-        content = `
-          <div class="card">
-            ${schedule.map(g => {
-              const cls = g.result === 'W' ? 'win' : g.result === 'L' ? 'loss' : g.result === 'NEXT' ? 'next' : '';
-              return `
-                <div class="data-row">
-                  <div class="row-main">
-                    <div class="row-title">Week ${g.week}: ${g.opponent}</div>
-                    <div class="row-sub">${g.loc}${g.record && g.record !== '—' ? ' • ' + g.record : ''}</div>
-                  </div>
-                  <div class="row-right">
-                    <span class="status-pill ${cls}">${g.result !== '—' ? g.result + ' ' : ''}${g.score}</span>
-                  </div>
-                </div>
-              `;
-            }).join('')}
-          </div>
-        `;
-      } else if (statsSubTab === 'Recruiting') {
-        content = `
-          <div class="card">
-            ${recruiting.map(r => `
-              <div class="data-row">
-                <div class="row-main">
-                  <div class="row-title">${r.name} <span class="pill">${r.stars} ${r.pos}</span></div>
-                  <div class="row-sub"><strong>${r.calRank}</strong></div>
-                  <div style="font-size:0.74rem;color:var(--muted);margin-top:2px;">${r.notes}</div>
-                </div>
-                <div class="row-right">
-                  <span class="status-pill ${r.status === 'COMMITTED' ? 'win' : r.status === 'TOP 5' ? 'next' : ''}">${r.status}</span>
-                </div>
-              </div>
-            `).join('')}
-          </div>
-        `;
-      } else if (statsSubTab === 'Records') {
-        content = `
-          <div class="card">
-            ${records.map(rc => `
-              <div class="data-row">
-                <div class="row-main">
-                  <div class="row-title">${rc.scope} ${rc.metric}</div>
-                  <div class="row-sub">Record: ${rc.holder} (${rc.value})</div>
-                </div>
-                <div class="row-right">
-                  <span style="font-size:0.78rem;font-weight:800;color:var(--primary);">${rc.current}</span>
-                </div>
-              </div>
-            `).join('')}
-          </div>
-        `;
-      } else {
-        const tp = appData.teamProfile;
-        content = `
-          ${tp ? `
-            <div class="card">
-              <div style="background:linear-gradient(135deg,#002347,#003262);color:#fff;padding:16px;border-bottom:3px solid var(--secondary);">
-                <div style="font-size:0.65rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--secondary);font-weight:800;">${tp.conference} • ${tp.rank} • ${tp.prestige}</div>
-                <div style="font-family:Georgia,serif;font-size:1.35rem;font-weight:700;margin:2px 0;">${tp.school}</div>
-                <div style="font-size:0.84rem;opacity:0.92;">${tp.record} • ${tp.headCoach}</div>
-                <div style="font-size:0.76rem;color:#CBD5E1;margin-top:4px;">${tp.scheme} • OVR ${tp.ratings.OVR} / OFF ${tp.ratings.OFF} / DEF ${tp.ratings.DEF}</div>
-              </div>
-              <div class="card-pad">
-                <div class="kicker">2026 Team Season Stats</div>
-                <div class="stat-grid">
-                  ${tp.seasonStats.map(s => `<div class="stat-box"><div class="stat-label">${s.label}</div><div class="stat-val">${s.value}</div><div class="stat-note">${s.note}</div></div>`).join('')}
-                </div>
-              </div>
-            </div>
-          ` : ''}
-          <div class="card card-pad">
-            <div class="kicker">${issue.week} Spotlight</div>
-            <h2 class="section-title">${issue.featuredPlayer.name}</h2>
-            <div class="stat-grid">
-              ${issue.featuredPlayer.stats.map(s => `<div class="stat-box"><div class="stat-label">${s.label}</div><div class="stat-val">${s.value}</div><div class="stat-note">${s.note}</div></div>`).join('')}
-            </div>
-          </div>
-        `;
+    function renderFeed(issue) {
+      const container = document.getElementById('feed-list');
+      const posts = ((issue && issue.socialPosts) || []).filter(p =>
+        currentFilter === 'All' || (p.category || 'Cal') === currentFilter
+      );
+      if (!posts.length) {
+        container.innerHTML = `<div class="post-card" style="text-align:center;color:var(--muted);">No posts in "${currentFilter}" yet.</div>`;
+        return;
       }
-
-      document.getElementById('tab-stats').innerHTML = `
-        <div style="margin-bottom:8px;">
-          <div class="kicker">Consolidated Dynasty Hub</div>
-          <h2 class="section-title">Roster, Schedule & Tracker</h2>
-        </div>
-        <div class="chip-row">
-          ${subTabs.map(t => `<button class="chip ${statsSubTab === t ? 'active' : ''}" onclick="setStatsSubTab('${t}')">${t}</button>`).join('')}
-        </div>
-        ${content}
-      `;
-    }
-
-    function renderSocial(issue) {
-      const mercer = getAcct('@CoachMercer_Cal');
-      const basePosts = issue.socialPosts || [];
-      const allPosts = [...customPosts, ...basePosts];
-      const filtered = socialTab === 'For You'
-        ? allPosts
-        : allPosts.filter(p => (p.group || getAcct(p.handle).group) === socialTab);
-
-      document.getElementById('tab-social').innerHTML = `
-        <div class="x-shell">
-          <div class="x-topbar">
-            <div class="x-tabs">
-              ${['For You', 'Cal', 'Rivals', 'Pac-12', 'Media', 'National'].map(t =>
-                `<button class="x-tab ${socialTab === t ? 'active' : ''}" onclick="setSocialTab('${t}')">${t}</button>`
-              ).join('')}
-            </div>
-            <button class="theme-btn" onclick="toggleDark()" title="Toggle Dark Mode">${isDark ? '☀️' : '🌙'}</button>
-          </div>
-          <div class="x-trending">
-            ${(issue.trending || []).map(tr => `
-              <div class="trend-item">
-                <div class="trend-cat">${tr.cat}</div>
-                <div class="trend-topic">${tr.topic}</div>
-                <div class="trend-vol">${tr.vol}</div>
-              </div>
-            `).join('')}
-          </div>
-          <div class="x-composer">
-            ${renderPfp(mercer)}
-            <div class="x-composer-body">
-              <textarea id="mercer-composer" placeholder="What's happening, Coach? (Tweet as @CoachMercer_Cal)"></textarea>
-              <div class="x-composer-foot">
-                <span style="font-size:0.74rem;color:var(--x-muted);">${mercer.handle} • Auto-replies enabled</span>
-                <button class="x-post-btn" onclick="postAsMercer()">Post</button>
+      container.innerHTML = posts.map(p => {
+        const acct = (appData.accounts && appData.accounts[p.handle]) || {};
+        const name = acct.name || p.name || p.handle;
+        const avatar = acct.avatar ? safeImgTag(acct.avatar, name) : (name || '?').slice(0, 2).toUpperCase();
+        return `
+          <div class="post-card ${p.category === 'Cal' ? 'is-cal' : ''}">
+            <div class="post-head">
+              <div class="avatar">${avatar}</div>
+              <div>
+                <div class="post-name">${name}</div>
+                <div class="post-handle">${p.handle} • ${p.time || 'Just now'}</div>
               </div>
             </div>
+            <div class="post-text">${p.text || ''}</div>
+            ${p.image ? safeImgTag(p.image, p.handle, 'post-img') : ''}
+            ${p.card ? `<div class="card-slot">${renderCard(p.card)}</div>` : ''}
+            <div class="post-metrics">
+              <span>💬 ${p.replies ?? 12}</span>
+              <span>🔁 ${p.reposts ?? 34}</span>
+              <span>❤️ ${p.likes ?? 210}</span>
+              <span>👁 ${p.views || '4.2K'}</span>
+            </div>
           </div>
-          <div>
-            ${filtered.map(post => {
-              const a = getAcct(post.handle);
-              const isLiked = !!liked[post.id];
-              const isRt = !!reposted[post.id];
-              const isSaved = !!bookmarked[post.id];
-              const isExpanded = !!expandedPosts[post.id];
-              const replies = [...(post.replies || []), ...(customReplies[post.id] || [])];
-              const voted = pollVotes[post.id];
-              const hasMore = !!post.moreText;
-              const bodyText = hasMore && isExpanded ? `${post.text}\n\n${post.moreText}` : post.text;
-              return `
-                <article class="x-tweet">
-                  <div class="acct-clickable" onclick="openAccountModal('${a.handle}')">${renderPfp(a)}</div>
-                  <div class="x-tweet-col">
-                    <div class="x-head acct-clickable" onclick="openAccountModal('${a.handle}')">
-                      <span class="x-name">${a.name}</span>
-                      ${renderBadge(a)}
-                      <span class="x-handle">${a.handle}</span>
-                      <span class="x-time">· ${post.time || '2h'}</span>
-                    </div>
-                    <div class="x-text">${formatTweetText(bodyText)}</div>
-                    ${hasMore ? `<button class="x-show-more" onclick="toggleExpand('${post.id}')">${isExpanded ? 'Show less' : 'Show more'}</button>` : ''}
-                    ${post.image ? `<div class="x-media"><img src="${post.image}" alt="${post.imageCaption || 'Post attachment'}" onerror="this.closest('.x-media').style.display='none';" />${post.imageCaption ? `<div class="x-media-caption">${post.imageCaption}</div>` : ''}</div>` : ''}
-                    ${post.graphic ? `<div class="x-graphic"><div class="x-graphic-kicker">${post.graphic.kicker}</div><div class="x-graphic-title">${post.graphic.headline}</div><div class="x-graphic-sub">${post.graphic.sub}</div></div>` : ''}
-                    ${post.quote ? (() => { const qa = getAcct(post.quote.handle); return `<div class="x-quote"><div class="x-head">${renderPfp(qa, true)}<span class="x-name" style="font-size:0.82rem;">${qa.name}</span>${renderBadge(qa)}<span class="x-handle" style="font-size:0.76rem;">${qa.handle}</span></div><div class="x-quote-text">${formatTweetText(post.quote.text)}</div></div>`; })() : ''}
-                    ${post.poll ? `<div class="x-poll">${post.poll.options.map((opt, idx) => `<button class="poll-opt ${voted !== undefined ? 'voted' : ''}" onclick="votePoll('${post.id}', ${idx})">${voted !== undefined ? `<div class="poll-bar" style="width:${opt.pct}%"></div>` : ''}<span>${opt.label}${voted === idx ? ' ✓' : ''}</span>${voted !== undefined ? `<span>${opt.pct}%</span>` : ''}</button>`).join('')}<div class="poll-meta">${post.poll.votes}</div></div>` : ''}
-                    ${(post.postedFrom || post.fullDate) ? `<div class="x-posted-from">${post.fullDate ? `<span>${post.fullDate}</span>` : ''}${(post.postedFrom && post.fullDate) ? '<span>·</span>' : ''}${post.postedFrom ? `<span>${post.postedFrom}</span>` : ''}</div>` : ''}
-                    <div class="x-actions">
-                      <button class="x-act"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>${replies.length}</button>
-                      <button class="x-act ${isRt ? 'reposted' : ''}" onclick="toggleRepost('${post.id}')"><svg viewBox="0 0 24 24"><path d="M17 1l4 4-4 4M3 11V9a4 4 0 014-4h14M7 23l-4-4 4-4M21 13v2a4 4 0 01-4 4H3"/></svg>${(post.reposts || 0) + (isRt ? 1 : 0)}</button>
-                      <button class="x-act ${isLiked ? 'liked' : ''}" onclick="toggleLike('${post.id}')"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>${(post.likes || 0) + (isLiked ? 1 : 0)}</button>
-                      <span class="x-act"><svg viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>${post.views || '1.4K'}</span>
-                      <button class="x-act ${isSaved ? 'bookmarked' : ''}" onclick="toggleBookmark('${post.id}')" title="Bookmark"><svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 012-2h10a2 2 0 012 2z"/></svg></button>
-                    </div>
-                    ${replies.length ? `<div class="x-replies">${replies.map(r => { const ra = getAcct(r.handle); return `<div class="x-reply"><div class="acct-clickable" onclick="openAccountModal('${ra.handle}')">${renderPfp(ra, true)}</div><div style="flex:1;min-width:0;"><div class="x-head acct-clickable" onclick="openAccountModal('${ra.handle}')"><span class="x-name" style="font-size:0.82rem;">${ra.name}</span>${renderBadge(ra)}<span class="x-handle" style="font-size:0.75rem;">${ra.handle} · ${r.time || '1h'}</span></div><div class="x-text" style="font-size:0.86rem;margin:2px 0 0;">${formatTweetText(r.text)}</div></div></div>`; }).join('')}</div>` : ''}
-                    <div class="x-reply-box"><input id="ri-${post.id}" type="text" placeholder="Post your reply as @CoachMercer_Cal" /><button onclick="addReply('${post.id}')">Reply</button></div>
-                  </div>
-                </article>
-              `;
-            }).join('')}
-          </div>
-        </div>
-      `;
+        `;
+      }).join('');
     }
 
-    function renderIssue(issue) {
-      currentIssue = issue;
-      renderHome(issue);
-      renderFeature(issue);
-      renderDesks();
-      renderStats(issue);
-      renderSocial(issue);
+    function selectIssue(idx) {
+      currentIssueIndex = idx;
+      const issue = appData.issues[idx];
+      if (!issue) return;
+      document.getElementById('ticker-record').textContent = issue.record || '1–2 (0–1 Pac-12)';
+      document.getElementById('ticker-matchup').textContent = issue.matchup || 'W3 vs. Arizona';
+      document.getElementById('issue-subtitle').textContent = issue.subtitle || '2026 Pac-12 Dynasty • OC Adrian Mercer';
+      renderArticles(issue);
+      renderFeed(issue);
     }
 
     async function init() {
-      const res = await fetch('data/issues.json');
-      appData = await res.json();
-      document.getElementById('pub-name').textContent = appData.publication.name;
-      document.getElementById('pub-sub').textContent = `${appData.publication.season} Season • ${appData.publication.coach}`;
-      const sel = document.getElementById('issue-select');
-      appData.issues.forEach((iss, i) => {
-        const opt = document.createElement('option');
-        opt.value = i;
-        opt.textContent = `${iss.week}: ${iss.game.opponent}`;
-        sel.appendChild(opt);
-      });
-      sel.addEventListener('change', e => renderIssue(appData.issues[e.target.value]));
-      renderIssue(appData.issues[0]);
+      try {
+        const res = await fetch('data/issues.json');
+        appData = await res.json();
+      } catch (e) {
+        appData = { accounts: {}, issues: [] };
+      }
+      const switcher = document.getElementById('issue-switcher');
+      switcher.innerHTML = (appData.issues || []).map((iss, i) => `<option value="${i}">${iss.label || iss.id}</option>`).join('');
+      switcher.onchange = (e) => selectIssue(Number(e.target.value));
+      if (appData.issues && appData.issues.length) selectIssue(0);
     }
-
-    document.querySelectorAll('nav.bottom-nav button').forEach(btn => {
-      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
-    });
 
     init();
   </script>
